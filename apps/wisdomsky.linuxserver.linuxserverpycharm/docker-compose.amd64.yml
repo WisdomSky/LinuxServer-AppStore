@@ -1,7 +1,7 @@
 name: linuxserver-pycharm
 services:
   app:
-    image: linuxserver/pycharm:2026.3.20261127@sha256:12c2352ba75c5f319f75c1391f52fd000a353b7b940fb74ea79c21d5cd96bee0
+    image: linuxserver/pycharm:2026.3.0@sha256:f98edf31a142444f8fd9ae885c699dea3c730e1e4f6a4ff32e6aaced3b1f3dea
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -51,4 +51,4 @@ x-casaos:
     zh_TW: Pycharm（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxserverpycharm
   port_map: '3000'
-  version: 2026.3.20261127
+  version: 2026.3.0

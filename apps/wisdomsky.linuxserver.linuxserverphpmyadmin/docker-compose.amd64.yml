@@ -1,7 +1,7 @@
 name: linuxserver-phpmyadmin
 services:
   app:
-    image: linuxserver/phpmyadmin:5.2.3@sha256:cab8c915e770d5cfd78c71b0c7579faafca4d0b9e75e6927183d4538fec4e2dc
+    image: linuxserver/phpmyadmin:5.2.3@sha256:234a35d42ed221e2abe15e682c405be1515f817bb7dd5d84610cd8f162a63ba8
     restart: unless-stopped
     environment:
       PUID: $PUID

@@ -1,7 +1,7 @@
 name: linuxserver-heimdall
 services:
   app:
-    image: linuxserver/heimdall:2.8.4@sha256:4f0d1c3c39410257e1590d53afbd9dba757a411d8db3a60c8dc414850b4f53e9
+    image: linuxserver/heimdall:2.8.4@sha256:9e1b174ccdc19a5503c58e48051e1554f1d2240d0ceba61504ed8a7455275d67
     restart: unless-stopped
     environment:
       PUID: $PUID

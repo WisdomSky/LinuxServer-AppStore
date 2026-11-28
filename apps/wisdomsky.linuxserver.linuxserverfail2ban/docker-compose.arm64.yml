@@ -1,7 +1,7 @@
 name: linuxserver-fail2ban
 services:
   app:
-    image: linuxserver/fail2ban:1.1.0@sha256:c60964c64ce60f4d218fa6f8049e8b3568f652e63992110f3e36a090c9dacf2f
+    image: linuxserver/fail2ban:1.1.0@sha256:2dca4736c21dea67f7e9c0b631ff15a21a5fa6b80aeff08de9deb5f168b0b0de
     restart: unless-stopped
     environment:
       PUID: $PUID

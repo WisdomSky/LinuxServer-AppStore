@@ -1,7 +1,7 @@
 name: linuxserver-hedgedoc
 services:
   app:
-    image: linuxserver/hedgedoc:1.12.0@sha256:2cb1cdd1b4ea217a9f7168f70f3020697772f7f1a022d797519daaaf7f37d095
+    image: linuxserver/hedgedoc:1.12.3@sha256:91458175333c8f9b74717fef9c749e7a4d75bf257fd85a4773bc2b9aa6181020
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -59,4 +59,4 @@ x-casaos:
     zh_TW: Hedgedoc（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxserverhedgedoc
   port_map: '3000'
-  version: 1.12.0
+  version: 1.12.3

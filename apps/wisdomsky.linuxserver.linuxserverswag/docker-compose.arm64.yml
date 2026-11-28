@@ -1,7 +1,7 @@
 name: linuxserver-swag
 services:
   app:
-    image: linuxserver/swag:5.10.0@sha256:ea1a02f4b0cf42e780bd1f108150ef8601e51957c63326c81c179b9e194c9679
+    image: linuxserver/swag:5.10.0@sha256:fb4c6c817c25e40f533583f1d07aea2352fcc1d4fce3599073f212db1bc29026
     restart: unless-stopped
     environment:
       PUID: $PUID

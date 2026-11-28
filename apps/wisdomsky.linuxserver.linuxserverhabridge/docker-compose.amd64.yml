@@ -1,7 +1,7 @@
 name: linuxserver-habridge
 services:
   app:
-    image: linuxserver/habridge:5.4.1@sha256:a3a7e87ba1ffc83dbf515497adeadd21008d1b1da8193250493fd7b0f22bdaa7
+    image: linuxserver/habridge:5.4.1@sha256:07c755bfe1d27d51176344207a926c581f124f8b7e377ba749ee4076738defe6
     restart: unless-stopped
     environment:
       PUID: $PUID
