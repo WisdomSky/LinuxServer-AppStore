@@ -1,7 +1,7 @@
 name: linuxserver-hedgedoc
 services:
   app:
-    image: linuxserver/hedgedoc:1.12.0
+    image: linuxserver/hedgedoc:1.12.3
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -166,4 +166,4 @@ x-casaos:
   category: Productivity
   id: wisdomsky.linuxserver.linuxserverhedgedoc
   port_map: '3000'
-  version: 1.12.0
+  version: 1.12.3
