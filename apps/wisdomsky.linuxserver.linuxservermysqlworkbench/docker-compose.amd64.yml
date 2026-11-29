@@ -1,7 +1,7 @@
 name: linuxserver-mysql-workbench
 services:
   app:
-    image: linuxserver/mysql-workbench:8.0.47@sha256:fd47743afabc33fbec9748da09bf00b5ff614198fa6b8c8a47228191bb164479
+    image: linuxserver/mysql-workbench:8.0.47@sha256:dd2b3b0f7588989e6d51ad8397bebbb2cc274edced655d7b55da47d0366b0b58
     restart: unless-stopped
     environment:
       PUID: $PUID

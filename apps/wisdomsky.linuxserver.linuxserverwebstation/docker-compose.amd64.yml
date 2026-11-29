@@ -1,7 +1,7 @@
 name: linuxserver-webstation
 services:
   app:
-    image: linuxserver/webstation:0.15.3-romm@sha256:c689bbd98363566890269807078c7cff1e5eefaba3ded0374e357ce989ae12ec
+    image: linuxserver/webstation:0.15.3-romm@sha256:60c704699c5f36fd0bc8e5a084fba173aea81281b9991cbd931e1fde70a3862e
     restart: unless-stopped
     environment:
       PUID: $PUID

@@ -1,7 +1,7 @@
 name: linuxserver-xbackbone
 services:
   app:
-    image: linuxserver/xbackbone:3.8.2@sha256:44edef734752aaa5c44acf3a68528025931f3a66e0e7e01bb1d2c02b464e8ff4
+    image: linuxserver/xbackbone:3.8.2@sha256:f4bb92d5a1c5f3fe4467acdd5ad1fc688c96b767354fb6d6cf9fd76f0fb5e04c
     restart: unless-stopped
     environment:
       PUID: $PUID

@@ -1,7 +1,7 @@
 name: linuxserver-faster-whisper
 services:
   app:
-    image: linuxserver/faster-whisper:3.9.1@sha256:d67f3236809f5396e71500752bd8b6ac76f005c2789d49f3dd0a5eac1445a9b9
+    image: linuxserver/faster-whisper:3.9.1@sha256:c699bc4d30e9c539af634dfdec92bd1a8cfde57748f6e4b74a8efa8c4e20f94a
     restart: unless-stopped
     environment:
       PUID: $PUID

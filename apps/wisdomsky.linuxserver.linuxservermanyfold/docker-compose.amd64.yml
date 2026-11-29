@@ -1,7 +1,7 @@
 name: linuxserver-manyfold
 services:
   app:
-    image: linuxserver/manyfold:0.154.2@sha256:825c9a398b83c125efe14ffbf74f803bb2260ea1f07a6bdb75fd5cb2490968fc
+    image: linuxserver/manyfold:0.154.4@sha256:df4f3224633f1e835bc7a226096ea962e3b3a0d1cb08b2aa9d74bb5d22d9cc66
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -54,4 +54,4 @@ x-casaos:
     zh_TW: Manyfold（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxservermanyfold
   port_map: '3214'
-  version: 0.154.2
+  version: 0.154.4

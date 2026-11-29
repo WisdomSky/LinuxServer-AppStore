@@ -1,7 +1,7 @@
 name: linuxserver-freecad
 services:
   app:
-    image: linuxserver/freecad:1.1.4@sha256:418938bcda17da89afaca8df42588637b0c26201032f1b747a22f67f5d8622e1
+    image: linuxserver/freecad:1.1.4@sha256:8926a2a4a0fbfeb23922db6d204c7022b8926dceddbb760d1181238987f647ba
     restart: unless-stopped
     environment:
       PUID: $PUID

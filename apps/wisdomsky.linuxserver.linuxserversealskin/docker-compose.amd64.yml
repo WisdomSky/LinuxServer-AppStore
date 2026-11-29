@@ -1,7 +1,7 @@
 name: linuxserver-sealskin
 services:
   app:
-    image: linuxserver/sealskin:0.5.2@sha256:f43b3274b3943b4bbae0181b8865e220b2a345cf52a5c83404d6b7411f9fe090
+    image: linuxserver/sealskin:0.5.2@sha256:7174a903def060cf9f65c8be7e0fc3dd1157d00411849b3272c75d9fb75052bd
     restart: unless-stopped
     environment:
       PUID: $PUID

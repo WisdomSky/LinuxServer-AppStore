@@ -1,7 +1,7 @@
 name: linuxserver-telegram
 services:
   app:
-    image: linuxserver/telegram:7.4.6@sha256:642295ab607b94e6f3387f84f8b79fe15c4eb46f84e60b4eadfb16848a4bf012
+    image: linuxserver/telegram:7.4.7@sha256:910fa560810123a62a7f5cb529a600c678b46022f386f758ac79708cda8e1bf0
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -51,4 +51,4 @@ x-casaos:
     zh_TW: Telegram（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxservertelegram
   port_map: '3000'
-  version: 7.4.6
+  version: 7.4.7

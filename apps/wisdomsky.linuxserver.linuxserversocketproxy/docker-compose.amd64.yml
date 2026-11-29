@@ -1,7 +1,7 @@
 name: linuxserver-socket-proxy
 services:
   app:
-    image: linuxserver/socket-proxy:3.4.9@sha256:c479533e75d8e8e04464ad9e2e1bd9ca8ffaf7e4628c559e812e29ddabaccec2
+    image: linuxserver/socket-proxy:3.4.9@sha256:1bff379eacc3e410faec74290971d03f9203a4be9ffe928d1f0e8928317d38dd
     restart: unless-stopped
     environment:
       PUID: $PUID
