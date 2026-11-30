@@ -1,7 +1,7 @@
 name: linuxserver-radarr
 services:
   app:
-    image: linuxserver/radarr:7.0.3@sha256:fb3d051248c0d3d3669986800b67f8642537717260414829276e27aed3a175dc
+    image: linuxserver/radarr:7.0.3@sha256:16f0e97e09b6e3d38563ea452bb19568333f3accb3707e231a3809c735936502
     restart: unless-stopped
     environment:
       PUID: $PUID

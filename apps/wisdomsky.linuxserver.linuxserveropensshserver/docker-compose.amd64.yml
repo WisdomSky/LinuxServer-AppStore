@@ -1,7 +1,7 @@
 name: linuxserver-openssh-server
 services:
   app:
-    image: linuxserver/openssh-server:version-10.3_p1-r2@sha256:95156a6081b2874c4433f8acec5787a7776293be5e053595551045f596957e3e
+    image: linuxserver/openssh-server:version-10.3_p1-r2@sha256:6bb5b687a09fd30de396afb251ab206d2287b75aa291286e6860828ea481bebb
     restart: unless-stopped
     environment:
       PUID: $PUID

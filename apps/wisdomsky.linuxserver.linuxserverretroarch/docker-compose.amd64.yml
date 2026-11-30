@@ -1,7 +1,7 @@
 name: linuxserver-retroarch
 services:
   app:
-    image: linuxserver/retroarch:1.22.2@sha256:f607ed9986bd9c035b37bc894f4155fee72f076cd254fbdef2085003275f4a63
+    image: linuxserver/retroarch:1.22.2@sha256:a01e0173fe18ec477e72f3bf416c817a888673950dbb8e7b0b39bdffd8bf105a
     restart: unless-stopped
     environment:
       PUID: $PUID

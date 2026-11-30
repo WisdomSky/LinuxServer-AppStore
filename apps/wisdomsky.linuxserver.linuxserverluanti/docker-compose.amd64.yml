@@ -1,7 +1,7 @@
 name: linuxserver-luanti
 services:
   app:
-    image: linuxserver/luanti:5.18.0@sha256:defc35e1244c70334267bc1803c4bf559d518ce44021c050d41b8114d98bd9d2
+    image: linuxserver/luanti:5.18.0@sha256:342b672a1bad602a9ee67d2fba3837c1d1f317df44d14642c46ff6940999234b
     restart: unless-stopped
     environment:
       PUID: $PUID

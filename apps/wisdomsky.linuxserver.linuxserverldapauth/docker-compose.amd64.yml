@@ -1,7 +1,7 @@
 name: linuxserver-ldap-auth
 services:
   app:
-    image: linuxserver/ldap-auth:3.4.8@sha256:51c0df25d50ecaa5ad5726b841894cf56dedfa791b3b9ddbc411edabfa48f79a
+    image: linuxserver/ldap-auth:3.4.8@sha256:94530f145feb84b9b953a75ddb0baf523df4057b4be544f383c8fb1f37aff4c3
     restart: unless-stopped
     environment:
       PUID: $PUID

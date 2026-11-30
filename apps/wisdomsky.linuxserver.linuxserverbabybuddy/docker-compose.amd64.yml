@@ -1,7 +1,7 @@
 name: linuxserver-babybuddy
 services:
   app:
-    image: linuxserver/babybuddy:2.11.0@sha256:79d936c387e38104d5a98db7827b3038dd4781279c27cf92a40696e0769fd370
+    image: linuxserver/babybuddy:2.11.0@sha256:7e426d16556603b07cbcd3dfc5c2a172100290af010a7a3fceaacc0ace21c86f
     restart: unless-stopped
     environment:
       PUID: $PUID
