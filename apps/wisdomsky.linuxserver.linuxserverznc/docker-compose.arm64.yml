@@ -1,7 +1,7 @@
 name: linuxserver-znc
 services:
   app:
-    image: linuxserver/znc:1.10.3@sha256:303b461f45d472f4debea4ea9a73c408c0723f8a12a4e016904493903097057f
+    image: linuxserver/znc:1.11.0@sha256:302e62bba4e57d792f13c181fa70e1bf40799e94a785200615ac0be41f373eb2
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -48,4 +48,4 @@ x-casaos:
     zh_TW: Znc（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxserverznc
   port_map: '6501'
-  version: 1.10.3
+  version: 1.11.0

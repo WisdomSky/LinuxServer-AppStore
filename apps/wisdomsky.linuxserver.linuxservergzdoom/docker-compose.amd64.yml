@@ -1,7 +1,7 @@
 name: linuxserver-gzdoom
 services:
   app:
-    image: linuxserver/gzdoom:4.14.2@sha256:aaa11847bdfeb2db3eaa42428236e80fedd69eb08a99c86f05b7576eaae345f6
+    image: linuxserver/gzdoom:4.14.2@sha256:4b7674c4ffe46b371af91e519648f7f4e52a4848ea96a4df0ba82aa2e41713ad
     restart: unless-stopped
     environment:
       PUID: $PUID

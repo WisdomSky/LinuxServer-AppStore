@@ -1,7 +1,7 @@
 name: linuxserver-libreoffice
 services:
   app:
-    image: linuxserver/libreoffice:25.8.7@sha256:970bc6baf82eec1d8bc183ce004b309d7edbe437024a187664447dc0035e2183
+    image: linuxserver/libreoffice:25.8.7@sha256:8d2495676598971d90097c6f5a55cb944a5fd37fc74f6316355acd4f7a08845a
     restart: unless-stopped
     environment:
       PUID: $PUID

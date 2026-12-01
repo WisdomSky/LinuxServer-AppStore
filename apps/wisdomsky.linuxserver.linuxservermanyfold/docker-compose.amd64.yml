@@ -1,7 +1,7 @@
 name: linuxserver-manyfold
 services:
   app:
-    image: linuxserver/manyfold:0.154.4@sha256:df4f3224633f1e835bc7a226096ea962e3b3a0d1cb08b2aa9d74bb5d22d9cc66
+    image: linuxserver/manyfold:0.154.4@sha256:5cd03e667c46543e3c26bb3c2f079ba1c757f34121ab059e155d3bd25dc12a00
     restart: unless-stopped
     environment:
       PUID: $PUID

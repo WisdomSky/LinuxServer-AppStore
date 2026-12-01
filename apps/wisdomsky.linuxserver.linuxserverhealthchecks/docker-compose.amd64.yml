@@ -1,7 +1,7 @@
 name: linuxserver-healthchecks
 services:
   app:
-    image: linuxserver/healthchecks:5.0.3@sha256:475274c9cdc82ca3b9ca8cd966e5b5131003dd8dac59df394e27a4bf56ac9308
+    image: linuxserver/healthchecks:5.0.3@sha256:ed61b2790ddb78227c5a6117950c76df4e9562f1dba2e38683b01dfeb55109c7
     restart: unless-stopped
     environment:
       PUID: $PUID

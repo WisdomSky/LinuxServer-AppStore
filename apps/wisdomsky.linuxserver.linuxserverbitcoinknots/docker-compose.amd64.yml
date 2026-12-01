@@ -1,7 +1,7 @@
 name: linuxserver-bitcoin-knots
 services:
   app:
-    image: linuxserver/bitcoin-knots:29.5.1@sha256:7a7823d9b151892087fb78ac5cac34f04f7df487e97066b81264ab5e8cf5c745
+    image: linuxserver/bitcoin-knots:29.5.1@sha256:4d624c978587a149343771054b5bc9ee1cad491b2b2e0290e72fd41ef8edae3f
     restart: unless-stopped
     environment:
       PUID: $PUID

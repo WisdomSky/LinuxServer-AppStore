@@ -1,7 +1,7 @@
 name: linuxserver-xemu
 services:
   app:
-    image: linuxserver/xemu:0.8.134@sha256:8d018704d947a3e416b23f18b40dd21c7fb7540a8d96958a9771309f5d65a03f
+    image: linuxserver/xemu:0.8.134@sha256:b8b8740a49ff4f611216582a27cb583319ad3697c6e0e38e5212ef21b6b62dba
     restart: unless-stopped
     environment:
       PUID: $PUID
