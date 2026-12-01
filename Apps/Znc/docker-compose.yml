@@ -1,7 +1,7 @@
 name: linuxserver-znc
 services:
   app:
-    image: linuxserver/znc:1.10.3
+    image: linuxserver/znc:1.11.0
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -122,4 +122,4 @@ x-casaos:
   category: Social
   id: wisdomsky.linuxserver.linuxserverznc
   port_map: '6501'
-  version: 1.10.3
+  version: 1.11.0
