@@ -1,7 +1,7 @@
 name: linuxserver-gimp
 services:
   app:
-    image: linuxserver/gimp:version-d450b291
+    image: linuxserver/gimp:version-b9079448
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -125,4 +125,4 @@ x-casaos:
   category: Media
   id: wisdomsky.linuxserver.linuxservergimp
   port_map: '3000'
-  version: version-d450b291
+  version: version-b9079448
