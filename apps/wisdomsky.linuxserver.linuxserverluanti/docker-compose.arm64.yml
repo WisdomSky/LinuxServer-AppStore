@@ -1,7 +1,7 @@
 name: linuxserver-luanti
 services:
   app:
-    image: linuxserver/luanti:5.18.0@sha256:4aa1feb1cdb48ca101dae39eb0501447f27b17384da1abf3373cb89866d00b9f
+    image: linuxserver/luanti:5.18.1@sha256:a7615cf5ccb8aa7684cd726f7e2fc4c0b6c9f5e6b66221378fd2f404e342eb42
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -49,4 +49,4 @@ x-casaos:
     zh_TW: Luanti（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxserverluanti
   port_map: '30000'
-  version: 5.18.0
+  version: 5.18.1

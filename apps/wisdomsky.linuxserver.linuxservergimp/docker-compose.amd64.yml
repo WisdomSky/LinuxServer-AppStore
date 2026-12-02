@@ -1,7 +1,7 @@
 name: linuxserver-gimp
 services:
   app:
-    image: linuxserver/gimp:version-d450b291@sha256:8b6f6bf9678ed748a9cfab1de1d90d1ed2a05df410e5258988d2f6da95e0e454
+    image: linuxserver/gimp:version-b9079448@sha256:37cc1ced8d39d00f723f989935fa41bf1490699905c8c42e01bce78d1649402c
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -51,4 +51,4 @@ x-casaos:
     zh_TW: Gimp（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxservergimp
   port_map: '3000'
-  version: version-d450b291
+  version: version-b9079448

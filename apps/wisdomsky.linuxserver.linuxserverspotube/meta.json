@@ -12,13 +12,13 @@
   "title": "Spotube (LinuxServer.io)",
   "base_url": "https://cdn.jsdelivr.net/gh/WisdomSky/LinuxServer-AppStore@gh-pages",
   "id": "wisdomsky.linuxserver.linuxserverspotube",
-  "version": "6.0.0",
+  "version": "6.1.0",
   "categories": [
     "media"
   ],
   "min_memory": 0,
   "min_image_size": {
-    "amd64": 1078799740,
-    "arm64": 1034736580
+    "amd64": 1080531104,
+    "arm64": 1036028838
   }
 }
