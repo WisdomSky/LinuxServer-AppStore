@@ -1,7 +1,7 @@
 name: linuxserver-htpcmanager
 services:
   app:
-    image: linuxserver/htpcmanager:version-26a641bf@sha256:ac065f47fc4ace35653746735f8d3537e81197840a214ea92263b83590d4e65d
+    image: linuxserver/htpcmanager:version-26a641bf@sha256:5716e7efe43cc522c57232a86fe5b865b3ac22fa9decfd3fde91c20ed141e479
     restart: unless-stopped
     environment:
       PUID: $PUID

@@ -1,7 +1,7 @@
 name: linuxserver-mstream
 services:
   app:
-    image: linuxserver/mstream:6.35.0@sha256:4878f932ec0b89845755694158032c4a0e7133907d2e717c7e815ec833d232bf
+    image: linuxserver/mstream:6.35.0@sha256:2f19079e25109f5b0eccf8ddaf11069f4d9d3dbfe01e7e7364075611ab794da7
     restart: unless-stopped
     environment:
       PUID: $PUID

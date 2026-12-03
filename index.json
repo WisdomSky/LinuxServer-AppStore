@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-02T16:11:09Z",
+  "updated_at": "2026-12-03T16:06:00Z",
   "app_count": 249,
   "base_url": "https://cdn.jsdelivr.net/gh/WisdomSky/LinuxServer-AppStore@gh-pages",
   "apps": [
@@ -227,7 +227,7 @@
       "thumbnail": "/apps/wisdomsky.linuxserver.linuxserverbazarr/assets/bazarr.webp",
       "compose_url": "/apps/wisdomsky.linuxserver.linuxserverbazarr/docker-compose.yml",
       "meta_url": "/apps/wisdomsky.linuxserver.linuxserverbazarr/meta.json",
-      "content_hash": "6fe4168a",
+      "content_hash": "33bf7fba",
       "version": "1.6.2"
     },
     {
@@ -393,8 +393,8 @@
       "thumbnail": "/apps/wisdomsky.linuxserver.linuxserverbrave/assets/brave-logo.webp",
       "compose_url": "/apps/wisdomsky.linuxserver.linuxserverbrave/docker-compose.yml",
       "meta_url": "/apps/wisdomsky.linuxserver.linuxserverbrave/meta.json",
-      "content_hash": "85a655f6",
-      "version": "1.100.59"
+      "content_hash": "8f3d8aea",
+      "version": "1.100.62"
     },
     {
       "id": "wisdomsky.linuxserver.linuxserverbudge",
@@ -455,7 +455,7 @@
       "thumbnail": "/apps/wisdomsky.linuxserver.linuxservercalibre/assets/calibre-logo.webp",
       "compose_url": "/apps/wisdomsky.linuxserver.linuxservercalibre/docker-compose.yml",
       "meta_url": "/apps/wisdomsky.linuxserver.linuxservercalibre/meta.json",
-      "content_hash": "6b40ab32",
+      "content_hash": "023977dd",
       "version": "9.19.0"
     },
     {
@@ -560,7 +560,7 @@
       "thumbnail": "/apps/wisdomsky.linuxserver.linuxserverchromium/assets/chromium-logo.webp",
       "compose_url": "/apps/wisdomsky.linuxserver.linuxserverchromium/docker-compose.yml",
       "meta_url": "/apps/wisdomsky.linuxserver.linuxserverchromium/meta.json",
-      "content_hash": "96bf7c0e"
+      "content_hash": "613aacec"
     },
     {
       "id": "wisdomsky.linuxserver.linuxserverci",
@@ -679,7 +679,7 @@
       "thumbnail": "/apps/wisdomsky.linuxserver.linuxservercraftapps/assets/artcraft-logo.webp",
       "compose_url": "/apps/wisdomsky.linuxserver.linuxservercraftapps/docker-compose.yml",
       "meta_url": "/apps/wisdomsky.linuxserver.linuxservercraftapps/meta.json",
-      "content_hash": "f4c4460a",
+      "content_hash": "3a4ff4cc",
       "version": "0.23.1"
     },
     {
@@ -1089,7 +1089,7 @@
       "thumbnail": "/apps/wisdomsky.linuxserver.linuxserverduckstation/assets/duckstation-logo.webp",
       "compose_url": "/apps/wisdomsky.linuxserver.linuxserverduckstation/docker-compose.yml",
       "meta_url": "/apps/wisdomsky.linuxserver.linuxserverduckstation/meta.json",
-      "content_hash": "7f868a22"
+      "content_hash": "9b2c94cb"
     },
     {
       "id": "wisdomsky.linuxserver.linuxserverduplicati",
@@ -1359,8 +1359,8 @@
       "thumbnail": "/apps/wisdomsky.linuxserver.linuxserverfirefox/assets/firefox-logo.webp",
       "compose_url": "/apps/wisdomsky.linuxserver.linuxserverfirefox/docker-compose.yml",
       "meta_url": "/apps/wisdomsky.linuxserver.linuxserverfirefox/meta.json",
-      "content_hash": "7e11dccd",
-      "version": "1.2404.1"
+      "content_hash": "57802271",
+      "version": "1161.0.1"
     },
     {
       "id": "wisdomsky.linuxserver.linuxserverfleet",
@@ -1816,8 +1816,8 @@
       "thumbnail": "/apps/wisdomsky.linuxserver.linuxserverhomeassistant/assets/favicon-192x192-full.webp",
       "compose_url": "/apps/wisdomsky.linuxserver.linuxserverhomeassistant/docker-compose.yml",
       "meta_url": "/apps/wisdomsky.linuxserver.linuxserverhomeassistant/meta.json",
-      "content_hash": "61f2f4ce",
-      "version": "2026.11.3"
+      "content_hash": "8ed3eca5",
+      "version": "2026.12.0"
     },
     {
       "id": "wisdomsky.linuxserver.linuxserverhtpcmanager",
@@ -1837,7 +1837,7 @@
       "thumbnail": "/apps/wisdomsky.linuxserver.linuxserverhtpcmanager/assets/htpcmanager-icon.webp",
       "compose_url": "/apps/wisdomsky.linuxserver.linuxserverhtpcmanager/docker-compose.yml",
       "meta_url": "/apps/wisdomsky.linuxserver.linuxserverhtpcmanager/meta.json",
-      "content_hash": "6b5d479a"
+      "content_hash": "89cbe71b"
     },
     {
       "id": "wisdomsky.linuxserver.linuxserverinkscape",
@@ -1898,8 +1898,8 @@
       "thumbnail": "/apps/wisdomsky.linuxserver.linuxserverjackett/assets/jackett-banner.webp",
       "compose_url": "/apps/wisdomsky.linuxserver.linuxserverjackett/docker-compose.yml",
       "meta_url": "/apps/wisdomsky.linuxserver.linuxserverjackett/meta.json",
-      "content_hash": "d32e2191",
-      "version": "0.25.72"
+      "content_hash": "774dfe2b",
+      "version": "0.25.77"
     },
     {
       "id": "wisdomsky.linuxserver.linuxserverjellyfin",
@@ -1958,7 +1958,7 @@
       "thumbnail": "/apps/wisdomsky.linuxserver.linuxserverjoplin/assets/joplin-logo.webp",
       "compose_url": "/apps/wisdomsky.linuxserver.linuxserverjoplin/docker-compose.yml",
       "meta_url": "/apps/wisdomsky.linuxserver.linuxserverjoplin/meta.json",
-      "content_hash": "f740a9c8",
+      "content_hash": "efa57de9",
       "version": "3.7.24"
     },
     {
@@ -1999,7 +1999,7 @@
       "thumbnail": "/apps/wisdomsky.linuxserver.linuxserverkasm/assets/kasm_wide.webp",
       "compose_url": "/apps/wisdomsky.linuxserver.linuxserverkasm/docker-compose.yml",
       "meta_url": "/apps/wisdomsky.linuxserver.linuxserverkasm/meta.json",
-      "content_hash": "54eab9e8",
+      "content_hash": "dccb1813",
       "version": "1.19.0"
     },
     {
@@ -2124,7 +2124,7 @@
       "thumbnail": "/apps/wisdomsky.linuxserver.linuxserverkometa/assets/kometa-banner.webp",
       "compose_url": "/apps/wisdomsky.linuxserver.linuxserverkometa/docker-compose.yml",
       "meta_url": "/apps/wisdomsky.linuxserver.linuxserverkometa/meta.json",
-      "content_hash": "022a041c",
+      "content_hash": "f5c29c5c",
       "version": "2.5.5"
     },
     {
@@ -2165,7 +2165,7 @@
       "thumbnail": "/apps/wisdomsky.linuxserver.linuxserverlazylibrarian/assets/lazylibrarian-icon.webp",
       "compose_url": "/apps/wisdomsky.linuxserver.linuxserverlazylibrarian/docker-compose.yml",
       "meta_url": "/apps/wisdomsky.linuxserver.linuxserverlazylibrarian/meta.json",
-      "content_hash": "ff3b5236"
+      "content_hash": "2f2a3c5b"
     },
     {
       "id": "wisdomsky.linuxserver.linuxserverldapauth",
@@ -2269,7 +2269,7 @@
       "thumbnail": "/apps/wisdomsky.linuxserver.linuxserverlidarr/assets/400.webp",
       "compose_url": "/apps/wisdomsky.linuxserver.linuxserverlidarr/docker-compose.yml",
       "meta_url": "/apps/wisdomsky.linuxserver.linuxserverlidarr/meta.json",
-      "content_hash": "fa9eab4c",
+      "content_hash": "82a4391c",
       "version": "3.1.6"
     },
     {
@@ -2474,8 +2474,8 @@
       "thumbnail": "/apps/wisdomsky.linuxserver.linuxservermastodon/assets/mastodon-banner.webp",
       "compose_url": "/apps/wisdomsky.linuxserver.linuxservermastodon/docker-compose.yml",
       "meta_url": "/apps/wisdomsky.linuxserver.linuxservermastodon/meta.json",
-      "content_hash": "48c16d53",
-      "version": "4.7.6"
+      "content_hash": "ab6246ce",
+      "version": "5.0.0"
     },
     {
       "id": "wisdomsky.linuxserver.linuxservermediaelch",
@@ -2578,8 +2578,8 @@
       "thumbnail": "/apps/wisdomsky.linuxserver.linuxserverminisatip/assets/minisatip-icon.webp",
       "compose_url": "/apps/wisdomsky.linuxserver.linuxserverminisatip/docker-compose.yml",
       "meta_url": "/apps/wisdomsky.linuxserver.linuxserverminisatip/meta.json",
-      "content_hash": "9b43e483",
-      "version": "2.0.214"
+      "content_hash": "f8682c3c",
+      "version": "2.0.223"
     },
     {
       "id": "wisdomsky.linuxserver.linuxservermodmanager",
@@ -2618,8 +2618,8 @@
       "thumbnail": "/apps/wisdomsky.linuxserver.linuxservermodrinth/assets/modrinth-logo.webp",
       "compose_url": "/apps/wisdomsky.linuxserver.linuxservermodrinth/docker-compose.yml",
       "meta_url": "/apps/wisdomsky.linuxserver.linuxservermodrinth/meta.json",
-      "content_hash": "8626402d",
-      "version": "0.23.6"
+      "content_hash": "d32436fa",
+      "version": "0.24.0"
     },
     {
       "id": "wisdomsky.linuxserver.linuxservermonica",
@@ -2680,7 +2680,7 @@
       "thumbnail": "/apps/wisdomsky.linuxserver.linuxservermstream/assets/mstream-icon.webp",
       "compose_url": "/apps/wisdomsky.linuxserver.linuxservermstream/docker-compose.yml",
       "meta_url": "/apps/wisdomsky.linuxserver.linuxservermstream/meta.json",
-      "content_hash": "ec83dd26",
+      "content_hash": "4f3a3e5c",
       "version": "6.35.0"
     },
     {
@@ -2869,7 +2869,7 @@
       "thumbnail": "/apps/wisdomsky.linuxserver.linuxservernginx/assets/nginx-banner.webp",
       "compose_url": "/apps/wisdomsky.linuxserver.linuxservernginx/docker-compose.yml",
       "meta_url": "/apps/wisdomsky.linuxserver.linuxservernginx/meta.json",
-      "content_hash": "adf3049e",
+      "content_hash": "57118af2",
       "version": "1.30.8"
     },
     {
@@ -3447,7 +3447,7 @@
       "thumbnail": "/apps/wisdomsky.linuxserver.linuxserverprowlarr/assets/prowlarr-banner.webp",
       "compose_url": "/apps/wisdomsky.linuxserver.linuxserverprowlarr/docker-compose.yml",
       "meta_url": "/apps/wisdomsky.linuxserver.linuxserverprowlarr/meta.json",
-      "content_hash": "1694dc84",
+      "content_hash": "c6470a1b",
       "version": "3.1.0"
     },
     {
@@ -3988,8 +3988,8 @@
       "thumbnail": "/apps/wisdomsky.linuxserver.linuxserversealskin/assets/sealskin-logo.webp",
       "compose_url": "/apps/wisdomsky.linuxserver.linuxserversealskin/docker-compose.yml",
       "meta_url": "/apps/wisdomsky.linuxserver.linuxserversealskin/meta.json",
-      "content_hash": "c6fcb96e",
-      "version": "0.5.2"
+      "content_hash": "23a20750",
+      "version": "0.5.3"
     },
     {
       "id": "wisdomsky.linuxserver.linuxserverseriestroxide",
@@ -4048,7 +4048,7 @@
       "thumbnail": "/apps/wisdomsky.linuxserver.linuxservershotcut/assets/shotcut-logo.webp",
       "compose_url": "/apps/wisdomsky.linuxserver.linuxservershotcut/docker-compose.yml",
       "meta_url": "/apps/wisdomsky.linuxserver.linuxservershotcut/meta.json",
-      "content_hash": "d4e1786d",
+      "content_hash": "c4cd5489",
       "version": "26.11.15"
     },
     {
@@ -4090,8 +4090,8 @@
       "thumbnail": "/apps/wisdomsky.linuxserver.linuxserversickgear/assets/sickgear-logo.webp",
       "compose_url": "/apps/wisdomsky.linuxserver.linuxserversickgear/docker-compose.yml",
       "meta_url": "/apps/wisdomsky.linuxserver.linuxserversickgear/meta.json",
-      "content_hash": "4d8f278e",
-      "version": "3.37.5"
+      "content_hash": "71c0c278",
+      "version": "3.37.7"
     },
     {
       "id": "wisdomsky.linuxserver.linuxserversignal",
@@ -4110,7 +4110,7 @@
       "thumbnail": "/apps/wisdomsky.linuxserver.linuxserversignal/assets/signal-logo.webp",
       "compose_url": "/apps/wisdomsky.linuxserver.linuxserversignal/docker-compose.yml",
       "meta_url": "/apps/wisdomsky.linuxserver.linuxserversignal/meta.json",
-      "content_hash": "97d0fb2f",
+      "content_hash": "4d945406",
       "version": "8.36.0"
     },
     {
@@ -4131,7 +4131,7 @@
       "thumbnail": "/apps/wisdomsky.linuxserver.linuxserversmokeping/assets/smokeping-logo.webp",
       "compose_url": "/apps/wisdomsky.linuxserver.linuxserversmokeping/docker-compose.yml",
       "meta_url": "/apps/wisdomsky.linuxserver.linuxserversmokeping/meta.json",
-      "content_hash": "8cdb3de3",
+      "content_hash": "d9be2376",
       "version": "2.9.0"
     },
     {
@@ -4564,7 +4564,7 @@
       "thumbnail": "/apps/wisdomsky.linuxserver.linuxserverubooquity/assets/ubooquity-banner.webp",
       "compose_url": "/apps/wisdomsky.linuxserver.linuxserverubooquity/docker-compose.yml",
       "meta_url": "/apps/wisdomsky.linuxserver.linuxserverubooquity/meta.json",
-      "content_hash": "e65e9327",
+      "content_hash": "b31118a2",
       "version": "3.1.0"
     },
     {
@@ -4732,7 +4732,7 @@
       "thumbnail": "/apps/wisdomsky.linuxserver.linuxservervscodium/assets/vscodium-icon.webp",
       "compose_url": "/apps/wisdomsky.linuxserver.linuxservervscodium/docker-compose.yml",
       "meta_url": "/apps/wisdomsky.linuxserver.linuxservervscodium/meta.json",
-      "content_hash": "a2d0716a",
+      "content_hash": "fdf9a395",
       "version": "1.143.17232"
     },
     {

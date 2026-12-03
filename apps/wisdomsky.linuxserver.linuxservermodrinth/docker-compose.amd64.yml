@@ -1,7 +1,7 @@
 name: linuxserver-modrinth
 services:
   app:
-    image: linuxserver/modrinth:0.23.6@sha256:49e24cfa137b5c4831de28c2e1fa3adfbdb84c777793864902aec1200ed1c59e
+    image: linuxserver/modrinth:0.24.0@sha256:72f4adba32fa8f898919ff6e2feb9418c1f4e0c27d9c10368509b7c7237b9ca1
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -51,4 +51,4 @@ x-casaos:
     zh_TW: Modrinth（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxservermodrinth
   port_map: '3000'
-  version: 0.23.6
+  version: 0.24.0

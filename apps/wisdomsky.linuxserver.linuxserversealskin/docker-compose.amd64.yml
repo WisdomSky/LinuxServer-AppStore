@@ -1,7 +1,7 @@
 name: linuxserver-sealskin
 services:
   app:
-    image: linuxserver/sealskin:0.5.2@sha256:7174a903def060cf9f65c8be7e0fc3dd1157d00411849b3272c75d9fb75052bd
+    image: linuxserver/sealskin:0.5.3@sha256:004f27db9a75469c14c0a68dfe77402c1c6a4648d91a0a1e1036fd41e8cad2a8
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -61,4 +61,4 @@ x-casaos:
     zh_TW: Sealskin（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxserversealskin
   port_map: '8000'
-  version: 0.5.2
+  version: 0.5.3
