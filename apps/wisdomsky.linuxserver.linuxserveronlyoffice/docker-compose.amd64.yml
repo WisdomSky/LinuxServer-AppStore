@@ -1,7 +1,7 @@
 name: linuxserver-onlyoffice
 services:
   app:
-    image: linuxserver/onlyoffice:10.0.0@sha256:34dfd8c0e659b7b4d9fb1fb81704a8171ab103fbbc96e1124bccdc52c8ca65cc
+    image: linuxserver/onlyoffice:10.0.0@sha256:6b7edc46414f09757a896e34ba5c568d0208e9e1c42e219ecf0b3d180aa3fc7b
     restart: unless-stopped
     environment:
       PUID: $PUID

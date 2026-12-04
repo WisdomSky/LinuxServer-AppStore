@@ -1,7 +1,7 @@
 name: linuxserver-wireguard
 services:
   app:
-    image: linuxserver/wireguard:1.0.20260223@sha256:b3fc18da1640e4c7ea1d34f0dec85524beef7024864dc4ef99dd49feed631679
+    image: linuxserver/wireguard:1.0.20260223@sha256:6762d8bbddd71ba8ded59e16e9d22afe1fc678c8838a9489d9332257289ad544
     restart: unless-stopped
     environment:
       PUID: $PUID

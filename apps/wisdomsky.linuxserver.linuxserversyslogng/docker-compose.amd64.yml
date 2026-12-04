@@ -1,7 +1,7 @@
 name: linuxserver-syslog-ng
 services:
   app:
-    image: linuxserver/syslog-ng:4.11.0@sha256:7f84a08556d4a0c257a3bb3cb09df5f423eba30038808966ad4e7b7959f01e71
+    image: linuxserver/syslog-ng:4.11.0@sha256:fbcbf05779e230dbb16a7e3ebae754a5f647c2a23bec501722915e0b4d4ccc89
     restart: unless-stopped
     environment:
       PUID: $PUID

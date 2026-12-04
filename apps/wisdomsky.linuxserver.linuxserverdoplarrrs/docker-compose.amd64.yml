@@ -1,7 +1,7 @@
 name: linuxserver-doplarr_rs
 services:
   app:
-    image: linuxserver/doplarr_rs:4.7.0@sha256:c31caad3dbb479260471a6cda0c65f38d8ed42a670855fc4b30f94a4d88cca00
+    image: linuxserver/doplarr_rs:4.7.0@sha256:94ba9a0af1716b842774234375d0a0028c7e2c948b256b6f52932ae8d9126d37
     restart: unless-stopped
     environment:
       PUID: $PUID

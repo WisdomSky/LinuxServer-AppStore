@@ -1,7 +1,7 @@
 name: linuxserver-pidgin
 services:
   app:
-    image: linuxserver/pidgin:2.14.14@sha256:2d8b2210ba1e9acd058e9c488866d5af9b7e5850954e27e46756fc6f9c1dbb80
+    image: linuxserver/pidgin:2.14.14@sha256:d01c9f6045bb5038a743eaf7872a9a2ba200158abf590c4c19e9704cb2d9be59
     restart: unless-stopped
     environment:
       PUID: $PUID

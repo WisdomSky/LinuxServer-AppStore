@@ -1,7 +1,7 @@
 name: linuxserver-your_spotify
 services:
   app:
-    image: linuxserver/your_spotify:1.20.0@sha256:54e5d285246564838ef2a38cbda731540ef3acc8a572ac0af72aad9209132f35
+    image: linuxserver/your_spotify:1.20.0@sha256:68a798cdb71bec37a30f431f226b51ad04701eb092983de205809ca5b8a4f841
     restart: unless-stopped
     environment:
       PUID: $PUID

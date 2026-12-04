@@ -1,7 +1,7 @@
 name: linuxserver-azahar
 services:
   app:
-    image: linuxserver/azahar:12126.1.2@sha256:ce06fa704b4274d74bbde751fd0c55fae7b4dfc3a09b12b6c3b765d5028cbaa5
+    image: linuxserver/azahar:2127.1.20261204@sha256:fb0467fbedb3bc6927085666463ad618c6569045d89c23c3df0ddec1cf506398
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -51,4 +51,4 @@ x-casaos:
     zh_TW: Azahar（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxserverazahar
   port_map: '3000'
-  version: 12126.1.2
+  version: 2127.1.20261204

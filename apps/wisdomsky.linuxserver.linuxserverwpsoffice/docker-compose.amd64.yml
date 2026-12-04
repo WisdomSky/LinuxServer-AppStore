@@ -1,7 +1,7 @@
 name: linuxserver-wps-office
 services:
   app:
-    image: linuxserver/wps-office:12.1.2@sha256:57fcd9e00d89af516c7326fb7b6e61401cc6e78cea86aafa43ba16777751599b
+    image: linuxserver/wps-office:12.1.2@sha256:2b4d38aa2f9b8db7defffed875d941ab70f729c67c8c0dc7367bb54abefe82b5
     restart: unless-stopped
     environment:
       PUID: $PUID

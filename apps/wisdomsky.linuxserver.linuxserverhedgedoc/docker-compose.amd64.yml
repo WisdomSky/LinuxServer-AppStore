@@ -1,7 +1,7 @@
 name: linuxserver-hedgedoc
 services:
   app:
-    image: linuxserver/hedgedoc:1.12.3@sha256:0b8e647e465d29f4a0f57be91e1a9ea23b615f6e80885a4a385a9781ee41742a
+    image: linuxserver/hedgedoc:1.12.3@sha256:a7ee4433490d049ddb4ba293040bc65ecdb8dde7f222a2e2b09bddf2ec48240b
     restart: unless-stopped
     environment:
       PUID: $PUID

@@ -1,7 +1,7 @@
 name: linuxserver-jackett
 services:
   app:
-    image: linuxserver/jackett:0.25.77@sha256:ddfe0f3432ed779513c7d9a1583402738b309cb6a06c30d0e686c529c18fb089
+    image: linuxserver/jackett:0.25.89@sha256:d42da4a1991a97922a90dbb0adc1ebc8604839e818d4649b8c9e5a70474737e6
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -53,4 +53,4 @@ x-casaos:
     zh_TW: Jackett（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxserverjackett
   port_map: '9117'
-  version: 0.25.77
+  version: 0.25.89

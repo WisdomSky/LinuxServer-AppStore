@@ -1,7 +1,7 @@
 name: linuxserver-keepassxc
 services:
   app:
-    image: linuxserver/keepassxc:2.7.12@sha256:802264b25ac76776ca9cbe6cda7bb744a91a3b8d3c57b596157a5e361ac896da
+    image: linuxserver/keepassxc:2.7.12@sha256:723d50b1f9c1b310c99952a7d455927fce5d6f12e7da6c6ad1f0158921c94e01
     restart: unless-stopped
     environment:
       PUID: $PUID

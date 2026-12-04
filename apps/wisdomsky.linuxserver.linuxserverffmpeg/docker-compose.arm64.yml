@@ -1,7 +1,7 @@
 name: linuxserver-ffmpeg
 services:
   app:
-    image: linuxserver/ffmpeg:9.0.2@sha256:480cf7f11fcb4634b24740a2238e3bda3f13e960195cc75a1b5e3cdd7ced6436
+    image: linuxserver/ffmpeg:9.0.2@sha256:f087ce218e09787c8e9deaacf3501a7fa3d61cdea6934ec8b82bcf5132249d78
     restart: unless-stopped
     environment:
       PUID: $PUID
