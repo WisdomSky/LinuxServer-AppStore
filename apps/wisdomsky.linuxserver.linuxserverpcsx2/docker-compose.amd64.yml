@@ -1,7 +1,7 @@
 name: linuxserver-pcsx2
 services:
   app:
-    image: linuxserver/pcsx2:2.8.2@sha256:8b1dbe4040710a0566207644b683103c8d09696f7276701fb31bcb141eb6f2b6
+    image: linuxserver/pcsx2:2.8.2@sha256:2dc3331692a1b8027b0fbe390055b99fd31a4fe3fa2eec9c1f03d5a7b490cc40
     restart: unless-stopped
     environment:
       PUID: $PUID

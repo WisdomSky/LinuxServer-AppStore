@@ -1,7 +1,7 @@
 name: linuxserver-chromium
 services:
   app:
-    image: linuxserver/chromium:version-05819f55@sha256:1eae98dc8c27e90432bfac85b7d0ce2d0e65ba22f2ffade65e420daeea1f1114
+    image: linuxserver/chromium:version-227704bc@sha256:f9e4efb991ee08f218f83edf32ba5c291d740dfc44d1a1b1223042db42955bac
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -52,4 +52,4 @@ x-casaos:
     zh_TW: Chromium（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxserverchromium
   port_map: '3000'
-  version: version-05819f55
+  version: version-227704bc

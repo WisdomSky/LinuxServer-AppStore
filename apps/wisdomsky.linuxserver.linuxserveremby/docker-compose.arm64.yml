@@ -1,7 +1,7 @@
 name: linuxserver-emby
 services:
   app:
-    image: linuxserver/emby:4.10.2@sha256:caa02991389a478e8c8550a7e546cce223e90641b2dfcef49e72aecf06040ba1
+    image: linuxserver/emby:4.10.3@sha256:92c40377d005c1fbfdda9f43ea2c70b7a2c80b37d340f4d9e54820fe5cf8d90f
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -59,4 +59,4 @@ x-casaos:
     zh_CN: Emby（LinuxServer.io）
     zh_TW: Emby（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxserveremby
-  version: 4.10.2
+  version: 4.10.3

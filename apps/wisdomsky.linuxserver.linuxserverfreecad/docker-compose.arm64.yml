@@ -1,7 +1,7 @@
 name: linuxserver-freecad
 services:
   app:
-    image: linuxserver/freecad:1.1.4@sha256:8926a2a4a0fbfeb23922db6d204c7022b8926dceddbb760d1181238987f647ba
+    image: linuxserver/freecad:26.3.20261204@sha256:f56a684005378e7cbcd0e96151491700567ca85480f04ce08ecb866b2689ee8c
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -51,4 +51,4 @@ x-casaos:
     zh_TW: Freecad（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxserverfreecad
   port_map: '3000'
-  version: 1.1.4
+  version: 26.3.20261204

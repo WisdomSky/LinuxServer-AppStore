@@ -1,7 +1,7 @@
 name: linuxserver-ferdium
 services:
   app:
-    image: linuxserver/ferdium:7.2.3@sha256:fd732da7701a9ce3046a11e8009704bafbfb7c69d2a254b09016db129c92bda3
+    image: linuxserver/ferdium:7.2.3@sha256:b37b9a7aec35f8a19e483fb44fbe3e17eb518d23e7f4c994d99fcb0b910dd529
     restart: unless-stopped
     environment:
       PUID: $PUID

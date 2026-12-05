@@ -1,7 +1,7 @@
 name: linuxserver-nzbget
 services:
   app:
-    image: linuxserver/nzbget:26.3.20261127@sha256:b1e21b20274bf951e6fdee59d061de81cb49b909f87b40988242c783a85393c2
+    image: linuxserver/nzbget:26.3.20261204@sha256:dd0a79914601c879fff7029a10f2f046f0c90618c3bbece19cb5386834e8de80
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -53,4 +53,4 @@ x-casaos:
     zh_TW: Nzbget（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxservernzbget
   port_map: '6789'
-  version: 26.3.20261127
+  version: 26.3.20261204

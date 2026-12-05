@@ -1,7 +1,7 @@
 name: linuxserver-steam
 services:
   app:
-    image: linuxserver/steam:version-c3cad7c0@sha256:0f1cd8ae54083e97b38905e3a01232645d905f407bda0b502172dc557f5f2a8d
+    image: linuxserver/steam:version-8a26f5db@sha256:cb981dca3489b1dd70aeb0857de8717015ea63b2e745c19ce8e7bc345d67692e
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -51,4 +51,4 @@ x-casaos:
     zh_TW: Steam（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxserversteam
   port_map: '3000'
-  version: version-c3cad7c0
+  version: version-8a26f5db

@@ -1,7 +1,7 @@
 name: linuxserver-filezilla
 services:
   app:
-    image: linuxserver/filezilla:3.69.6@sha256:7bd2fa98dc76273b3fb5a6c49a472bbc292dbc84637550c458f251360bb0effd
+    image: linuxserver/filezilla:3.69.6@sha256:3ed497525bbca969be69917c02fb82383bac4851fbbf8b8e832f6bc93c4498b4
     restart: unless-stopped
     environment:
       PUID: $PUID

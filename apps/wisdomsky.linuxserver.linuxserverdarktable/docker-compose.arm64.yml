@@ -1,7 +1,7 @@
 name: linuxserver-darktable
 services:
   app:
-    image: linuxserver/darktable:25.6.2@sha256:4d8acbeddf320c606077e97692d30d82a8ac682d95a4cc77100f9fa0971e9ed9
+    image: linuxserver/darktable:25.6.2@sha256:389855318152e0f527bb182a1878af54ba5084d9cf51294dc6f77826d7ad6096
     restart: unless-stopped
     environment:
       PUID: $PUID

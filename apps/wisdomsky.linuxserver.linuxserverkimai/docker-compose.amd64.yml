@@ -1,7 +1,7 @@
 name: linuxserver-kimai
 services:
   app:
-    image: linuxserver/kimai:2.74.0@sha256:108d90c32674f4bdd1453357e91bdb50e656fd144783f6b60af82a8545eace5f
+    image: linuxserver/kimai:2.74.0@sha256:e0f97b38b836d66c06cc6ed22aaf7013306f2bcb744bdbd6f250c04726760fcd
     restart: unless-stopped
     environment:
       PUID: $PUID

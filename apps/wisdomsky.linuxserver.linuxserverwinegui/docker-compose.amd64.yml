@@ -1,7 +1,7 @@
 name: linuxserver-winegui
 services:
   app:
-    image: linuxserver/winegui:4.5.2@sha256:da125b46a60c48061767b07839a860a76b17dbf8db21ba78701067618abd327b
+    image: linuxserver/winegui:4.5.2@sha256:d4217433065e31f58d189112bcb58d1441f56aaeae088909d5930ec6560e12e9
     restart: unless-stopped
     environment:
       PUID: $PUID

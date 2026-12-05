@@ -1,7 +1,7 @@
 name: linuxserver-yaak
 services:
   app:
-    image: linuxserver/yaak:2026.9.1@sha256:4219f3e1fc92a39d43427544318f6ae2fe33c630f5d9a1bd38073067baf37d50
+    image: linuxserver/yaak:2026.9.1@sha256:0a124d7894f1de7ecd136ab72db5fb0e68611eebb852aa5e1b6f4c55146e691e
     restart: unless-stopped
     environment:
       PUID: $PUID

@@ -1,7 +1,7 @@
 name: linuxserver-webtop
 services:
   app:
-    image: linuxserver/webtop:arch-kde-version-2025-07-12@sha256:becb66806d5a90ab0b1a04e54bfd385bada89e917938f87484543f0be3d39b05
+    image: linuxserver/webtop:arch-kde-version-2025-07-12@sha256:a921422437c1c459aef06847198efa50f810499a60d7cd014d2b58f7c0632dec
     restart: unless-stopped
     environment:
       PUID: $PUID

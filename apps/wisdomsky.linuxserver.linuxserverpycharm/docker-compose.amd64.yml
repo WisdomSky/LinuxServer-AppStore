@@ -1,7 +1,7 @@
 name: linuxserver-pycharm
 services:
   app:
-    image: linuxserver/pycharm:2026.3.0@sha256:c69cf235e48ef0a34d6fd1866785715d460c84f4437a32ea4988f679b555205b
+    image: linuxserver/pycharm:2026.3.0@sha256:bd817b8cde119e7902fa8fcd9251680b9c3592bacbbbb71209c42c6eea200bd4
     restart: unless-stopped
     environment:
       PUID: $PUID

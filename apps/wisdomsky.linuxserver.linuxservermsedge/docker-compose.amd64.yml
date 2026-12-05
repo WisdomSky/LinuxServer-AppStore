@@ -1,7 +1,7 @@
 name: linuxserver-msedge
 services:
   app:
-    image: linuxserver/msedge:158.0.4370@sha256:b1f0a44f427ab6c97d05687bcf2c6af0a8a4d7d0f83cb37bb65e6db65fe3ce1b
+    image: linuxserver/msedge:158.0.4370@sha256:90e6bcafa29bd4b2bb1fd9794e544eb2d637e7ec9a0a8e88614ec295c977e4a8
     restart: unless-stopped
     environment:
       PUID: $PUID

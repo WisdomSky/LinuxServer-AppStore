@@ -1,7 +1,7 @@
 name: linuxserver-bambustudio
 services:
   app:
-    image: linuxserver/bambustudio:02.09.02@sha256:3879b585fde33849eaeaabc83809fcd80fe9755d3d7ed39ff1cf8438ccbe5165
+    image: linuxserver/bambustudio:02.09.02@sha256:2b3f32c87a1775d178cdb259f5d5d7c3a899b076d632664c6fef2fda3b7f7ee3
     restart: unless-stopped
     environment:
       PUID: $PUID

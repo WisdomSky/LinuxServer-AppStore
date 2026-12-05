@@ -1,7 +1,7 @@
 name: linuxserver-spotube
 services:
   app:
-    image: linuxserver/spotube:6.1.0@sha256:abb78985c830b1b5cb9750f97f444882c936b5f08852d426a443ccc19dabe65b
+    image: linuxserver/spotube:6.1.0@sha256:4c3d129e9a54076d8c781cbd39f6dc81bc60edbc1f2feb1068696415f5011cd6
     restart: unless-stopped
     environment:
       PUID: $PUID

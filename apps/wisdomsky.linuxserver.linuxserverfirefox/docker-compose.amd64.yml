@@ -1,7 +1,7 @@
 name: linuxserver-firefox
 services:
   app:
-    image: linuxserver/firefox:1161.0.1@sha256:5607de1ca4e7860236674c2c8bf1058239ecb44aa125db7ef5b0e8e349a5471f
+    image: linuxserver/firefox:1161.0.1@sha256:f804b9298de3ca5fd95b0c223cc2946b504d5996e8492fe4898af91a2681531d
     restart: unless-stopped
     environment:
       PUID: $PUID

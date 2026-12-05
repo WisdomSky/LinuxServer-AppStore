@@ -1,7 +1,7 @@
 name: linuxserver-zen
 services:
   app:
-    image: linuxserver/zen:1.24.3@sha256:8f5a4d8be9652545bc1110f7e474823e447aead059a2d171a22266917bca163a
+    image: linuxserver/zen:1.25.1@sha256:0305b4b0f0d7865cca8aa7a0365f999e4ff7cf75b0d75bb3b5aee7ad6c77e00d
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -51,4 +51,4 @@ x-casaos:
     zh_TW: Zen（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxserverzen
   port_map: '3000'
-  version: 1.24.3
+  version: 1.25.1

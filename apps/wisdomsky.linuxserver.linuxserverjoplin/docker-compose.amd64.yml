@@ -1,7 +1,7 @@
 name: linuxserver-joplin
 services:
   app:
-    image: linuxserver/joplin:3.7.24@sha256:0c8cc9c15dbb96b024cd3d41cb5394d806f00c5f1e30ac2096abac3f4d72c836
+    image: linuxserver/joplin:3.7.24@sha256:0e2b3d5d252c8cff856730dfc3b779899d344ebb03ebad2bd9244439e8d53150
     restart: unless-stopped
     environment:
       PUID: $PUID

@@ -1,7 +1,7 @@
 name: linuxserver-brave
 services:
   app:
-    image: linuxserver/brave:1.100.62@sha256:722acbadfb6520509f9414c7b887bffbe0bcf56dbd8e6ee78288b001c76c1f9f
+    image: linuxserver/brave:1.100.62@sha256:6479fffa0cc12789732e866810994eac827bbe2695dc003fa5cdb71c4f856559
     restart: unless-stopped
     environment:
       PUID: $PUID

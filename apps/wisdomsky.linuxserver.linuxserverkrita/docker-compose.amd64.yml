@@ -1,7 +1,7 @@
 name: linuxserver-krita
 services:
   app:
-    image: linuxserver/krita:5.3.5@sha256:a87841fc5470ca21a179fa9771d47895e38204ea5ecfb85af98749d07292e0ab
+    image: linuxserver/krita:5.3.5@sha256:dcea58919cc7c85678e5fe3275c3f9d8151c9f35767a5167932cfa110bf876f8
     restart: unless-stopped
     environment:
       PUID: $PUID

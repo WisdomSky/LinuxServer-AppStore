@@ -1,7 +1,7 @@
 name: linuxserver-lm-studio
 services:
   app:
-    image: linuxserver/lm-studio:version-2026-11-27@sha256:3440632b4036d1e2251fda032474a3d2008588859d1422b03996b58effd5de9d
+    image: linuxserver/lm-studio:version-2026-12-04@sha256:d4fd37cc8a279771e2bb0d7b634b69a9cd9bbf5d602bdc6916add297f2cc02d3
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -51,4 +51,4 @@ x-casaos:
     zh_TW: Lm studio（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxserverlmstudio
   port_map: '3000'
-  version: version-2026-11-27
+  version: version-2026-12-04

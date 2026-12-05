@@ -1,7 +1,7 @@
 name: linuxserver-calibre
 services:
   app:
-    image: linuxserver/calibre:9.20.0@sha256:8611d4e6114d03433f13812bd41a5ea30a7e86158f4156667ce32f19e0f5249a
+    image: linuxserver/calibre:9.20.0@sha256:5a9f764614171d8793bff57a1f6a370ea1516750db390b729b5406e81abf26d1
     restart: unless-stopped
     environment:
       PUID: $PUID

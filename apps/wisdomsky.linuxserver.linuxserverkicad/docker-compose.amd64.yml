@@ -1,7 +1,7 @@
 name: linuxserver-kicad
 services:
   app:
-    image: linuxserver/kicad:10.0.3@sha256:0e3040689ac22bf1bd1beb7c1b5a6100930fe83429cfa848bcb0471d81d7f86f
+    image: linuxserver/kicad:10.0.3@sha256:3681dc7104143d0b960da04b63a1992fb6afa8accc6f328cf7ac72f6d6108266
     restart: unless-stopped
     environment:
       PUID: $PUID

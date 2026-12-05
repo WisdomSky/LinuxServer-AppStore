@@ -1,7 +1,7 @@
 name: linuxserver-wireshark
 services:
   app:
-    image: linuxserver/wireshark:4.6.9@sha256:59a924bb84761263306b1efd59cd70dde526d094a455d7d136489a6d533d3e02
+    image: linuxserver/wireshark:4.6.9@sha256:6e7013111998fb020ee451b159380ae04876fee60237d803db9dcac3fc6de652
     restart: unless-stopped
     environment:
       PUID: $PUID

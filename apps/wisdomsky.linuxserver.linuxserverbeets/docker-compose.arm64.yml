@@ -1,7 +1,7 @@
 name: linuxserver-beets
 services:
   app:
-    image: linuxserver/beets:2.14.1@sha256:3bda76200e703a8d841de8ebba88871c5c5d63e651f0529dc2672b6b13ae850d
+    image: linuxserver/beets:2.14.1@sha256:c3118539b21bac80e6eeb1caaf586b8f53a9cc26f10538c28c9840c7224aa75b
     restart: unless-stopped
     environment:
       PUID: $PUID
