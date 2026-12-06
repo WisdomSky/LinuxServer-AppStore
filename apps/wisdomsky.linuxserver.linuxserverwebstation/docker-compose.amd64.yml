@@ -1,7 +1,7 @@
 name: linuxserver-webstation
 services:
   app:
-    image: linuxserver/webstation:0.16.1-romm@sha256:eaa596688ff4954e4fa1907689ea1fab83e59c680c9518b21c84ab79b4acbd32
+    image: linuxserver/webstation:0.17.0-romm@sha256:d5a365d37aedb67593879d228d4d0b4ead139b6fea1eb28102c5368de6ec556a
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -51,4 +51,4 @@ x-casaos:
     zh_TW: Webstation（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxserverwebstation
   port_map: '3000'
-  version: 0.16.1-romm
+  version: 0.17.0-romm

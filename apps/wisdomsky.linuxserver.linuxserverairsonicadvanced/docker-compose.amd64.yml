@@ -1,7 +1,7 @@
 name: linuxserver-airsonic-advanced
 services:
   app:
-    image: linuxserver/airsonic-advanced:11.1.4@sha256:2f54685eb3748183d6c90298ce64170faa4226603d2de13568c2318e7e1ad453
+    image: linuxserver/airsonic-advanced:11.1.4@sha256:b02f720eacf9145eb60aab57d3e744eb919ca03fe07ab8fcdeeb0c87b6fff476
     restart: unless-stopped
     environment:
       PUID: $PUID

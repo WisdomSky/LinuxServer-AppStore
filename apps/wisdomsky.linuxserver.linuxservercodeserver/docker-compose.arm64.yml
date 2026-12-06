@@ -1,7 +1,7 @@
 name: linuxserver-code-server
 services:
   app:
-    image: linuxserver/code-server:4.146.0@sha256:68f310289de58819bd80e33066b01edfe9d1011a4ed54dc184e6127696b39ebd
+    image: linuxserver/code-server:4.146.0@sha256:cd70776de574e71be80aaa5400ba6d25426849ce24240b7fc1155c1080b5aeb4
     restart: unless-stopped
     environment:
       PUID: $PUID
