@@ -12,13 +12,13 @@
   "title": "Modmanager (LinuxServer.io)",
   "base_url": "https://cdn.jsdelivr.net/gh/WisdomSky/LinuxServer-AppStore@gh-pages",
   "id": "wisdomsky.linuxserver.linuxservermodmanager",
-  "version": "version-2b66ac75",
+  "version": "version-0f82c542",
   "categories": [
     "others"
   ],
   "min_memory": 0,
   "min_image_size": {
-    "amd64": 23513975,
-    "arm64": 23516772
+    "amd64": 23522427,
+    "arm64": 23521488
   }
 }

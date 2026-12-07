@@ -1,7 +1,7 @@
 name: linuxserver-lollypop
 services:
   app:
-    image: linuxserver/lollypop:1.4.45@sha256:350b34fa2b64258bb3de4c32c7cbbfea0495438508c7944205f11dd51bfca204
+    image: linuxserver/lollypop:1.4.49@sha256:7c1bf7d7a0b75331b06b0883c1ec1c8e795840af9366c946e3d7e58e91beb6be
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -51,4 +51,4 @@ x-casaos:
     zh_TW: Lollypop（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxserverlollypop
   port_map: '3000'
-  version: 1.4.45
+  version: 1.4.49

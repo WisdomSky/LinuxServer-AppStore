@@ -1,7 +1,7 @@
 name: linuxserver-grocy
 services:
   app:
-    image: linuxserver/grocy:4.7.1@sha256:a9cbadf89f2133add9cbcc49a0da3f5d053fe2e839e796b9d5f99db8d2f8711d
+    image: linuxserver/grocy:4.7.1@sha256:d8ca0e8c99bd63889e0353580fb230d8b6675e8725fe1f9f304a72cfaa50c15e
     restart: unless-stopped
     environment:
       PUID: $PUID

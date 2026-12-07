@@ -1,7 +1,7 @@
 name: linuxserver-kicad
 services:
   app:
-    image: linuxserver/kicad:10.0.3
+    image: linuxserver/kicad:10.0.8
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -51,4 +51,4 @@ x-casaos:
     zh_TW: Kicad（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxserverkicad
   port_map: '3000'
-  version: 10.0.3
+  version: 10.0.8

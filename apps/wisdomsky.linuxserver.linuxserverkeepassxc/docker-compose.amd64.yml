@@ -1,7 +1,7 @@
 name: linuxserver-keepassxc
 services:
   app:
-    image: linuxserver/keepassxc:2.7.12@sha256:a56f1a661138f0d77d3a02d29e2be8c803cf1fb276f360d36f3f76615a93e2a5
+    image: linuxserver/keepassxc:2.8.0@sha256:11ca96bda33fad9cc2d245fb12f6e839e38ae7db9315ddb302035ba12a17b817
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -51,4 +51,4 @@ x-casaos:
     zh_TW: Keepassxc（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxserverkeepassxc
   port_map: '3000'
-  version: 2.7.12
+  version: 2.8.0

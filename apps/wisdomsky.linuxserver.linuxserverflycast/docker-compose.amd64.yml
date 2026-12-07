@@ -1,7 +1,7 @@
 name: linuxserver-flycast
 services:
   app:
-    image: linuxserver/flycast:2.7.20261129@sha256:eb301f321cc660fed1b46517d276051207c8632003f6a38694a881598f5537a4
+    image: linuxserver/flycast:2.7.20261206@sha256:9507f8f89bb1e9ac55b845d738754f71728baa8de8c767096f1582ea0d44e21d
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -51,4 +51,4 @@ x-casaos:
     zh_TW: Flycast（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxserverflycast
   port_map: '3000'
-  version: 2.7.20261129
+  version: 2.7.20261206

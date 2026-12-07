@@ -1,7 +1,7 @@
 name: linuxserver-pydio-cells
 services:
   app:
-    image: linuxserver/pydio-cells:5.1.1@sha256:498a17f24dfffd0c839afdfc146ecfd6b0d2d253fc98929f79c9d685f1301af1
+    image: linuxserver/pydio-cells:5.1.2@sha256:ab50a0eed067628a746f3ecb97283b74067bd8369a29e1bd2f96d07d5bffa886
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -50,4 +50,4 @@ x-casaos:
     zh_TW: Pydio cells（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxserverpydiocells
   port_map: '8080'
-  version: 5.1.1
+  version: 5.1.2

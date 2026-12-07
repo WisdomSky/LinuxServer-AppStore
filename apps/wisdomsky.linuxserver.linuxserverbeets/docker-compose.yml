@@ -1,7 +1,7 @@
 name: linuxserver-beets
 services:
   app:
-    image: linuxserver/beets:2.14.1
+    image: linuxserver/beets:2.15.0
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -54,4 +54,4 @@ x-casaos:
     zh_TW: Beets（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxserverbeets
   port_map: '8337'
-  version: 2.14.1
+  version: 2.15.0

@@ -1,7 +1,7 @@
 name: linuxserver-librespeed
 services:
   app:
-    image: linuxserver/librespeed:6.3.1@sha256:2552065dca5df61cef3467266c03f81b6e88c22e2747573dd39cf491f907d9bc
+    image: linuxserver/librespeed:6.3.1@sha256:a7b3da18a8af18dd272a615536485b66033d75680fcf2d1396b78cfff060a236
     restart: unless-stopped
     environment:
       PUID: $PUID

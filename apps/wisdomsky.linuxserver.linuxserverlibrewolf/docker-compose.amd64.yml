@@ -1,7 +1,7 @@
 name: linuxserver-librewolf
 services:
   app:
-    image: linuxserver/librewolf:161.0.1@sha256:706121aa1f4eb93b9b06cc7a4723ce97f5c3f5d1c1a9b72e2ac7d84b7b1b568b
+    image: linuxserver/librewolf:161.0.1@sha256:ed0dfdf9e75003af421ecaa21d301080077beccd5fea189d2ece899c81f70fe6
     restart: unless-stopped
     environment:
       PUID: $PUID

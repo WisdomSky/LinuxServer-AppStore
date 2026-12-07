@@ -12,13 +12,13 @@
   "title": "Rustdesk (LinuxServer.io)",
   "base_url": "https://cdn.jsdelivr.net/gh/WisdomSky/LinuxServer-AppStore@gh-pages",
   "id": "wisdomsky.linuxserver.linuxserverrustdesk",
-  "version": "1.5.3",
+  "version": "1.5.4",
   "categories": [
     "others"
   ],
   "min_memory": 0,
   "min_image_size": {
-    "amd64": 583187709,
-    "arm64": 558534298
+    "amd64": 583681533,
+    "arm64": 559009845
   }
 }

@@ -1,7 +1,7 @@
 name: linuxserver-code-server
 services:
   app:
-    image: linuxserver/code-server:4.146.0@sha256:582b2698a0f5b035e924e13aa92a67f610afe1d1977b2ccc96caff21e848a8b9
+    image: linuxserver/code-server:4.149.0@sha256:958c145fa74edea416053fecf40c375d82c72addddaf37f7dba9b164005ead1d
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -55,4 +55,4 @@ x-casaos:
     zh_TW: Code server（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxservercodeserver
   port_map: '8443'
-  version: 4.146.0
+  version: 4.149.0

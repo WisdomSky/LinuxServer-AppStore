@@ -1,7 +1,7 @@
 name: linuxserver-inkscape
 services:
   app:
-    image: linuxserver/inkscape:1.4.2@sha256:a4de90ecc37a20ccf3eba7a7fb76611a2bf0ed6658aa517f0ce8da7226f465ab
+    image: linuxserver/inkscape:1.4.2@sha256:59a90825420ce3bc0e236cf6e1166415caf037d033415e0dceabdd3801db4aaa
     restart: unless-stopped
     environment:
       PUID: $PUID

@@ -1,7 +1,7 @@
 name: linuxserver-gitqlient
 services:
   app:
-    image: linuxserver/gitqlient:1.6.3@sha256:82435667c3b541361ea22fc9dc9f95ce8dcdf5c54e960524b9e9b9e1533c4b2c
+    image: linuxserver/gitqlient:1.6.3@sha256:4a39e9926ea69e14aac5bc1b7050a806e4ee4c09dca96139d9a2d3d5ef4104f9
     restart: unless-stopped
     environment:
       PUID: $PUID

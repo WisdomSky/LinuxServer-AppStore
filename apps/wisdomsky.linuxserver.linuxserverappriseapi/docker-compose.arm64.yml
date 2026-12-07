@@ -1,7 +1,7 @@
 name: linuxserver-apprise-api
 services:
   app:
-    image: linuxserver/apprise-api:2.2.0@sha256:3250544cd6f21cdc14c366c861805b23fdcca2086ef444c574e5db54dacae41f
+    image: linuxserver/apprise-api:2.4.0@sha256:038a3498bba49db23ba75f93da030f99fb9d00dd7df30637d89cad6169523710
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -52,4 +52,4 @@ x-casaos:
     zh_TW: Apprise api（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxserverappriseapi
   port_map: '8000'
-  version: 2.2.0
+  version: 2.4.0

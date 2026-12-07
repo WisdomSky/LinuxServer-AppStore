@@ -1,7 +1,7 @@
 name: linuxserver-signal
 services:
   app:
-    image: linuxserver/signal:8.37.0@sha256:ac8785fd61c06773d38186a01d60ae358da203e244f7ebdacdf90b3415eb0e19
+    image: linuxserver/signal:8.37.0@sha256:a30a123e8e42b4f05cdf73c68d23684ecc514c94c61acc415c9568023c4e6128
     restart: unless-stopped
     environment:
       PUID: $PUID
