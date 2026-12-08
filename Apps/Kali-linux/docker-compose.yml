@@ -1,7 +1,7 @@
 name: linuxserver-kali-linux
 services:
   app:
-    image: linuxserver/kali-linux:version-04f2f4f6
+    image: linuxserver/kali-linux:version-1e5d76a9
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -125,4 +125,4 @@ x-casaos:
   category: Others
   id: wisdomsky.linuxserver.linuxserverkalilinux
   port_map: '3000'
-  version: version-04f2f4f6
+  version: version-1e5d76a9
