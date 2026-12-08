@@ -1,7 +1,7 @@
 name: linuxserver-mstream
 services:
   app:
-    image: linuxserver/mstream:6.35.0@sha256:b9a3b3353c0ee8d65dcef4d6ca51a97b3b6291df4ed06b4a9729e1410441a4db
+    image: linuxserver/mstream:6.35.1@sha256:b84d78e1c0d22e550166de245f432166d66b6b7b915f227a326968b49e1260e1
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -51,4 +51,4 @@ x-casaos:
     zh_TW: Mstream（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxservermstream
   port_map: '3000'
-  version: 6.35.0
+  version: 6.35.1

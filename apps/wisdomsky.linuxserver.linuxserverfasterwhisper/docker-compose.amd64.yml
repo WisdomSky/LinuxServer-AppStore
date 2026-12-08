@@ -1,7 +1,7 @@
 name: linuxserver-faster-whisper
 services:
   app:
-    image: linuxserver/faster-whisper:3.10.1@sha256:3b473afe4dd92020c6bf3a0687d47dd9e87312f8cb88e8a014be660a5c116ea7
+    image: linuxserver/faster-whisper:3.11.1@sha256:b1c6680a615220c3425965d35cf9d9c4ba06ae5a68a3d9241a19764d508aba18
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -53,4 +53,4 @@ x-casaos:
     zh_TW: Faster whisper（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxserverfasterwhisper
   port_map: '10300'
-  version: 3.10.1
+  version: 3.11.1

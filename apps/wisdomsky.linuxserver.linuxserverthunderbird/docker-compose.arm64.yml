@@ -1,7 +1,7 @@
 name: linuxserver-thunderbird
 services:
   app:
-    image: linuxserver/thunderbird:1140.17.0@sha256:ce6fcacb1f6009b349921edad09364709cd3bc5cd2820886383c43a3a5c643ca
+    image: linuxserver/thunderbird:1140.17.0@sha256:b34daa329b9b2d47c9fc7817b0f77eab64954a2a0ea04bc463612bd80549a23f
     restart: unless-stopped
     environment:
       PUID: $PUID

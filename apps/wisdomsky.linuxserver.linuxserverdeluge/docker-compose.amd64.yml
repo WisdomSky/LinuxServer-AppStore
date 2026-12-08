@@ -1,7 +1,7 @@
 name: linuxserver-deluge
 services:
   app:
-    image: linuxserver/deluge:2.2.0@sha256:7dc700659710cb84c2ec1b837a1bf370cd120b814950e0aac8f51a72746f94c8
+    image: linuxserver/deluge:2.2.0@sha256:f55eb30ed039c6102c87c3918f3899158873eda112f91880742b83b6db416ec6
     restart: unless-stopped
     environment:
       PUID: $PUID

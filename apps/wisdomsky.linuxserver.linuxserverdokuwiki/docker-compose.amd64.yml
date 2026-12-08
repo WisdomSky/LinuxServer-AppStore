@@ -1,7 +1,7 @@
 name: linuxserver-dokuwiki
 services:
   app:
-    image: linuxserver/dokuwiki:version-2026-07-14c@sha256:073f31de4934d133873c2aa5d9a9b86da89bae3a18a2c419754441b6bf469640
+    image: linuxserver/dokuwiki:version-2026-07-14d@sha256:fd559bca823810c2187101c75122b76306224a1413402d1db434d85244f7ad71
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -51,4 +51,4 @@ x-casaos:
     zh_TW: Dokuwiki（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxserverdokuwiki
   port_map: '80'
-  version: version-2026-07-14c
+  version: version-2026-07-14d

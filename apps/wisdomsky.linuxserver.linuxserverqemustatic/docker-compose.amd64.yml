@@ -1,7 +1,7 @@
 name: linuxserver-qemu-static
 services:
   app:
-    image: linuxserver/qemu-static:10.0.13@sha256:177b38abf086897eae5a4d1138d738b077eb26b4324f8bee440900fa2dbad681
+    image: linuxserver/qemu-static:10.0.13@sha256:2ee1ed1dc2902e573ca1ea9f73108c7d94471c6b0b7694163c00d609c0826ce0
     restart: unless-stopped
     environment:
       PUID: $PUID

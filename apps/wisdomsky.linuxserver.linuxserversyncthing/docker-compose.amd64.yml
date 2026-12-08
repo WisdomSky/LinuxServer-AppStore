@@ -1,7 +1,7 @@
 name: linuxserver-syncthing
 services:
   app:
-    image: linuxserver/syncthing:2.1.7@sha256:c8ced6f23146a003e7bf40f5e0765810aa54fe559695b1c4194d5c0d84dfc215
+    image: linuxserver/syncthing:2.2.0@sha256:a7453c39ed03395a90eee25fc02d856d79b6c36e2e5f6ac1f7ec2272a7258688
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -62,4 +62,4 @@ x-casaos:
     zh_CN: Syncthing（LinuxServer.io）
     zh_TW: Syncthing（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxserversyncthing
-  version: 2.1.7
+  version: 2.2.0

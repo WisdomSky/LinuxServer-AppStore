@@ -1,7 +1,7 @@
 name: linuxserver-craft-apps
 services:
   app:
-    image: linuxserver/craft-apps:0.24.2@sha256:7d3f2636b00edaede3dfa44a96908497eec7a362e1c48e84d3d528aadc5b81f3
+    image: linuxserver/craft-apps:0.24.3@sha256:5df02bebae3b7ea10caa2d5a57d556bfaf3169ed82369cde885ba54e124081bb
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -25,4 +25,4 @@ x-casaos:
     en_US: Craft apps (LinuxServer.io)
   id: wisdomsky.linuxserver.linuxservercraftapps
   port_map: '3000'
-  version: 0.24.2
+  version: 0.24.3

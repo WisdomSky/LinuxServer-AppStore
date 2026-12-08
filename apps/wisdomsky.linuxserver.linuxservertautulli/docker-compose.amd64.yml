@@ -1,7 +1,7 @@
 name: linuxserver-tautulli
 services:
   app:
-    image: linuxserver/tautulli:2.19.1@sha256:03751621e908dec9d0c90ed11443e4c7fe78c956a1548ab2a31c02cfc0622e73
+    image: linuxserver/tautulli:2.19.2@sha256:2cd3b1e371a21752667df589b0c7a6bf6849fa388ae7644147dd6b9cba557eb6
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -48,4 +48,4 @@ x-casaos:
     zh_TW: Tautulli（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxservertautulli
   port_map: '8181'
-  version: 2.19.1
+  version: 2.19.2

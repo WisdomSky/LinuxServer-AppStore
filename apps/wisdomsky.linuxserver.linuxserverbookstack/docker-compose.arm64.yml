@@ -1,7 +1,7 @@
 name: linuxserver-bookstack
 services:
   app:
-    image: linuxserver/bookstack:26.09.3@sha256:a52d71cc55c1baf0506d03749329fd9431970d832168e3aa88d40a6849cbd677
+    image: linuxserver/bookstack:26.09.3@sha256:8251bf8f19ba1bb06a3102ab51891d2608a81bd35a7287c980e3f9223ac570ca
     restart: unless-stopped
     environment:
       PUID: $PUID

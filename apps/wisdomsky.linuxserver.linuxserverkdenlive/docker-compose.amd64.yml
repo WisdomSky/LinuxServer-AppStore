@@ -1,7 +1,7 @@
 name: linuxserver-kdenlive
 services:
   app:
-    image: linuxserver/kdenlive:26.08.3@sha256:478eec7d208eff6747d543bf9fcbd37df48d3ee1037c6d6eafc8ecd015ac1295
+    image: linuxserver/kdenlive:26.08.3@sha256:4774168b12cc3779a69ba2b1c3c7a8662d6cb799d3057f38fe4df3f47f06ba21
     restart: unless-stopped
     environment:
       PUID: $PUID
