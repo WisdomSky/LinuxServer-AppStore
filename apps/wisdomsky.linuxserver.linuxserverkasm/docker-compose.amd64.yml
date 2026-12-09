@@ -1,7 +1,7 @@
 name: linuxserver-kasm
 services:
   app:
-    image: linuxserver/kasm:1.19.0@sha256:b72e3251158288248614962598cd9b12c4a57e08229a40d8dd6146f363ac5d7d
+    image: linuxserver/kasm:1.19.0@sha256:6017ac33ddd0d12706e566131f41aab1e5bef4dee553e41e6bc2ffdcf3f8dff3
     restart: unless-stopped
     environment:
       KASM_PORT: ''

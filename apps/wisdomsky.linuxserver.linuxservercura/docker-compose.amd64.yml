@@ -1,7 +1,7 @@
 name: linuxserver-cura
 services:
   app:
-    image: linuxserver/cura:5.14.0@sha256:d2fc7403ea0ead3c677407f6a214b3492e9c28ed20cdb0b2a95b78cda3ddd7f2
+    image: linuxserver/cura:5.14.1@sha256:967fc2c219e686e95cfc18d399b682bb6b743873ffed91856d0be17755b83841
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -51,4 +51,4 @@ x-casaos:
     zh_TW: Cura（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxservercura
   port_map: '3000'
-  version: 5.14.0
+  version: 5.14.1

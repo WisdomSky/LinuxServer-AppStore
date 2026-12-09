@@ -1,7 +1,7 @@
 name: linuxserver-nextcloud
 services:
   app:
-    image: linuxserver/nextcloud:35.0.3@sha256:7adaa7f81dc8f2a8173ca35106839c748259355f9363799ad2faeb11e912a823
+    image: linuxserver/nextcloud:35.0.3@sha256:d3773e1e45d4883dc01baad716ada38e4be92916e1b00ab6ec9bc412e0373d9e
     restart: unless-stopped
     environment:
       PUID: $PUID

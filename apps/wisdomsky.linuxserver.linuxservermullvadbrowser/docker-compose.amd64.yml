@@ -1,7 +1,7 @@
 name: linuxserver-mullvad-browser
 services:
   app:
-    image: linuxserver/mullvad-browser:16.0.3@sha256:7f3ca76ba010ec13c22a063a58293554d2319c592ce7c3c1504a896087a5eb33
+    image: linuxserver/mullvad-browser:16.0.4@sha256:2405c2675f09a4ce613552db4db2284c28701ef2a32a90b404d44cca72720191
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -58,4 +58,4 @@ x-casaos:
     zh_TW: Mullvad browser（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxservermullvadbrowser
   port_map: '3000'
-  version: 16.0.3
+  version: 16.0.4

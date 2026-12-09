@@ -1,7 +1,7 @@
 name: linuxserver-ddclient
 services:
   app:
-    image: linuxserver/ddclient:4.0.0@sha256:ff8d4d9e37151b9cce9597921b7e43b5722f0cfc3000e6ac8737006b5cad10f8
+    image: linuxserver/ddclient:4.0.0@sha256:fe0aff6d337780c904d7654105aebea7347ed4f7fcf0c3940f0b434bc932f836
     restart: unless-stopped
     environment:
       PUID: $PUID

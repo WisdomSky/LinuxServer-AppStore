@@ -1,7 +1,7 @@
 name: linuxserver-ppsspp
 services:
   app:
-    image: linuxserver/ppsspp:1.20.4@sha256:7133190844c143b946403c4e01ca93c9f1bf097dadc00eeba7ee1eb9f86b27b3
+    image: linuxserver/ppsspp:1.20.4@sha256:ec8a52df8f9a771c3e9226533549789208c3933f6b3bb0ca594b0e79cc5d7fab
     restart: unless-stopped
     environment:
       PUID: $PUID

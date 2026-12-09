@@ -12,13 +12,13 @@
   "title": "Grav (LinuxServer.io)",
   "base_url": "https://cdn.jsdelivr.net/gh/WisdomSky/LinuxServer-AppStore@gh-pages",
   "id": "wisdomsky.linuxserver.linuxservergrav",
-  "version": "2.2.40",
+  "version": "2.2.41",
   "categories": [
     "developer"
   ],
   "min_memory": 0,
   "min_image_size": {
-    "amd64": 65567081,
-    "arm64": 66474225
+    "amd64": 62630818,
+    "arm64": 63213695
   }
 }

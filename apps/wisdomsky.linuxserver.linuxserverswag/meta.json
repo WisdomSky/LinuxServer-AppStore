@@ -12,13 +12,13 @@
   "title": "Swag (LinuxServer.io)",
   "base_url": "https://cdn.jsdelivr.net/gh/WisdomSky/LinuxServer-AppStore@gh-pages",
   "id": "wisdomsky.linuxserver.linuxserverswag",
-  "version": "5.10.0",
+  "version": "5.11.0",
   "categories": [
     "networking"
   ],
   "min_memory": 0,
   "min_image_size": {
-    "amd64": 166760893,
-    "arm64": 167109510
+    "amd64": 164368684,
+    "arm64": 164400344
   }
 }

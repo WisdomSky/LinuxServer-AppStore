@@ -1,7 +1,7 @@
 name: linuxserver-mariadb
 services:
   app:
-    image: linuxserver/mariadb:11.8.10@sha256:5f44b7e2647fc98e67b48f9bd296efbedf486625db252aa312dd22cd62bba1e2
+    image: linuxserver/mariadb:11.8.10@sha256:fa27ae57828876adcf63fa1f3808e1d4354f5d00028f4996d68201d76358291d
     restart: unless-stopped
     environment:
       PUID: $PUID

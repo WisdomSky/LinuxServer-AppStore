@@ -1,7 +1,7 @@
 name: linuxserver-rustdesk
 services:
   app:
-    image: linuxserver/rustdesk:1.5.4@sha256:217f3951eba688e82d0061aa483686dda04532a1adc13092c29251ec7aafa5a1
+    image: linuxserver/rustdesk:1.5.5@sha256:bc38e04a9f5788433c3c7d128a52bab89d05ceb0aaa5a79b0bb3f3d90e7982ab
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -51,4 +51,4 @@ x-casaos:
     zh_TW: Rustdesk（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxserverrustdesk
   port_map: '3000'
-  version: 1.5.4
+  version: 1.5.5

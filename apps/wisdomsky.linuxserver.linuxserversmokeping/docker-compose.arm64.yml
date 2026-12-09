@@ -1,7 +1,7 @@
 name: linuxserver-smokeping
 services:
   app:
-    image: linuxserver/smokeping:2.9.0@sha256:a11bf17fae05967a115825e8adc8e051a8f7e1bf31810f89a961a52ca27c3ce0
+    image: linuxserver/smokeping:2.9.0@sha256:4fe23c885e46eeb663257c9b27a0dc21f4d3ec4703c8aa8a8d2e505f1d37aed0
     restart: unless-stopped
     environment:
       PUID: $PUID

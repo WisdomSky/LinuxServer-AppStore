@@ -1,7 +1,7 @@
 name: linuxserver-netbox
 services:
   app:
-    image: linuxserver/netbox:4.7.6@sha256:d0731a9ef0531f4794ca618a048aa22ec26279cb406e4343145957d6c86bde63
+    image: linuxserver/netbox:4.7.7@sha256:ce1be0e672ec41262d9053aae4558eae6f34d83c3ecad472332f482206f2aba5
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -70,4 +70,4 @@ x-casaos:
     zh_TW: Netbox（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxservernetbox
   port_map: '8000'
-  version: 4.7.6
+  version: 4.7.7
