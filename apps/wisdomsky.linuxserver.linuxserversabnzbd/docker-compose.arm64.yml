@@ -1,7 +1,7 @@
 name: linuxserver-sabnzbd
 services:
   app:
-    image: linuxserver/sabnzbd:5.2.0-unstable@sha256:d097ac2a9a7e1d49b239a25a9208c10742aec87c9f3c2002afb7be61f69042d9
+    image: linuxserver/sabnzbd:5.1.3@sha256:d6369423e076f4570b6a4aa8efa05978f2d0b6d14b20a20cead2d6751d112ae9
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -54,4 +54,4 @@ x-casaos:
     zh_TW: Sabnzbd（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxserversabnzbd
   port_map: '8080'
-  version: 5.2.0-unstable
+  version: 5.1.3

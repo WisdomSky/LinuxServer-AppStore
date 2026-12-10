@@ -1,7 +1,7 @@
 name: linuxserver-rpcs3
 services:
   app:
-    image: linuxserver/rpcs3:version-build-b42e424bfda29b12c35a9f7f704d5a4edb304e01@sha256:f82e8b6b0d98ea42bfd09081a706f6cc433e8a2ee5ac694e8ac19b93063248fa
+    image: linuxserver/rpcs3:version-build-10714e5f6158ae72c1cd444dda3d524ce29b156b@sha256:f213c84a1510e979af3315eaaa1ce179b21e86484b25691d26fbc8e718c3403c
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -51,4 +51,4 @@ x-casaos:
     zh_TW: Rpcs3（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxserverrpcs3
   port_map: '3000'
-  version: version-build-b42e424bfda29b12c35a9f7f704d5a4edb304e01
+  version: version-build-10714e5f6158ae72c1cd444dda3d524ce29b156b

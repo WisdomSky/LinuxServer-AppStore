@@ -1,7 +1,7 @@
 name: linuxserver-blender
 services:
   app:
-    image: linuxserver/blender:5.3.0@sha256:b74a0b31471806b27be0032e1f7e372582016385a7d3c602297baebd261442a8
+    image: linuxserver/blender:5.3.1@sha256:1161ac69ec2365cd614eca8aeb6a26c7e96ae515ce8325838bdcc40beaa0b172
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -51,4 +51,4 @@ x-casaos:
     zh_TW: Blender（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxserverblender
   port_map: '3000'
-  version: 5.3.0
+  version: 5.3.1

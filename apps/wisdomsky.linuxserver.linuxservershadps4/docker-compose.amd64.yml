@@ -1,7 +1,7 @@
 name: linuxserver-shadps4
 services:
   app:
-    image: linuxserver/shadps4:version-shadPS4QtLauncher-2026-12-07-cd9bd5141fc06911617f4a4dfb9dd641f06875b4@sha256:b7fec8455a15dc24b80aa13efd542b037dca9cb39d5665298af4057fc2768936
+    image: linuxserver/shadps4:version-shadPS4QtLauncher-2026-12-09-26c7ee623dabb8f2999d5f90ebabc69932239126@sha256:5d9bfeaeb0696673a17d9c365b1e93d6c98abdf84b99a28c348b3e4c82931156
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -51,4 +51,4 @@ x-casaos:
     zh_TW: Shadps4（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxservershadps4
   port_map: '3000'
-  version: version-shadPS4QtLauncher-2026-12-07-cd9bd5141fc06911617f4a4dfb9dd641f06875b4
+  version: version-shadPS4QtLauncher-2026-12-09-26c7ee623dabb8f2999d5f90ebabc69932239126
