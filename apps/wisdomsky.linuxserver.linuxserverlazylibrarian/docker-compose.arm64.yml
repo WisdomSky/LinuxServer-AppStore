@@ -1,7 +1,7 @@
 name: linuxserver-lazylibrarian
 services:
   app:
-    image: linuxserver/lazylibrarian:version-6329e8c3@sha256:6cad03e85df6785f50a6685a740cd7717441bc81479142d04cc538b9d33b4294
+    image: linuxserver/lazylibrarian:version-156467e9@sha256:04ddb31b324236aef38e72646ecbc46f098f7e30607c32ab28dc83f0dc698341
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -55,4 +55,4 @@ x-casaos:
     zh_TW: Lazylibrarian（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxserverlazylibrarian
   port_map: '5299'
-  version: version-6329e8c3
+  version: version-156467e9

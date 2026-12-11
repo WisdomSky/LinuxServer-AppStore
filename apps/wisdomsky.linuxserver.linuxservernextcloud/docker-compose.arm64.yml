@@ -1,7 +1,7 @@
 name: linuxserver-nextcloud
 services:
   app:
-    image: linuxserver/nextcloud:35.0.3@sha256:936d7374fc32bd213370d4b69547ddd5a1f4e19cd08dd4e0c96bcfacfa9b2968
+    image: linuxserver/nextcloud:35.0.4@sha256:92a0bc6af48d6d33fa96012009efee5a65a37aa82481b1d66283b40b927c65e3
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -54,4 +54,4 @@ x-casaos:
     zh_TW: Nextcloud（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxservernextcloud
   port_map: '80'
-  version: 35.0.3
+  version: 35.0.4

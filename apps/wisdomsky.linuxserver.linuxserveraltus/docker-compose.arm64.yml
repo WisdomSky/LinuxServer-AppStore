@@ -1,7 +1,7 @@
 name: linuxserver-altus
 services:
   app:
-    image: linuxserver/altus:5.9.0@sha256:4756c466819ea00144c034e5cfae6244c62663bf07a59b17aebab3e611ff5e7b
+    image: linuxserver/altus:5.10.0@sha256:e9a4f423145ea7b867f1a3eca79031fe595da48bd9ff7b9a2afc81711f43fe59
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -51,4 +51,4 @@ x-casaos:
     zh_TW: Altus（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxserveraltus
   port_map: '3000'
-  version: 5.9.0
+  version: 5.10.0

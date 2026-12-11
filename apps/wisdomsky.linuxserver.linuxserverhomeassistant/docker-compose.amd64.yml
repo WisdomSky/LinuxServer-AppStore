@@ -1,7 +1,7 @@
 name: linuxserver-homeassistant
 services:
   app:
-    image: linuxserver/homeassistant:2026.12.1@sha256:da9fea863cf34f7dea45bffac9209c3924a1270832bf9872734852767b7a149c
+    image: linuxserver/homeassistant:2026.12.2@sha256:acfcb49bcbd87db1b325ecd177827461f342a28fa604a75aa4a0f9c0f69a56e1
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -48,4 +48,4 @@ x-casaos:
     zh_TW: Homeassistant（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxserverhomeassistant
   port_map: '8123'
-  version: 2026.12.1
+  version: 2026.12.2

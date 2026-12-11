@@ -1,7 +1,7 @@
 name: linuxserver-vscodium-web
 services:
   app:
-    image: linuxserver/vscodium-web:1.143.17232@sha256:9bf53a5ff1ced89f7d951cf795c5eeb0b7d51eb89fc0df3fd52a5bbd0ad28a99
+    image: linuxserver/vscodium-web:1.143.17232@sha256:03e310d0e0f0492b6a680d9152e01e347c8eb2c644d933e6639946af61d5d584
     restart: unless-stopped
     environment:
       PUID: $PUID

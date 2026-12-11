@@ -1,7 +1,7 @@
 name: linuxserver-rsnapshot
 services:
   app:
-    image: linuxserver/rsnapshot:1.4.5@sha256:a6b8de89d0ac2d645c5e2f32d59a96be3ee0b7b0b90456c2644add8ecffeaf9b
+    image: linuxserver/rsnapshot:1.4.5@sha256:aa269cf7c30ef855a834c22663b1203149a42051c27a3362a2060342f413d617
     restart: unless-stopped
     environment:
       PUID: $PUID

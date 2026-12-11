@@ -1,7 +1,7 @@
 name: linuxserver-nginx
 services:
   app:
-    image: linuxserver/nginx:1.30.8@sha256:74446468e32361e1efc6d2f9bc9f56710bc2ba2ac3f4b46daa940cdfb134729f
+    image: linuxserver/nginx:1.30.9@sha256:11c7b40b91c3749418a0cd4735389967206d47ced169d0e20fab8e02c3b10688
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -53,4 +53,4 @@ x-casaos:
     zh_TW: Nginx（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxservernginx
   port_map: '80'
-  version: 1.30.8
+  version: 1.30.9

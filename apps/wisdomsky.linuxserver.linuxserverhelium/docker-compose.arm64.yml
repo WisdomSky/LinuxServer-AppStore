@@ -1,7 +1,7 @@
 name: linuxserver-helium
 services:
   app:
-    image: linuxserver/helium:0.22.7@sha256:87c83b1cb3703350065f7ca53929a37c5157571435a1e0ff9d20dd4df4e461f5
+    image: linuxserver/helium:0.23.1@sha256:34860ca9637306d59f881c71ac4733fdb0ef5f6b011eed5e6b4c11fa7be805c9
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -52,4 +52,4 @@ x-casaos:
     zh_TW: Helium（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxserverhelium
   port_map: '3000'
-  version: 0.22.7
+  version: 0.23.1

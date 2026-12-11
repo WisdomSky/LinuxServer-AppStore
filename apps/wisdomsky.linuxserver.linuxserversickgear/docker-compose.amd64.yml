@@ -1,7 +1,7 @@
 name: linuxserver-sickgear
 services:
   app:
-    image: linuxserver/sickgear:3.37.11@sha256:f62dcfdce496edcb1a892047e0e9dcb87c2e233484d89452d8d26533c4287f7f
+    image: linuxserver/sickgear:3.37.12@sha256:3da146fc4f6a6e43c97d892daa6487218f1be0a0b44f9e965598285b29cdfd74
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -54,4 +54,4 @@ x-casaos:
     zh_TW: Sickgear（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxserversickgear
   port_map: '8081'
-  version: 3.37.11
+  version: 3.37.12

@@ -1,7 +1,7 @@
 name: linuxserver-netbox
 services:
   app:
-    image: linuxserver/netbox:4.7.7@sha256:a3fea5d0db8ef573b36a91a1f75ba07068c55c97d5bcb121397137a049b2e48a
+    image: linuxserver/netbox:4.7.7@sha256:bdf029f74a5c38d550d0273716f1f63a9b854d6c6aba0b673c0d0cf380f8a7f3
     restart: unless-stopped
     environment:
       PUID: $PUID

@@ -1,7 +1,7 @@
 name: linuxserver-lm-studio
 services:
   app:
-    image: linuxserver/lm-studio:version-2026-12-04@sha256:60b1032ed715644421f1a1223f6501e0707fc7450076560aca7079408fd72ba1
+    image: linuxserver/lm-studio:version-2026-12-04@sha256:bbb511e8b5e1c79f8bdd11dae3a893e4fa4edcc1a0b84852adcb13d4ad86cfaa
     restart: unless-stopped
     environment:
       PUID: $PUID

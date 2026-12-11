@@ -1,7 +1,7 @@
 name: linuxserver-msedge
 services:
   app:
-    image: linuxserver/msedge:158.0.4370@sha256:90e6bcafa29bd4b2bb1fd9794e544eb2d637e7ec9a0a8e88614ec295c977e4a8
+    image: linuxserver/msedge:159.0.4402@sha256:ca6a80602bae008fc3fe2ba8b8c5cc6e904d37b7746d074bc97d83fe5dcf5929
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -52,4 +52,4 @@ x-casaos:
     zh_TW: Msedge（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxservermsedge
   port_map: '3000'
-  version: 158.0.4370
+  version: 159.0.4402

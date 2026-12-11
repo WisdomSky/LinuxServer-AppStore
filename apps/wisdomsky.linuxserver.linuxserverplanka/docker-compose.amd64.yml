@@ -1,7 +1,7 @@
 name: linuxserver-planka
 services:
   app:
-    image: linuxserver/planka:2.3.1@sha256:ad5d0178d55dfc3ec45cf843d998361cc0173f092604b47e95c3611429383a79
+    image: linuxserver/planka:2.3.1@sha256:28786bc17409857fabdea5739f443da23b6997de994702edef94ee600d5906b5
     restart: unless-stopped
     environment:
       PUID: $PUID
