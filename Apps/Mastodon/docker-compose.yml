@@ -1,7 +1,7 @@
 name: linuxserver-mastodon
 services:
   app:
-    image: linuxserver/mastodon:5.0.0
+    image: linuxserver/mastodon:5.0.1
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -280,4 +280,4 @@ x-casaos:
   category: Social
   id: wisdomsky.linuxserver.linuxservermastodon
   port_map: '80'
-  version: 5.0.0
+  version: 5.0.1
