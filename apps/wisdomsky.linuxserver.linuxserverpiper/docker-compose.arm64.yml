@@ -1,7 +1,7 @@
 name: linuxserver-piper
 services:
   app:
-    image: linuxserver/piper:2.5.5@sha256:592158129b040b25748f69c3bb4a159282a8a822030e04fdd3c647bd9330b50e
+    image: linuxserver/piper:2.5.6@sha256:82262bb343bff7881423f2f26410519de7071434a53e8961e90e20642c39e04c
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -55,4 +55,4 @@ x-casaos:
     zh_TW: Piper（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxserverpiper
   port_map: '10200'
-  version: 2.5.5
+  version: 2.5.6

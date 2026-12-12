@@ -1,7 +1,7 @@
 name: linuxserver-dokuwiki
 services:
   app:
-    image: linuxserver/dokuwiki:version-2026-07-14d@sha256:ae62f9c704ffe0b4d95aa4d9f92e8d17a714c3f1745df9cd21a7b97e29aed127
+    image: linuxserver/dokuwiki:version-2026-07-14d@sha256:fd462ff61d84a81d659bfd4a31133c239d5623ae5971b9b4b466f0bbcf3f5281
     restart: unless-stopped
     environment:
       PUID: $PUID

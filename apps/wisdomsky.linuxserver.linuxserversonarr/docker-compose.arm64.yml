@@ -1,7 +1,7 @@
 name: linuxserver-sonarr
 services:
   app:
-    image: linuxserver/sonarr:4.0.20@sha256:d3cc8db55ba2362e4cf34c8d51e9fde30e2a92875db5333b60bafc44682a1002
+    image: linuxserver/sonarr:4.0.20@sha256:f7b37867e9ae360ed1d026f0563b98b37fc68fea650d943b34864d68be58d1dc
     restart: unless-stopped
     environment:
       PUID: $PUID

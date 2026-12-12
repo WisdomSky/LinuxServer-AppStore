@@ -1,7 +1,7 @@
 name: linuxserver-audiosilo
 services:
   app:
-    image: linuxserver/audiosilo:2.7.0@sha256:f6085dffe0862851d238e6fa05b654336ef7b45982706ed287ee4ba548a568ab
+    image: linuxserver/audiosilo:2.7.1@sha256:13e7f1058d62de5153e3f912102b4d2e68ab7b6c3b63b3369ca625e93d3ca3b0
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -25,4 +25,4 @@ x-casaos:
     en_US: Audiosilo (LinuxServer.io)
   id: wisdomsky.linuxserver.linuxserveraudiosilo
   port_map: '8080'
-  version: 2.7.0
+  version: 2.7.1

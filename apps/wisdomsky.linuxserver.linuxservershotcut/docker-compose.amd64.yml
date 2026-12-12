@@ -1,7 +1,7 @@
 name: linuxserver-shotcut
 services:
   app:
-    image: linuxserver/shotcut:26.11.15@sha256:d6df5357314cb292f646d4da071829a873f54e565cf07b752420f1ba26ff3e51
+    image: linuxserver/shotcut:26.11.15@sha256:1becea60e8094dc970eefb16a4cf05526cb3bbde2d9cf5841a6cf56cf9d9641d
     restart: unless-stopped
     environment:
       PUID: $PUID

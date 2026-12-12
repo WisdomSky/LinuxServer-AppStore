@@ -1,7 +1,7 @@
 name: linuxserver-changedetection.io
 services:
   app:
-    image: linuxserver/changedetection.io:0.71.2@sha256:bc63fc69313ce7c148c2059845a7290e5dda18e53d50993e9bb770aea65f9021
+    image: linuxserver/changedetection.io:0.71.3@sha256:bc3c0ee0b70d1d2e59a5ec2bb1867f2b5b0d37a8c7827f96623b5bbb2bf90265
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -50,4 +50,4 @@ x-casaos:
     zh_TW: Changedetection. Io（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxserverchangedetectionio
   port_map: '5000'
-  version: 0.71.2
+  version: 0.71.3

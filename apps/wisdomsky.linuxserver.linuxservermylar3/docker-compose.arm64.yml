@@ -1,7 +1,7 @@
 name: linuxserver-mylar3
 services:
   app:
-    image: linuxserver/mylar3:0.11.0@sha256:55ad9e18907ff305e83a824228ab91d0206c4d0fdee47f427d419070a99d157e
+    image: linuxserver/mylar3:0.11.0@sha256:decf9d755ddc7492e1ce4389799c9d0cc08fdb10ab8852bdb80db82af08e2a08
     restart: unless-stopped
     environment:
       PUID: $PUID

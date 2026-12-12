@@ -1,7 +1,7 @@
 name: linuxserver-wikijs
 services:
   app:
-    image: linuxserver/wikijs:2.5.317@sha256:0366b6d7633edefea17efd9a862346f1943055aae53babcb649ef2d7821bf1b3
+    image: linuxserver/wikijs:2.5.317@sha256:57883fa3776175172e442abd1d0f2771fbcd0b0de66d9a2be4e312b806260b59
     restart: unless-stopped
     environment:
       PUID: $PUID

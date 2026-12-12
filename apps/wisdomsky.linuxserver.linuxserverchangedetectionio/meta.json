@@ -12,13 +12,13 @@
   "title": "Changedetection. Io (LinuxServer.io)",
   "base_url": "https://cdn.jsdelivr.net/gh/WisdomSky/LinuxServer-AppStore@gh-pages",
   "id": "wisdomsky.linuxserver.linuxserverchangedetectionio",
-  "version": "0.71.2",
+  "version": "0.71.3",
   "categories": [
     "productivity"
   ],
   "min_memory": 0,
   "min_image_size": {
-    "amd64": 325445765,
-    "arm64": 320243796
+    "amd64": 334849974,
+    "arm64": 329677758
   }
 }

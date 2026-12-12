@@ -1,7 +1,7 @@
 name: linuxserver-zotero
 services:
   app:
-    image: linuxserver/zotero:10.0.10@sha256:20b2837581a4fac805f836b08aa07d8683fc4852f007324833ce52649ebc2609
+    image: linuxserver/zotero:10.0.10@sha256:1f7cace42cdf6ce95ea0907ff9aee3fa72b2ae4d6f3c23b907173ecb3dedb001
     restart: unless-stopped
     environment:
       PUID: $PUID

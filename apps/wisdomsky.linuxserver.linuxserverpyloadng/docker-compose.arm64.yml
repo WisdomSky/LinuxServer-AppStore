@@ -1,7 +1,7 @@
 name: linuxserver-pyload-ng
 services:
   app:
-    image: linuxserver/pyload-ng:0.5.0@sha256:4d2bee74a52fa581d547d540baa9c901c95df0cca93af674c15916674d4fa071
+    image: linuxserver/pyload-ng:0.5.0@sha256:47165df9521ee6bb4101166207461ce1aa00972c5d1889a03ebb3871b2b5d38d
     restart: unless-stopped
     environment:
       PUID: $PUID

@@ -1,7 +1,7 @@
 name: linuxserver-kdenlive
 services:
   app:
-    image: linuxserver/kdenlive:26.08.3@sha256:7579d375c385c1a0d0ecf8e12fab62f8017ce198ff32253f077a515880bd2357
+    image: linuxserver/kdenlive:26.12.0@sha256:f59ffef10c29d5fbee54d0a9366d30d77739c51b7a98191f2e5bb32e9dedfa51
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -51,4 +51,4 @@ x-casaos:
     zh_TW: Kdenlive（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxserverkdenlive
   port_map: '3000'
-  version: 26.08.3
+  version: 26.12.0
