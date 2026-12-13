@@ -1,7 +1,7 @@
 name: linuxserver-medusa
 services:
   app:
-    image: linuxserver/medusa:1.0.28@sha256:2488fad34638454c5beb775082a08923a3111af3ca35ac5ef6fdad219a75bc8b
+    image: linuxserver/medusa:1.0.29@sha256:e1e293fcedfe8250e857502b3ea4c66ef60287987652ed024701365cb227615d
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -54,4 +54,4 @@ x-casaos:
     zh_TW: Medusa（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxservermedusa
   port_map: '8081'
-  version: 1.0.28
+  version: 1.0.29

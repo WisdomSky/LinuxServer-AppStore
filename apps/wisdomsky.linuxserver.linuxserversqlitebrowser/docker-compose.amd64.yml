@@ -1,7 +1,7 @@
 name: linuxserver-sqlitebrowser
 services:
   app:
-    image: linuxserver/sqlitebrowser:3.13.1@sha256:92883f98c2a55ad53026017de28b2055fcfe69a4491dc53b94cb2c7535ba7803
+    image: linuxserver/sqlitebrowser:3.13.1@sha256:b16d7cc50832b1f062aad4992edacff750001438d5a677f0b1e1c1be5067e356
     restart: unless-stopped
     environment:
       PUID: $PUID

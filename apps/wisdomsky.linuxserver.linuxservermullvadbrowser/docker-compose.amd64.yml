@@ -1,7 +1,7 @@
 name: linuxserver-mullvad-browser
 services:
   app:
-    image: linuxserver/mullvad-browser:16.0.4@sha256:2405c2675f09a4ce613552db4db2284c28701ef2a32a90b404d44cca72720191
+    image: linuxserver/mullvad-browser:16.0.4@sha256:53255d4259703c6fe4efaae15ba82ca5fe75b0b2467e41cf1af5734bcb8c262a
     restart: unless-stopped
     environment:
       PUID: $PUID

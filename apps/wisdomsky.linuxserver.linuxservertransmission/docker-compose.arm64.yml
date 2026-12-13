@@ -1,7 +1,7 @@
 name: linuxserver-transmission
 services:
   app:
-    image: linuxserver/transmission:4.1.4@sha256:14a8e56a42580959a4d78a63a05c8d79f050e73d6ba3c17ae7e5c89f4d20ef80
+    image: linuxserver/transmission:4.1.5@sha256:906d88f5be2332c924c3caf0e67e182d626d61127d5f692625fddec68171123a
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -65,4 +65,4 @@ x-casaos:
     zh_CN: Transmission（LinuxServer.io）
     zh_TW: Transmission（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxservertransmission
-  version: 4.1.4
+  version: 4.1.5

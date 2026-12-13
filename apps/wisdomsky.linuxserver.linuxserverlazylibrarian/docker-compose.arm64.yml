@@ -1,7 +1,7 @@
 name: linuxserver-lazylibrarian
 services:
   app:
-    image: linuxserver/lazylibrarian:version-a0144759@sha256:365785c9c188675a3b869ee0dd8e852ad76174a2954b90a7321fcc42aa933ae6
+    image: linuxserver/lazylibrarian:version-a0144759@sha256:397056c1f98a6cf0892431a6418d00517fba75a8061084f5194334071ada4f1d
     restart: unless-stopped
     environment:
       PUID: $PUID

@@ -1,7 +1,7 @@
 name: linuxserver-mediaelch
 services:
   app:
-    image: linuxserver/mediaelch:2.12.0@sha256:18864bbf1fa7448880921e1df27e4285b794a8f8811e5dbacd22568394f9a819
+    image: linuxserver/mediaelch:2.12.0@sha256:ec0e5298b253380f7c60dd34eed13987bf639983ed18c678e0f34777615b7852
     restart: unless-stopped
     environment:
       PUID: $PUID
