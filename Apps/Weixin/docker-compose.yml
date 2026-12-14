@@ -1,7 +1,7 @@
 name: linuxserver-weixin
 services:
   app:
-    image: linuxserver/weixin:version-f87dcb7d
+    image: linuxserver/weixin:version-effdcfc4
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -125,4 +125,4 @@ x-casaos:
   category: Social
   id: wisdomsky.linuxserver.linuxserverweixin
   port_map: '3000'
-  version: version-f87dcb7d
+  version: version-effdcfc4
