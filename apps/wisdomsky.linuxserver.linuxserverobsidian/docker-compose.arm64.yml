@@ -1,7 +1,7 @@
 name: linuxserver-obsidian
 services:
   app:
-    image: linuxserver/obsidian:1.15.1@sha256:7e0a34a57a939637bd79b6ed41d0a02d906583ad12e8c1180e71d92c1abd93ca
+    image: linuxserver/obsidian:1.15.1@sha256:9adadc63b2dc1ac432bc6ad82c67e6c1a499fb6a96736554eaf86e3023f848cf
     restart: unless-stopped
     environment:
       PUID: $PUID

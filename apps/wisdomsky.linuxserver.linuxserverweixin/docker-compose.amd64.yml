@@ -1,7 +1,7 @@
 name: linuxserver-weixin
 services:
   app:
-    image: linuxserver/weixin:version-f87dcb7d@sha256:133b55ad051ab47a4f51643c70d467052bad5215a5dfc66ecdacdedf14b9e090
+    image: linuxserver/weixin:version-effdcfc4@sha256:46f98bc1a992c3bbd8fe6c58ff961956b6a0fd0172c17207afa5bea789e68a3b
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -51,4 +51,4 @@ x-casaos:
     zh_TW: 微信（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxserverweixin
   port_map: '3000'
-  version: version-f87dcb7d
+  version: version-effdcfc4

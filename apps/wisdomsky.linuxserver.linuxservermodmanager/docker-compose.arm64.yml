@@ -1,7 +1,7 @@
 name: linuxserver-modmanager
 services:
   app:
-    image: linuxserver/modmanager:version-0f82c542@sha256:ba8c9128274fe700ab4c1aea9984379118fed67c5ff7dcf10d6fa57b50af6b68
+    image: linuxserver/modmanager:version-7709da07@sha256:f525cdec03bfb65b45681a27a34677d3ab2bc1a40285287b54ede7efdee83464
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -48,4 +48,4 @@ x-casaos:
     zh_TW: Modmanager（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxservermodmanager
   port_map: '80'
-  version: version-0f82c542
+  version: version-7709da07

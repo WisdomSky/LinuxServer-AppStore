@@ -1,7 +1,7 @@
 name: linuxserver-freshrss
 services:
   app:
-    image: linuxserver/freshrss:1.31.0@sha256:349df420a3baa22422741de44187529605623147a8056d1d67cb81a0010d2f2d
+    image: linuxserver/freshrss:1.31.0@sha256:c237f52b8658c7fa8dfea204eda5c8ed2c45b18d77978909a83d1f35167290dd
     restart: unless-stopped
     environment:
       PUID: $PUID

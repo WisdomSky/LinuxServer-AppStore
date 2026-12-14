@@ -1,7 +1,7 @@
 name: linuxserver-bazarr
 services:
   app:
-    image: linuxserver/bazarr:1.6.2@sha256:c6230269bb02d2707edc1a6ace7bf0307af56b059fa468b9bf63f78640af4da6
+    image: linuxserver/bazarr:1.6.3@sha256:b0e89476681f11cb6247594713201bd9c70311ae2a34e2ea898de05a18f05b0b
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -54,4 +54,4 @@ x-casaos:
     zh_TW: Bazarr（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxserverbazarr
   port_map: '6767'
-  version: 1.6.2
+  version: 1.6.3
