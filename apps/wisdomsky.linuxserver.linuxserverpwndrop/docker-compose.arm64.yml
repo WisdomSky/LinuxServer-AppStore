@@ -1,7 +1,7 @@
 name: linuxserver-pwndrop
 services:
   app:
-    image: linuxserver/pwndrop:1.0.1@sha256:17b68b555f24d20cb3bd96e0808052c2fb0eb487c51bc65cc8fa459cf9ef67a9
+    image: linuxserver/pwndrop:1.0.1@sha256:fec3476080010b40cf4e465571e5ec5702f1185d05de1ed8eeceb01145a528dd
     restart: unless-stopped
     environment:
       PUID: $PUID

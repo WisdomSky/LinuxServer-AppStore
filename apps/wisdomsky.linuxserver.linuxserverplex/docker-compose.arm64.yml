@@ -1,7 +1,7 @@
 name: linuxserver-plex
 services:
   app:
-    image: linuxserver/plex:1.43.6@sha256:bd84af5a4ffc31c38febe44f9f880aa098e3e005cf7cdf9abfeff949810f8470
+    image: linuxserver/plex:1.43.6@sha256:efd22bc9852a890e043c5a06d93848409bea4a1d2a3ac9b9466970fc22473e86
     restart: unless-stopped
     environment:
       PUID: $PUID

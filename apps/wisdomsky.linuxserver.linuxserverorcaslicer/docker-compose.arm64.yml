@@ -1,7 +1,7 @@
 name: linuxserver-orcaslicer
 services:
   app:
-    image: linuxserver/orcaslicer:2.5.3@sha256:7a1d34575ca9eeb76155095b42eed3bb396494f14d3c369ab08efc418675bb07
+    image: linuxserver/orcaslicer:2.5.4@sha256:92f58a8b5c07f46511de84adc9f079886bc82c7895efb6e608b0ba01b744d67f
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -51,4 +51,4 @@ x-casaos:
     zh_TW: Orcaslicer（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxserverorcaslicer
   port_map: '3000'
-  version: 2.5.3
+  version: 2.5.4

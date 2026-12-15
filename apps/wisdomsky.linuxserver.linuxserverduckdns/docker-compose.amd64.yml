@@ -1,7 +1,7 @@
 name: linuxserver-duckdns
 services:
   app:
-    image: linuxserver/duckdns:version-947d287b@sha256:14c6c6655dffae61ea8a45fb653c47ce771668f7029c572273869fa446bcc2a5
+    image: linuxserver/duckdns:version-5a7e87f6@sha256:b08b8ab1ef3cbc2a21d8b0c7c6044b4456902b208eb568d66a3a19b30ce6d673
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -55,4 +55,4 @@ x-casaos:
     zh_TW: Duckdns（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxserverduckdns
   port_map: '80'
-  version: version-947d287b
+  version: version-5a7e87f6

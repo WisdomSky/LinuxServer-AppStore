@@ -12,13 +12,13 @@
   "title": "Kimai (LinuxServer.io)",
   "base_url": "https://cdn.jsdelivr.net/gh/WisdomSky/LinuxServer-AppStore@gh-pages",
   "id": "wisdomsky.linuxserver.linuxserverkimai",
-  "version": "2.74.0",
+  "version": "2.75.0",
   "categories": [
     "productivity"
   ],
   "min_memory": 0,
   "min_image_size": {
-    "amd64": 136632544,
-    "arm64": 137221927
+    "amd64": 136730411,
+    "arm64": 137320701
   }
 }

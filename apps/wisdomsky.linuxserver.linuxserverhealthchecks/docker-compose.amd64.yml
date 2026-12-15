@@ -1,7 +1,7 @@
 name: linuxserver-healthchecks
 services:
   app:
-    image: linuxserver/healthchecks:5.0.3@sha256:847cb9e22789307814bb1574714b4899d15830e42247819b7918968fa5018adc
+    image: linuxserver/healthchecks:5.1.20261215@sha256:71a615455d47c150696690489be1d83f7c8f1bd496eca9732e25fb569b7dc530
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -70,4 +70,4 @@ x-casaos:
     zh_TW: Healthchecks（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxserverhealthchecks
   port_map: '8000'
-  version: 5.0.3
+  version: 5.1.20261215

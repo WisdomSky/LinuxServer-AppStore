@@ -1,7 +1,7 @@
 name: linuxserver-librespeed
 services:
   app:
-    image: linuxserver/librespeed:6.3.2@sha256:92fb5517784c8dccbe3abda05bc9940c149102e342b3ec8d3f8ec9d5fb733dc1
+    image: linuxserver/librespeed:6.3.3@sha256:acfa0780899cc7d4ef93a3cde61eb1a7ffade6be1fc8faaf1317016e43a1e588
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -57,4 +57,4 @@ x-casaos:
     zh_TW: Librespeed（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxserverlibrespeed
   port_map: '80'
-  version: 6.3.2
+  version: 6.3.3

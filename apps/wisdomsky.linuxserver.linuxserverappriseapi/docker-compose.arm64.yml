@@ -1,7 +1,7 @@
 name: linuxserver-apprise-api
 services:
   app:
-    image: linuxserver/apprise-api:2.4.0@sha256:038a3498bba49db23ba75f93da030f99fb9d00dd7df30637d89cad6169523710
+    image: linuxserver/apprise-api:2.4.0@sha256:28d531e4b52c3e1b35d36fcc4380cc46f6fc72460c2befde72a1eb2cf502ed25
     restart: unless-stopped
     environment:
       PUID: $PUID

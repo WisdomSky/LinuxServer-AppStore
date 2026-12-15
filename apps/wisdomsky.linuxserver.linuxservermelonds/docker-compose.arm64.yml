@@ -1,7 +1,7 @@
 name: linuxserver-melonds
 services:
   app:
-    image: linuxserver/melonds:1.1.20261208@sha256:7be5eae9ce02289fab5f8fa9f30114dfafc41c83fc0c7f1bfa0d3df82f08f014
+    image: linuxserver/melonds:1.1.20261215@sha256:58f010e6b1b218bb190e7eea3776c96d36d94e487786b7fb1a8a00716c39aae3
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -51,4 +51,4 @@ x-casaos:
     zh_TW: Melonds（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxservermelonds
   port_map: '3000'
-  version: 1.1.20261208
+  version: 1.1.20261215

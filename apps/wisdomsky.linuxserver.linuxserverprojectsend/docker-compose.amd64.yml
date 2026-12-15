@@ -1,7 +1,7 @@
 name: linuxserver-projectsend
 services:
   app:
-    image: linuxserver/projectsend:version-r2098@sha256:6968dfdb3606e2809d46d9dfca209696689dcbd2c642cd792643c84d8871895d
+    image: linuxserver/projectsend:version-r2098@sha256:ebda8cb359f92caabe3c4330e75affda7b85140787fa2f824207fabf126e3ec6
     restart: unless-stopped
     environment:
       PUID: $PUID
