@@ -1,7 +1,7 @@
 name: linuxserver-calibre-web
 services:
   app:
-    image: linuxserver/calibre-web:0.6.27
+    image: linuxserver/calibre-web:0.6.28
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -133,4 +133,4 @@ x-casaos:
   category: Media
   id: wisdomsky.linuxserver.linuxservercalibreweb
   port_map: '8083'
-  version: 0.6.27
+  version: 0.6.28
