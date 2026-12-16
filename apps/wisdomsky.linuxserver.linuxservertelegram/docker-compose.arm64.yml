@@ -1,7 +1,7 @@
 name: linuxserver-telegram
 services:
   app:
-    image: linuxserver/telegram:7.5.2@sha256:3161a88f1356998acd569bcf0fa303b749db4243f9febb6e89d525dd54e688dd
+    image: linuxserver/telegram:7.5.2@sha256:db50aa5b790950871b641f7517d254b61fec9a614752324f15a3b0fb6e75c48d
     restart: unless-stopped
     environment:
       PUID: $PUID

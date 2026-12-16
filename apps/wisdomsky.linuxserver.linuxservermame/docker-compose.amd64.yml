@@ -1,7 +1,7 @@
 name: linuxserver-mame
 services:
   app:
-    image: linuxserver/mame:version-0.289dfsg1-0@sha256:f65a831a9c7aedfac90cb5000756e6adedb92f54968471865813a036d9e07c2f
+    image: linuxserver/mame:version-0.289dfsg1-0@sha256:ca58ba8ed65b7ae2d2bd09361170b724010bce50c7d030e10b95ddf7764522e7
     restart: unless-stopped
     environment:
       PUID: $PUID

@@ -1,7 +1,7 @@
 name: linuxserver-firefox
 services:
   app:
-    image: linuxserver/firefox:1.2404.1@sha256:db3332899477de04243dc460d8d5811517860ae1c005de6d9cf05d0f017d9ed9
+    image: linuxserver/firefox:1162.0.1@sha256:5bf50cdd72ea65b766725af7c8e2e84fc691939ce59e53f415e152da8fbdbb8f
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -52,4 +52,4 @@ x-casaos:
     zh_TW: Firefox（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxserverfirefox
   port_map: '3000'
-  version: 1.2404.1
+  version: 1162.0.1

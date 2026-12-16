@@ -1,7 +1,7 @@
 name: linuxserver-chrome
 services:
   app:
-    image: linuxserver/chrome:159.0.8154@sha256:ad38dc4a55e6b99ffdadd16ac7902c96150c9026e5b8b3c9e6cbf200304fde40
+    image: linuxserver/chrome:159.0.8154@sha256:c153fdb1bdd342eff9d4bc39746150f62cd3b25188c7a48e84cc41b269d17115
     restart: unless-stopped
     environment:
       PUID: $PUID

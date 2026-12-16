@@ -1,7 +1,7 @@
 name: linuxserver-audacity
 services:
   app:
-    image: linuxserver/audacity:4.0.2@sha256:192a4be580fe882268d2dd5ee719e55ec8c5678f4e85fa7b1aafd345f25692e4
+    image: linuxserver/audacity:4.0.2@sha256:7fa0f8ff494f81e30f3f931fa35e81ae5b262c2fd217173708aa782b4d59d743
     restart: unless-stopped
     environment:
       PUID: $PUID

@@ -1,7 +1,7 @@
 name: linuxserver-flexget
 services:
   app:
-    image: linuxserver/flexget:3.22.21@sha256:df3c2989fbd391e8dd2a966132b3e0dbd6f22b5d0e154a2e4916958f9304657f
+    image: linuxserver/flexget:3.22.22@sha256:293d941605e21176b164444e1f918616280e7c4aee16d58d703fe5ec84290a7a
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -55,4 +55,4 @@ x-casaos:
     zh_TW: Flexget（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxserverflexget
   port_map: '5050'
-  version: 3.22.21
+  version: 3.22.22

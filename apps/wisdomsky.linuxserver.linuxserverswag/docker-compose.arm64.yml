@@ -1,7 +1,7 @@
 name: linuxserver-swag
 services:
   app:
-    image: linuxserver/swag:5.11.0@sha256:343b7960eb9cde1ad13ddc4b808e63b8ff3835aa5ab27b146d4da82d325c3a84
+    image: linuxserver/swag:5.12.0@sha256:8ea0c65d6040774491296a510675f8a4ce3dca11fd1379dbc3635c5c88f7249d
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -68,4 +68,4 @@ x-casaos:
     zh_TW: Swag（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxserverswag
   port_map: '80'
-  version: 5.11.0
+  version: 5.12.0

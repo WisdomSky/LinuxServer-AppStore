@@ -1,7 +1,7 @@
 name: linuxserver-unifi-network-application
 services:
   app:
-    image: linuxserver/unifi-network-application:10.6.109@sha256:58d567ff37a10cbbfc47eea11006f175cfbf2a88a64990960fbacf792186ef10
+    image: linuxserver/unifi-network-application:10.6.109@sha256:236f276f5fac70a54a62eb100e7438021ad4cef2b741dda71fe9bf123c5b3ff2
     restart: unless-stopped
     environment:
       PUID: $PUID

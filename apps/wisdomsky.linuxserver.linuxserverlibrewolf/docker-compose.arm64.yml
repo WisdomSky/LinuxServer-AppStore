@@ -1,7 +1,7 @@
 name: linuxserver-librewolf
 services:
   app:
-    image: linuxserver/librewolf:161.0.1@sha256:5592f3207d2aa7c4e266e98cf38e79ddf6d4bdaa9d0392b7da2c6936ccdc8d4e
+    image: linuxserver/librewolf:162.0.1@sha256:4042c00eba49b87152e13e06ce409494bdf89975ac4a3541c7997eff1b0e1294
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -52,4 +52,4 @@ x-casaos:
     zh_TW: Librewolf（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxserverlibrewolf
   port_map: '3000'
-  version: 161.0.1
+  version: 162.0.1

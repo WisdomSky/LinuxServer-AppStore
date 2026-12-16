@@ -1,7 +1,7 @@
 name: linuxserver-orcaslicer
 services:
   app:
-    image: linuxserver/orcaslicer:2.5.4@sha256:1b5d8740f5d4d2be24218c2f57ace334939d94ef61e684d83fd34b198a2b7710
+    image: linuxserver/orcaslicer:2.5.4@sha256:4ef18f3cd3954e546bf98b7d5df248db9a485f9e371b4a250f96de92a2cc4002
     restart: unless-stopped
     environment:
       PUID: $PUID
