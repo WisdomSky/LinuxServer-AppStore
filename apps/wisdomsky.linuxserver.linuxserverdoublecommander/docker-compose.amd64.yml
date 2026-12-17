@@ -1,7 +1,7 @@
 name: linuxserver-doublecommander
 services:
   app:
-    image: linuxserver/doublecommander:version-b945d9e4@sha256:7b91b6b5535f554aebc268529627a6bbb09bb0d8026e13114588726d76900327
+    image: linuxserver/doublecommander:version-8fb8e6c7@sha256:50b2465f249f80ae28c0981ff0ee169e783861615da2227795b8aba39b2244c8
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -54,4 +54,4 @@ x-casaos:
     zh_TW: Doublecommander（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxserverdoublecommander
   port_map: '3000'
-  version: version-b945d9e4
+  version: version-8fb8e6c7

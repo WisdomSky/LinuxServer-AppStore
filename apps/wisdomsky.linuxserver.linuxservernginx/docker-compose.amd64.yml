@@ -1,7 +1,7 @@
 name: linuxserver-nginx
 services:
   app:
-    image: linuxserver/nginx:1.30.9@sha256:11c7b40b91c3749418a0cd4735389967206d47ced169d0e20fab8e02c3b10688
+    image: linuxserver/nginx:1.30.9@sha256:732fe017c5756db2ed49a36e8fa9735ba8f91de61fa6d74a38268af6d7e525d4
     restart: unless-stopped
     environment:
       PUID: $PUID

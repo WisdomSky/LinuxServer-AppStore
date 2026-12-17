@@ -1,7 +1,7 @@
 name: linuxserver-webgrabplus
 services:
   app:
-    image: linuxserver/webgrabplus:5.6.1@sha256:829418209cc56e6a433ac2ef4f38c0b2a642a06c8ccc855fef627517a85d94b0
+    image: linuxserver/webgrabplus:5.6.1@sha256:b794bd5bb921cc1ca59287a08690f147358f431f727bb484f184f4083874d83c
     restart: unless-stopped
     environment:
       PUID: $PUID

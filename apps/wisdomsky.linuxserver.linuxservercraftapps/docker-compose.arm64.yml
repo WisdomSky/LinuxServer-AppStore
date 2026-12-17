@@ -1,7 +1,7 @@
 name: linuxserver-craft-apps
 services:
   app:
-    image: linuxserver/craft-apps:0.24.6@sha256:262931a05c192e54c5e873115fea8b9927fb2d5fc09f5114b1b4de790b722f52
+    image: linuxserver/craft-apps:0.24.6@sha256:03e59e4cab209c11d2ac72a26f55b0a7ac4e4dbe6f9817172ce33b4b42e3333d
     restart: unless-stopped
     environment:
       PUID: $PUID

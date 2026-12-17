@@ -1,7 +1,7 @@
 name: linuxserver-nzbhydra2
 services:
   app:
-    image: linuxserver/nzbhydra2:9.5.0@sha256:8ef00b0e7f5d7e52123eb2f6dc894f20f656e841c4625602013b5cad00efc817
+    image: linuxserver/nzbhydra2:9.5.0@sha256:c1233329a26857f78d0188c597483325a2ec25fb7f670fd6e48f5553d0d37862
     restart: unless-stopped
     environment:
       PUID: $PUID

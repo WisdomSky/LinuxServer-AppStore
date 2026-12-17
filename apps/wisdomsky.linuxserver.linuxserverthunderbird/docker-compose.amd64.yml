@@ -1,7 +1,7 @@
 name: linuxserver-thunderbird
 services:
   app:
-    image: linuxserver/thunderbird:1140.17.0@sha256:77ab929087bd3a661957e8c20dd4a490c64657c6058d9618f93ebcbd19260c50
+    image: linuxserver/thunderbird:1153.9.0@sha256:5d61ea7a157bc5fec83e056d4fe420cdbe7c2ee487a77b8bc7b3153e4f27529a
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -51,4 +51,4 @@ x-casaos:
     zh_TW: Thunderbird（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxserverthunderbird
   port_map: '3000'
-  version: 1140.17.0
+  version: 1153.9.0
