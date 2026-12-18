@@ -1,7 +1,7 @@
 name: linuxserver-heimdall
 services:
   app:
-    image: linuxserver/heimdall:2.8.5@sha256:7e4d67ad49bfb1f32f3ffa04a928afcc8666db68fd8a9a55c3cc47a04b936eb5
+    image: linuxserver/heimdall:2.8.6@sha256:bca27478c0f6d34345c26a50093901acbe001facc2105ac5d7295cbd4d97e90d
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -52,4 +52,4 @@ x-casaos:
     zh_TW: Heimdall（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxserverheimdall
   port_map: '80'
-  version: 2.8.5
+  version: 2.8.6

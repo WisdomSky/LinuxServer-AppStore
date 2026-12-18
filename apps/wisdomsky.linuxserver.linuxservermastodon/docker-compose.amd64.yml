@@ -1,7 +1,7 @@
 name: linuxserver-mastodon
 services:
   app:
-    image: linuxserver/mastodon:5.0.2@sha256:db4b413606f32908a56d088abf6339e0db4b7cda98ce4850f2f91f1a3a9382d0
+    image: linuxserver/mastodon:5.0.4@sha256:1802112a3b245b58d8b2bb4e18ec9cdbd6846956172f94298993111beb52f251
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -92,4 +92,4 @@ x-casaos:
     zh_TW: Mastodon（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxservermastodon
   port_map: '80'
-  version: 5.0.2
+  version: 5.0.4

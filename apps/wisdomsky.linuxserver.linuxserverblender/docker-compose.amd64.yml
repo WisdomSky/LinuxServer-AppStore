@@ -1,7 +1,7 @@
 name: linuxserver-blender
 services:
   app:
-    image: linuxserver/blender:5.3.1@sha256:240d60eab70a0a2fa446005324b53a10b7869e0eea4251d19d751a81b13ed6fa
+    image: linuxserver/blender:5.3.1@sha256:7409ed6dd5f92312b2470eb2509a31b0c3498bf8a8887b1148712d61a2a42be5
     restart: unless-stopped
     environment:
       PUID: $PUID

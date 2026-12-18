@@ -1,7 +1,7 @@
 name: linuxserver-emby
 services:
   app:
-    image: linuxserver/emby:4.10.3@sha256:ef0eeb1fa70fe5b48a4c8346c2bb711865b35e24882c4c421b709afa1bdb3c13
+    image: linuxserver/emby:4.10.3@sha256:d27979b28f30e40c7b7b7948f12b59d100a8480aff4b65c955f5b6efaa6c1b7a
     restart: unless-stopped
     environment:
       PUID: $PUID

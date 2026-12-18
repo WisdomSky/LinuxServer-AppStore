@@ -1,7 +1,7 @@
 name: linuxserver-grav
 services:
   app:
-    image: linuxserver/grav:2.2.46@sha256:13b57d08f056bf24b8d6281e99e570be3cc874e584dab2345543b02b13726818
+    image: linuxserver/grav:2.2.47@sha256:292e2230f3d8e0104326e7669c9eccb56c7a233ccde08a5fd549285e8ec07d99
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -48,4 +48,4 @@ x-casaos:
     zh_TW: Grav（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxservergrav
   port_map: '80'
-  version: 2.2.46
+  version: 2.2.47

@@ -1,7 +1,7 @@
 name: linuxserver-diskover
 services:
   app:
-    image: linuxserver/diskover:2.3.5@sha256:08053a222388d1330ac1dc873c011c42b2820d02eac60d018cf8cec5afb35bc7
+    image: linuxserver/diskover:2.3.5@sha256:5191dcb5a58dc79cfa5f3f816fa8a77ce1107bb37c4093cbdc497a483519b051
     restart: unless-stopped
     environment:
       PUID: $PUID

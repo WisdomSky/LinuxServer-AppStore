@@ -1,7 +1,7 @@
 name: linuxserver-kimai
 services:
   app:
-    image: linuxserver/kimai:2.75.0@sha256:ec5f3b0bc4d7ea2c0a6e86169416077f7b0c3db73b9060d4f430fe2f1f480fc1
+    image: linuxserver/kimai:2.76.0@sha256:ec9f7c77446e833c8deee30a9d41e3a5c92ed98bd8222f2712ddb05643e26b52
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -55,4 +55,4 @@ x-casaos:
     zh_TW: Kimai（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxserverkimai
   port_map: '80'
-  version: 2.75.0
+  version: 2.76.0
