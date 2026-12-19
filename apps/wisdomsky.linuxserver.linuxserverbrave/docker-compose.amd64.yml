@@ -1,7 +1,7 @@
 name: linuxserver-brave
 services:
   app:
-    image: linuxserver/brave:1.101.66@sha256:01f7ebdc47c4df5c26ba1f2fb1a28cd84bf235fb31cf7eee30425e07a2b1b8e4
+    image: linuxserver/brave:1.101.67@sha256:a785d249a26da426c7f8a8f54b869654567b5447357ca06dfacabeb0526e547c
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -51,4 +51,4 @@ x-casaos:
     zh_TW: Brave（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxserverbrave
   port_map: '3000'
-  version: 1.101.66
+  version: 1.101.67

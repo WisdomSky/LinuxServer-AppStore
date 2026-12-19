@@ -1,7 +1,7 @@
 name: linuxserver-nomacs
 services:
   app:
-    image: linuxserver/nomacs:3.22.4@sha256:5b36394d9717fc7b652443331c726d96f86ae860393a317aa45ff2bc67a7af7f
+    image: linuxserver/nomacs:3.22.6@sha256:53e5c19ee9bce708f6dbf726090a9cc518dad5df6fdddcd2c4f1624a5fdd3a00
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -25,4 +25,4 @@ x-casaos:
     en_US: Nomacs (LinuxServer.io)
   id: wisdomsky.linuxserver.linuxservernomacs
   port_map: '3000'
-  version: 3.22.4
+  version: 3.22.6

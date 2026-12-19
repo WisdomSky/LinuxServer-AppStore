@@ -1,7 +1,7 @@
 name: linuxserver-ungoogled-chromium
 services:
   app:
-    image: linuxserver/ungoogled-chromium:159.0.8154@sha256:60c904c2342f5c589d56c03c56a57e9332dd4de131bd31a2d0ebb2573622c1b8
+    image: linuxserver/ungoogled-chromium:159.0.8154@sha256:4fb5c624fc466121614a81c5e2119525cf593625609a0afc3e0afa92654e8909
     restart: unless-stopped
     environment:
       PUID: $PUID

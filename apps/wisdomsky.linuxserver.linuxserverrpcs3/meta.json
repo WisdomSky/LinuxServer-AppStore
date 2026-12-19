@@ -12,13 +12,13 @@
   "title": "Rpcs3 (LinuxServer.io)",
   "base_url": "https://cdn.jsdelivr.net/gh/WisdomSky/LinuxServer-AppStore@gh-pages",
   "id": "wisdomsky.linuxserver.linuxserverrpcs3",
-  "version": "version-build-253dc1f6cf3abf9269ea14320e115e5a4e3a852f",
+  "version": "version-build-ffbb3493f8d33e1fbabec40182d5292a3cdc69ef",
   "categories": [
     "media"
   ],
   "min_memory": 0,
   "min_image_size": {
-    "amd64": 641971355,
-    "arm64": 614006824
+    "amd64": 641969652,
+    "arm64": 614000387
   }
 }

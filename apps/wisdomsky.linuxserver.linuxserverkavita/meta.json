@@ -12,13 +12,13 @@
   "title": "Kavita (LinuxServer.io)",
   "base_url": "https://cdn.jsdelivr.net/gh/WisdomSky/LinuxServer-AppStore@gh-pages",
   "id": "wisdomsky.linuxserver.linuxserverkavita",
-  "version": "0.9.1",
+  "version": "0.9.2",
   "categories": [
     "media"
   ],
   "min_memory": 0,
   "min_image_size": {
-    "amd64": 211298178,
-    "arm64": 208659735
+    "amd64": 207166063,
+    "arm64": 204140343
   }
 }

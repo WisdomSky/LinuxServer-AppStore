@@ -1,7 +1,7 @@
 name: linuxserver-lollypop
 services:
   app:
-    image: linuxserver/lollypop:1.4.49@sha256:db42ceba307bdaf169d36b357496c935561694f520f1b2e6cafad1d0bd602cfe
+    image: linuxserver/lollypop:1.4.49@sha256:9543e7531e228c6f9e1e37a868d25fc7a4c2249685732dca91bfc13d4efa2b6d
     restart: unless-stopped
     environment:
       PUID: $PUID

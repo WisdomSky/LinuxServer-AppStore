@@ -1,7 +1,7 @@
 name: linuxserver-kavita
 services:
   app:
-    image: linuxserver/kavita:0.9.1@sha256:000c3d21dee3745bcf07ed5fdaf71a5374a517706855d09e3e0c054eaeb390b2
+    image: linuxserver/kavita:0.9.2@sha256:6dd90937d4a4526dfcb03969ceb57d713ec846a84e0f4d150046c030c3f65a53
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -51,4 +51,4 @@ x-casaos:
     zh_TW: Kavita（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxserverkavita
   port_map: '5000'
-  version: 0.9.1
+  version: 0.9.2

@@ -1,7 +1,7 @@
 name: linuxserver-duplicati
 services:
   app:
-    image: linuxserver/duplicati:2.4.1@sha256:f0762446eb9383a8f4a80f2e12ebdb8d402bc0ba5b1b9428d1a37f9b9e8e08b4
+    image: linuxserver/duplicati:2.4.1@sha256:f9aa912b47bd5d0f0120861324f21410ce2c170ad162ca99e0b78b89ae7c849c
     restart: unless-stopped
     environment:
       PUID: $PUID

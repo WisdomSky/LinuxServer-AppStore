@@ -1,7 +1,7 @@
 name: linuxserver-dosbox-staging
 services:
   app:
-    image: linuxserver/dosbox-staging:0.83.1@sha256:09990845e038466d2000d3f4ba30d84cd23b79a6a311dba586905c5ad99f76b7
+    image: linuxserver/dosbox-staging:0.83.1@sha256:147397586eb383b5dd6a35cf78b74937ac396c516216bbd8e3b667a546f0ab93
     restart: unless-stopped
     environment:
       PUID: $PUID

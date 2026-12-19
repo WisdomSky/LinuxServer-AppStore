@@ -1,7 +1,7 @@
 name: linuxserver-openshot
 services:
   app:
-    image: linuxserver/openshot:4.3.0@sha256:953a3c60976aadb731849dac1db4aeea640cb9a5d9eed6f7c1e316c5ee9f62c0
+    image: linuxserver/openshot:4.3.0@sha256:ff1c2db0f026c8fb74f8b42d5b6278b1c5d4dbba2f422c66a5fea17479a33d84
     restart: unless-stopped
     environment:
       PUID: $PUID

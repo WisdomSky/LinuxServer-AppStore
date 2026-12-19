@@ -1,7 +1,7 @@
 name: linuxserver-vivaldi
 services:
   app:
-    image: linuxserver/vivaldi:8.3.4191@sha256:9ef2451925aa586ec79f61e8873de1993ae26720262c2a29094715ea23e5b5bf
+    image: linuxserver/vivaldi:8.3.4191@sha256:89a7acf4fcc801d80e329c06ae423548576a205c06149cd1172fac170b25f1c7
     restart: unless-stopped
     environment:
       PUID: $PUID
