@@ -1,7 +1,7 @@
 name: linuxserver-pairdrop
 services:
   app:
-    image: linuxserver/pairdrop:1.11.3@sha256:a111af90dc5be6a90ae1c414d6c334d3333098fb44efd09979f57257a86e22be
+    image: linuxserver/pairdrop:1.11.3@sha256:b571e8f7c5180645eb7a5066720e0ef820ae47947f0ddd6b80a05bd5a154e875
     restart: unless-stopped
     environment:
       PUID: $PUID

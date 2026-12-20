@@ -1,7 +1,7 @@
 name: linuxserver-github-desktop
 services:
   app:
-    image: linuxserver/github-desktop:3.4.13@sha256:d4f69c1e015a7fea803eedfbce2bed05f4a080b5c92160099462a555da46f6fa
+    image: linuxserver/github-desktop:3.4.13@sha256:943e760f10b959464b458d67b067f2b5207b27f0800b2f50e89584add5a2f28d
     restart: unless-stopped
     environment:
       PUID: $PUID

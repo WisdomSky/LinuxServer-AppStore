@@ -1,7 +1,7 @@
 name: linuxserver-limnoria
 services:
   app:
-    image: linuxserver/limnoria:2026.12.4@sha256:09599195d825d7b80b7d9589ed4ee5272995fbdb75c5ac883454e1fe74328bc2
+    image: linuxserver/limnoria:2026.12.19@sha256:48533c7502a300ef14bb8d6ed51b6ed5084d987cbfa9508769e930072bce1636
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -48,4 +48,4 @@ x-casaos:
     zh_TW: Limnoria（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxserverlimnoria
   port_map: '8080'
-  version: 2026.12.4
+  version: 2026.12.19

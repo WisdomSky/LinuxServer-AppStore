@@ -1,7 +1,7 @@
 name: linuxserver-raneto
 services:
   app:
-    image: linuxserver/raneto:0.18.1@sha256:3b3a3310e008164618508db9be6238682ff5c4edcaed8cf71dc5405c5de04688
+    image: linuxserver/raneto:0.18.1@sha256:7f89906403afb2aed0b13569359b0a8c3f823acde0cef3ea483b4720c2a3acb3
     restart: unless-stopped
     environment:
       PUID: $PUID

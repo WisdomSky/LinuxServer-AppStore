@@ -1,7 +1,7 @@
 name: linuxserver-dolphin
 services:
   app:
-    image: linuxserver/dolphin:version-2609b@sha256:1eeb329c49c30d97b02e5271cecde77f970571c5c5819bc7245942ac1c7c5fde
+    image: linuxserver/dolphin:version-2609b@sha256:dbd384614242c81d13f994cc5bb925346c3d3429313ae05d721cfd2eaee9f2f9
     restart: unless-stopped
     environment:
       PUID: $PUID

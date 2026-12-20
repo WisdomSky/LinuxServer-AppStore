@@ -1,7 +1,7 @@
 name: linuxserver-speedtest-tracker
 services:
   app:
-    image: linuxserver/speedtest-tracker:1.15.3@sha256:2009374d5e623df713f0d7c4a8ef6d3ce1cd9f5e3daaeaa1d9eb194f97ccab8a
+    image: linuxserver/speedtest-tracker:1.15.3@sha256:6a49b834be781360ceddb42196acc281ee3ebed5d822b687d3e3efdca7a19566
     restart: unless-stopped
     environment:
       PUID: $PUID
