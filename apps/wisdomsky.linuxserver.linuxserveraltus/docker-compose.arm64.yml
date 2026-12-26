@@ -1,7 +1,7 @@
 name: linuxserver-altus
 services:
   app:
-    image: linuxserver/altus:5.11.0@sha256:0fec161eb47e230192c5a8c21e5c0ad970ac9c30080a9f36dd689214fff9311c
+    image: linuxserver/altus:5.11.0@sha256:72ef45bf7eb0e1571a00ed48474af00e358df817e1f555d3a40e38a144f9d660
     restart: unless-stopped
     environment:
       PUID: $PUID

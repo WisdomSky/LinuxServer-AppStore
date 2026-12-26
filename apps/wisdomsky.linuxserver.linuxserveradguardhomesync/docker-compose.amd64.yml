@@ -1,7 +1,7 @@
 name: linuxserver-adguardhome-sync
 services:
   app:
-    image: linuxserver/adguardhome-sync:0.10.3@sha256:181b8a10f2462e30e4f01dd81414fdbd8db86325a0f34c63808436bbb03b6c5f
+    image: linuxserver/adguardhome-sync:0.10.4@sha256:0c570b3f27d0cb4de60d0bd70569cf6d7b51326d553bce48e6a2dd481af5eeaa
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -49,4 +49,4 @@ x-casaos:
     zh_TW: Adguardhome sync（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxserveradguardhomesync
   port_map: '8080'
-  version: 0.10.3
+  version: 0.10.4

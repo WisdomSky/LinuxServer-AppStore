@@ -1,7 +1,7 @@
 name: linuxserver-unifi-network-application
 services:
   app:
-    image: linuxserver/unifi-network-application:10.6.109@sha256:c3dcfc4d1084f397bf1a00b4a82f6e7239231a98a0359b6a2e0ae95ea391513a
+    image: linuxserver/unifi-network-application:10.6.111@sha256:989bc09b2ddfc2f092222dc573bba3cb91c8d744a6196f315fb6803533498711
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -81,4 +81,4 @@ x-casaos:
     zh_TW: Unifi network-application（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxserverunifinetworkapplication
   port_map: '8080'
-  version: 10.6.109
+  version: 10.6.111

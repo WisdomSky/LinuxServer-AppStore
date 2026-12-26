@@ -1,7 +1,7 @@
 name: linuxserver-audiosilo
 services:
   app:
-    image: linuxserver/audiosilo:2.7.1@sha256:09ba0e92574b81b2f5ac52e7fe83fd3333c687408e7c80ab7e9130282e527946
+    image: linuxserver/audiosilo:2.7.1@sha256:e8ff9ea980b420a4ae0ee3ca776ece5bc1da6bca0e8f8a3c6a1434c5cd38d91f
     restart: unless-stopped
     environment:
       PUID: $PUID

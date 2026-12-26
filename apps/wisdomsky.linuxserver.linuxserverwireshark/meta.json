@@ -12,13 +12,13 @@
   "title": "Wireshark (LinuxServer.io)",
   "base_url": "https://cdn.jsdelivr.net/gh/WisdomSky/LinuxServer-AppStore@gh-pages",
   "id": "wisdomsky.linuxserver.linuxserverwireshark",
-  "version": "4.6.10",
+  "version": "4.6.11",
   "categories": [
     "networking"
   ],
   "min_memory": 0,
   "min_image_size": {
-    "amd64": 588574708,
-    "arm64": 551426259
+    "amd64": 589435915,
+    "arm64": 552320016
   }
 }

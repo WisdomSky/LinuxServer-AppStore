@@ -1,7 +1,7 @@
 name: linuxserver-syncthing
 services:
   app:
-    image: linuxserver/syncthing:2.2.0@sha256:25d014c1c88498fca8e6d09c228734aada820759de95c15ed30b54401f09b2bc
+    image: linuxserver/syncthing:2.2.0@sha256:7614bd156a9c8154fcbae75fbaf2e1a1df5126e178f6e2015660eef0dafe986d
     restart: unless-stopped
     environment:
       PUID: $PUID

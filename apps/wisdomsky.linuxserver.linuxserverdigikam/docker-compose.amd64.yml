@@ -1,7 +1,7 @@
 name: linuxserver-digikam
 services:
   app:
-    image: linuxserver/digikam:9.2.0@sha256:09668440e5408b53527449fccc439566e8477d017fd2cdb4e4ff67acac4bdc88
+    image: linuxserver/digikam:9.2.0@sha256:85be939b23a1cb1ae67ee4c7e72b33a221c04817cda70b2c1fbcef1b40d5a67a
     restart: unless-stopped
     environment:
       PUID: $PUID

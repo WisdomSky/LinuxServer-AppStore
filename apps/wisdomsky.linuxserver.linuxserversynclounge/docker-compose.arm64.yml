@@ -1,7 +1,7 @@
 name: linuxserver-synclounge
 services:
   app:
-    image: linuxserver/synclounge:5.2.35@sha256:7a5a8113122feedae1a215177699b42b831b234fde2dc9b243ea29ab8f581e1c
+    image: linuxserver/synclounge:5.2.35@sha256:171c66f3ab7107377c842bd195a04ad00ddca121515e43cc53573dfea789242a
     restart: unless-stopped
     environment:
       AUTH_LIST: ''

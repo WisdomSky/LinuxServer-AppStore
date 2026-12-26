@@ -1,7 +1,7 @@
 name: linuxserver-bazarr
 services:
   app:
-    image: linuxserver/bazarr:1.6.3@sha256:b0e89476681f11cb6247594713201bd9c70311ae2a34e2ea898de05a18f05b0b
+    image: linuxserver/bazarr:1.6.3@sha256:9d23d5be107c4c855869cde9d9c469f1d06812ecf4d24b865f452db5e6f563be
     restart: unless-stopped
     environment:
       PUID: $PUID

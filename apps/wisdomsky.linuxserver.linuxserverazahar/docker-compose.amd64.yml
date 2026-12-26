@@ -1,7 +1,7 @@
 name: linuxserver-azahar
 services:
   app:
-    image: linuxserver/azahar:2127.1.1@sha256:11714b04e5cd1eb77e313f6e7ab4942d8daf9be74949b78eaeacd18a99014a58
+    image: linuxserver/azahar:2127.1.1@sha256:1ea716ef4f06e54650310d9196b343146424e67d3e3017d7b01921e42a1ef196
     restart: unless-stopped
     environment:
       PUID: $PUID

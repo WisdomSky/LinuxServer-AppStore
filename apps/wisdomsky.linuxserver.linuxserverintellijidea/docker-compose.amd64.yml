@@ -1,7 +1,7 @@
 name: linuxserver-intellij-idea
 services:
   app:
-    image: linuxserver/intellij-idea:2026.3.1@sha256:208e532b844a38f0c2a2d6bac12f7f72b5465cc72f79a0bfcbf0fbf43bc9c4dc
+    image: linuxserver/intellij-idea:2026.3.1@sha256:7083bb8189d9ead0beccd491acc55382565c1fd86a9d6d1b630c9ac231bea992
     restart: unless-stopped
     environment:
       PUID: $PUID

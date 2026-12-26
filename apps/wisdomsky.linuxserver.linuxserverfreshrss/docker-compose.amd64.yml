@@ -1,7 +1,7 @@
 name: linuxserver-freshrss
 services:
   app:
-    image: linuxserver/freshrss:1.31.0@sha256:8ebe599029067b3a9a7255544d515fcb02c28acc03ec4d05ba554b47ec161460
+    image: linuxserver/freshrss:1.31.1@sha256:1725be0303e54951137addd64ab4e68d60bb533421c4990bce8d52da7b55c382
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -48,4 +48,4 @@ x-casaos:
     zh_TW: Freshrss（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxserverfreshrss
   port_map: '80'
-  version: 1.31.0
+  version: 1.31.1

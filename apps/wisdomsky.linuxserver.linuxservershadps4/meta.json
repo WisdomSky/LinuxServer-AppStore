@@ -11,12 +11,12 @@
   "title": "Shadps4 (LinuxServer.io)",
   "base_url": "https://cdn.jsdelivr.net/gh/WisdomSky/LinuxServer-AppStore@gh-pages",
   "id": "wisdomsky.linuxserver.linuxservershadps4",
-  "version": "version-shadPS4QtLauncher-2026-12-12-588d2e34faa7f33b72233a16ab94fb0ee8dae40c",
+  "version": "version-shadPS4QtLauncher-2026-12-26-3bf20a1c80e8d8aa582479c2c0318ffc4abe5c91",
   "categories": [
     "media"
   ],
   "min_memory": 0,
   "min_image_size": {
-    "amd64": 597421861
+    "amd64": 598257265
   }
 }

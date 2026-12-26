@@ -1,7 +1,7 @@
 name: linuxserver-transmission
 services:
   app:
-    image: linuxserver/transmission:4.1.5@sha256:63cb095d7ebacc31c682a1b693261a0365a57143b03df205120b14ba4976a82e
+    image: linuxserver/transmission:4.1.5@sha256:614730b08c3f3bfeecd99ba005e7bb8837cc191665a91139d6432b8bdc676d7d
     restart: unless-stopped
     environment:
       PUID: $PUID

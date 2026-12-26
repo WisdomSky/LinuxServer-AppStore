@@ -1,7 +1,7 @@
 name: linuxserver-ardour
 services:
   app:
-    image: linuxserver/ardour:version-2026-12-18@sha256:b563e31b14421c42dd01d4bacdc0fcbbef2d8adfc80df16f95b6cb8104567f1f
+    image: linuxserver/ardour:version-2026-12-25@sha256:3dad16eceab5f672fd94f41f9688b67f36ab8cf8669e8831e0516446074b654c
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -51,4 +51,4 @@ x-casaos:
     zh_TW: Ardour（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxserverardour
   port_map: '3000'
-  version: version-2026-12-18
+  version: version-2026-12-25

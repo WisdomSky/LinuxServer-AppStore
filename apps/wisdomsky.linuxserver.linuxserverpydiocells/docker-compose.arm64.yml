@@ -1,7 +1,7 @@
 name: linuxserver-pydio-cells
 services:
   app:
-    image: linuxserver/pydio-cells:5.1.2@sha256:097b8dec3d2bad5f1c50b8af2c531ed6185601fd694143fb39064c0f1f636b37
+    image: linuxserver/pydio-cells:5.1.2@sha256:5dbb3410ad745380bed52632293b81589a5e484b7f7504c55b0fe52aa30a2520
     restart: unless-stopped
     environment:
       PUID: $PUID

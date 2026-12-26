@@ -1,7 +1,7 @@
 name: linuxserver-opera
 services:
   app:
-    image: linuxserver/opera:142.0.6098@sha256:07074255d7b4742eca7dd58a54adb254b709e1001fc3f415639a9ba54999647a
+    image: linuxserver/opera:142.0.6098@sha256:1c4a08188e9c1b3979143dc3dbcdc58df692205c6064678ffab3a325bf3b8010
     restart: unless-stopped
     environment:
       PUID: $PUID

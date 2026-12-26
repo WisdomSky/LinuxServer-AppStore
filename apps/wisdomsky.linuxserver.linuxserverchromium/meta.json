@@ -12,13 +12,13 @@
   "title": "Chromium (LinuxServer.io)",
   "base_url": "https://cdn.jsdelivr.net/gh/WisdomSky/LinuxServer-AppStore@gh-pages",
   "id": "wisdomsky.linuxserver.linuxserverchromium",
-  "version": "version-4e17f678",
+  "version": "version-3444baf2",
   "categories": [
     "others"
   ],
   "min_memory": 0,
   "min_image_size": {
-    "amd64": 725381322,
-    "arm64": 705909759
+    "amd64": 725414867,
+    "arm64": 705955659
   }
 }

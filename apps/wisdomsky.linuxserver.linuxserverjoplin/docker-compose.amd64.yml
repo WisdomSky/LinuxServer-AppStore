@@ -1,7 +1,7 @@
 name: linuxserver-joplin
 services:
   app:
-    image: linuxserver/joplin:3.7.24@sha256:020a99106167c427d8f1a993d23bbe9b34c3adf610ec81a59983b7a8cd1aaf0b
+    image: linuxserver/joplin:3.7.27@sha256:f0bc1929675a80650686395fc8f6ef5a92ff77c8bb24b13384062a49e152b158
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -51,4 +51,4 @@ x-casaos:
     zh_TW: Joplin（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxserverjoplin
   port_map: '3000'
-  version: 3.7.24
+  version: 3.7.27

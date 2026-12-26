@@ -1,7 +1,7 @@
 name: linuxserver-blade-of-agony
 services:
   app:
-    image: linuxserver/blade-of-agony:3.1.20261217@sha256:9ecb442d90608533f66902ed10078ae2ed17bae542ddb03e07270476a5c9d610
+    image: linuxserver/blade-of-agony:3.1.20261224@sha256:dc724f64c2f0a457a867aeb29164ecb0c83822fffeee40bf0938f8084ba8a7e5
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -51,4 +51,4 @@ x-casaos:
     zh_TW: Blade of-agony（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxserverbladeofagony
   port_map: '3000'
-  version: 3.1.20261217
+  version: 3.1.20261224

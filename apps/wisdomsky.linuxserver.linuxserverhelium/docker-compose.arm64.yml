@@ -1,7 +1,7 @@
 name: linuxserver-helium
 services:
   app:
-    image: linuxserver/helium:0.23.4@sha256:63a555764f01f276025e00ecc414b0add68cc8e245855512c299fd5fda9522aa
+    image: linuxserver/helium:0.23.4@sha256:5f51b506215ea88fe4daa125a573f45332b773b26f3e403169e6f52148d189db
     restart: unless-stopped
     environment:
       PUID: $PUID

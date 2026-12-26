@@ -1,7 +1,7 @@
 name: linuxserver-duckstation
 services:
   app:
-    image: linuxserver/duckstation:version-latest@sha256:5debec84adcc5fd32803bfd803c678e022ac96670d78ceaebdec5d8b87af1389
+    image: linuxserver/duckstation:version-latest@sha256:71e7397c7b3c96d0ad9c1219f555f00fc52613d1b404c407cac7b6e42c7f516d
     restart: unless-stopped
     environment:
       PUID: $PUID

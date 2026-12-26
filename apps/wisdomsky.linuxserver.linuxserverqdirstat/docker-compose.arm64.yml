@@ -1,7 +1,7 @@
 name: linuxserver-qdirstat
 services:
   app:
-    image: linuxserver/qdirstat:2.0.1@sha256:c3625c42b8bec9e2e2eec532860bd389413cd84d370803885582d69fb4803478
+    image: linuxserver/qdirstat:2.0.1@sha256:681d6b6f01338f28127175375e23d56485114988625409fbd66c0e0e69b08ce1
     restart: unless-stopped
     environment:
       PUID: $PUID

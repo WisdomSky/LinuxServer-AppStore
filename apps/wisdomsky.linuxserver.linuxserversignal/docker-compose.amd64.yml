@@ -1,7 +1,7 @@
 name: linuxserver-signal
 services:
   app:
-    image: linuxserver/signal:8.38.0@sha256:58a0c9c098de404d1e0a1f65439240f467d9929b626848cc3f16861065990b85
+    image: linuxserver/signal:8.39.3@sha256:80893267053622cbf7b92bee018f746145d7dbbe4de530e2a0b4859c93b3a0ce
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -51,4 +51,4 @@ x-casaos:
     zh_TW: Signal（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxserversignal
   port_map: '3000'
-  version: 8.38.0
+  version: 8.39.3

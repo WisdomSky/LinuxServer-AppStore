@@ -1,7 +1,7 @@
 name: linuxserver-qbittorrent
 services:
   app:
-    image: linuxserver/qbittorrent:5.3.1@sha256:bbef44f54e420efde643e5dbf95dd89e0a752da1feb7f440b54b08fa5daf6ce4
+    image: linuxserver/qbittorrent:5.3.2@sha256:5a23f5a999c627cd44f1f9e7e4aa59683ca83207d80607c0dad0e85973ce5a04
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -59,4 +59,4 @@ x-casaos:
     zh_TW: Qbittorrent（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxserverqbittorrent
   port_map: '8080'
-  version: 5.3.1
+  version: 5.3.2

@@ -12,13 +12,13 @@
   "title": "Oscam (LinuxServer.io)",
   "base_url": "https://cdn.jsdelivr.net/gh/WisdomSky/LinuxServer-AppStore@gh-pages",
   "id": "wisdomsky.linuxserver.linuxserveroscam",
-  "version": "version-11991",
+  "version": "version-12091",
   "categories": [
     "media"
   ],
   "min_memory": 0,
   "min_image_size": {
-    "amd64": 24015540,
-    "arm64": 25187244
+    "amd64": 21586310,
+    "arm64": 22448802
   }
 }

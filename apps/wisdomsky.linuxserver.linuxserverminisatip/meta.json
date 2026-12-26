@@ -12,13 +12,13 @@
   "title": "Minisatip (LinuxServer.io)",
   "base_url": "https://cdn.jsdelivr.net/gh/WisdomSky/LinuxServer-AppStore@gh-pages",
   "id": "wisdomsky.linuxserver.linuxserverminisatip",
-  "version": "2.0.231",
+  "version": "2.0.242",
   "categories": [
     "media"
   ],
   "min_memory": 0,
   "min_image_size": {
-    "amd64": 57914708,
-    "arm64": 57584044
+    "amd64": 67454883,
+    "arm64": 64533356
   }
 }

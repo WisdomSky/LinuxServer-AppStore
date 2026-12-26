@@ -1,7 +1,7 @@
 name: linuxserver-scummvm
 services:
   app:
-    image: linuxserver/scummvm:2026.4.0@sha256:c17aee4bb193beb4c090fc1346f1438086f7d625e6b853b4d42b1368b8029e5c
+    image: linuxserver/scummvm:2026.4.0@sha256:9d12a3ff7c0609d2e6003ba524a01d953b214d595deda545826ccc57d8c65345
     restart: unless-stopped
     environment:
       PUID: $PUID

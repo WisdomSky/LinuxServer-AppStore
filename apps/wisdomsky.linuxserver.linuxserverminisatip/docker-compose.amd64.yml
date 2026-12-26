@@ -1,7 +1,7 @@
 name: linuxserver-minisatip
 services:
   app:
-    image: linuxserver/minisatip:2.0.231@sha256:10ce984f9caf98134e3e8add44fb0b7c5485cf7677249815a9a67c07be4eb7d3
+    image: linuxserver/minisatip:2.0.242@sha256:cdd9c3ccab2cd385e3634fae4f4a66d7eced1f8183b3d9a31857070bf499b180
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -54,4 +54,4 @@ x-casaos:
     zh_CN: Minisatip（LinuxServer.io）
     zh_TW: Minisatip（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxserverminisatip
-  version: 2.0.231
+  version: 2.0.242

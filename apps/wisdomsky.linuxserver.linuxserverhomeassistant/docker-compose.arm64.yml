@@ -1,7 +1,7 @@
 name: linuxserver-homeassistant
 services:
   app:
-    image: linuxserver/homeassistant:2026.12.3@sha256:c3d2d62af36eb9f0fb3744e05196f137d922917e3f14ce20ebcc32b970b4652f
+    image: linuxserver/homeassistant:2026.12.3@sha256:2d572d7afa3c02032259f808c9f28e1519628183a9fe3cd9e0f6b75f795f1b4a
     restart: unless-stopped
     environment:
       PUID: $PUID

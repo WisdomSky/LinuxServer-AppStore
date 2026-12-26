@@ -1,7 +1,7 @@
 name: linuxserver-jellyfin
 services:
   app:
-    image: linuxserver/jellyfin:12.4ubu2604-ls64@sha256:e18fb86d999afeb0580fe26306cf3b022a3000a178c9e47969400906cd7a1b27
+    image: linuxserver/jellyfin:12.4ubu2604-ls65@sha256:22203b1702c3bd3ff5ea9dc541192b2b7e103438cdc40f9b18727e4ee2a4c647
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -63,4 +63,4 @@ x-casaos:
     zh_CN: Jellyfin（LinuxServer.io）
     zh_TW: Jellyfin（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxserverjellyfin
-  version: 12.4ubu2604-ls64
+  version: 12.4ubu2604-ls65

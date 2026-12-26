@@ -1,7 +1,7 @@
 name: linuxserver-vlc
 services:
   app:
-    image: linuxserver/vlc:3.0.24@sha256:87e1740c4197ca41a6b65c4a5264da9d9f4d50d5430738746f666ad75ef6b97a
+    image: linuxserver/vlc:3.0.24@sha256:b058f682d39544490af5bd0aeec94f6ccc214f5eff5d46d57ea21ec17896d076
     restart: unless-stopped
     environment:
       PUID: $PUID

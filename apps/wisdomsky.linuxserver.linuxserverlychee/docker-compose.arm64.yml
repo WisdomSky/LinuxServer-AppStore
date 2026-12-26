@@ -1,7 +1,7 @@
 name: linuxserver-lychee
 services:
   app:
-    image: linuxserver/lychee:7.13.2@sha256:4246825c654e47e79b74a5cf354ee1a545ec1be1a25bc9d25d736ba3590a10ac
+    image: linuxserver/lychee:8.0.0@sha256:7b0083262481ee012805fab5b224bc8352ae006fabe2bd7da059c66d52e20a3b
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -60,4 +60,4 @@ x-casaos:
     zh_TW: Lychee（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxserverlychee
   port_map: '80'
-  version: 7.13.2
+  version: 8.0.0

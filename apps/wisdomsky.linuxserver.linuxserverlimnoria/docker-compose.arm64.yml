@@ -1,7 +1,7 @@
 name: linuxserver-limnoria
 services:
   app:
-    image: linuxserver/limnoria:2026.12.19@sha256:66be9b6f33adb0834cabc57ec0e8657badaac798e8a00c600f0b04470dc23072
+    image: linuxserver/limnoria:2026.12.19@sha256:43b7dcc5e19161f126d1bb321e0cffc9d3987477e3224a66decf6e0689e000ce
     restart: unless-stopped
     environment:
       PUID: $PUID

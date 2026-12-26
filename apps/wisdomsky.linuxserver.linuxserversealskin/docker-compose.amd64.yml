@@ -1,12 +1,13 @@
 name: linuxserver-sealskin
 services:
   app:
-    image: linuxserver/sealskin:0.5.3@sha256:80ba678879578ab9297f92f6f799f464eb46679db47e8099a1ba3660ff253399
+    image: linuxserver/sealskin:0.5.3@sha256:8e792e525519d2b1387f415ec98432ed38ac624f1c22724e82be13ca9679417f
     restart: unless-stopped
     environment:
       PUID: $PUID
       PGID: $PGID
       TZ: $TZ
+      SEALSKIN_SESSION_ISOLATION: ''
       HOST_URL: ''
     ports:
       - target: 8443

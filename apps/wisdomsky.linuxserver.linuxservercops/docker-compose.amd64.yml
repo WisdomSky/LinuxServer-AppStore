@@ -1,7 +1,7 @@
 name: linuxserver-cops
 services:
   app:
-    image: linuxserver/cops:4.6.1@sha256:2ba0d51657a9f7a885a2c76f62dd601e24171ae815df3eddca2a4d1cc9fb5b18
+    image: linuxserver/cops:4.6.1@sha256:991486fb0a62433069f1b97d8ec7ee58b4c4dfc9d69cd7b5e4ac7c945a8bf38d
     restart: unless-stopped
     environment:
       PUID: $PUID

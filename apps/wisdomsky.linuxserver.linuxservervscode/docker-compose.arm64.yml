@@ -1,7 +1,7 @@
 name: linuxserver-vscode
 services:
   app:
-    image: linuxserver/vscode:1.151.0@sha256:d96f59de4c9e1552d7656e0b94ee9c6d4188de2ab83b9ea99981db3256cbcaa9
+    image: linuxserver/vscode:1.151.1@sha256:c9f8a80dd8fd6acad0f1411c5dab790f8a2621f7441dda37274ec7cc4be7845e
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -51,4 +51,4 @@ x-casaos:
     zh_TW: Vscode（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxservervscode
   port_map: '3000'
-  version: 1.151.0
+  version: 1.151.1

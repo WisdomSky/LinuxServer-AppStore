@@ -1,7 +1,7 @@
 name: linuxserver-sabnzbd
 services:
   app:
-    image: linuxserver/sabnzbd:5.2.0@sha256:71ff060f27f87d962968c0f1c936ba8edba5b9c2b429174696a6893e578afa8a
+    image: linuxserver/sabnzbd:5.2.0@sha256:90a91d0c0c2d08b2c9bfb6442ff34f92875ef762ce5b3f9c62b1126ab97a38df
     restart: unless-stopped
     environment:
       PUID: $PUID
