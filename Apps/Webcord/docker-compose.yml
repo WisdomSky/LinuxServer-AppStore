@@ -1,7 +1,7 @@
 name: linuxserver-webcord
 services:
   app:
-    image: linuxserver/webcord:4.14.0
+    image: linuxserver/webcord:5.0.3
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -125,4 +125,4 @@ x-casaos:
   category: Social
   id: wisdomsky.linuxserver.linuxserverwebcord
   port_map: '3000'
-  version: 4.14.0
+  version: 5.0.3

@@ -1,7 +1,7 @@
 name: linuxserver-handbrake
 services:
   app:
-    image: linuxserver/handbrake:1.11.2
+    image: linuxserver/handbrake:1.12.0
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -124,4 +124,4 @@ x-casaos:
   category: Media
   id: wisdomsky.linuxserver.linuxserverhandbrake
   port_map: '3000'
-  version: 1.11.2
+  version: 1.12.0
