@@ -1,7 +1,7 @@
 name: linuxserver-dogwalk
 services:
   app:
-    image: linuxserver/dogwalk:version-224c35c0@sha256:61690f4c6d565e99fad743f6844b19d24378b221d7cfc7d894fc8105de15fd36
+    image: linuxserver/dogwalk:version-ebb1fb5a@sha256:c4607489fdd130ee78d305be91a58ac851aa349eff168ade5052a6d75f5ef3fa
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -51,4 +51,4 @@ x-casaos:
     zh_TW: Dogwalk（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxserverdogwalk
   port_map: '3000'
-  version: version-224c35c0
+  version: version-ebb1fb5a

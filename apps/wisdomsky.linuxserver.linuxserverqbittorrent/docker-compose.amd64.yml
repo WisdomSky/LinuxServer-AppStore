@@ -1,7 +1,7 @@
 name: linuxserver-qbittorrent
 services:
   app:
-    image: linuxserver/qbittorrent:5.3.2@sha256:e09e9aa8f423cb10fbd4428bf62fb9ec5d57e6075303aedc119c4d992b1564f7
+    image: linuxserver/qbittorrent:5.3.2@sha256:42f1abd5cf7cca4d1d2e9e926741287a82caf1425df98880459eb85863c2cb3a
     restart: unless-stopped
     environment:
       PUID: $PUID

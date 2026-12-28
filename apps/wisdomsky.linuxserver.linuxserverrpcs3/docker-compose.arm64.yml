@@ -1,7 +1,7 @@
 name: linuxserver-rpcs3
 services:
   app:
-    image: linuxserver/rpcs3:version-build-127867be7ace3eb40b2bdc0ac0b2e75bfedce18b@sha256:45d49cadf9d6bee3cd9ef712d95b3b62ef1b616cb88363d242697beb83056d60
+    image: linuxserver/rpcs3:version-build-127867be7ace3eb40b2bdc0ac0b2e75bfedce18b@sha256:d28a64dbfc841173769c770a10a1447c6db44dfacad2701aa5f4c40c07eebd28
     restart: unless-stopped
     environment:
       PUID: $PUID

@@ -1,7 +1,7 @@
 name: linuxserver-socket-proxy
 services:
   app:
-    image: linuxserver/socket-proxy:3.4.10@sha256:e64c08912265f29a685cfdd946e0f01211b624eec42e2ab3bb5e6fe048f65281
+    image: linuxserver/socket-proxy:3.4.11@sha256:5f4dee49e62acf80706d93b84b6b961369a2678c4ed637e424944de20bb3d775
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -48,4 +48,4 @@ x-casaos:
     zh_TW: Socket proxy（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxserversocketproxy
   port_map: '80'
-  version: 3.4.10
+  version: 3.4.11

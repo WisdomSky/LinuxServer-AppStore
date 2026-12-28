@@ -1,7 +1,7 @@
 name: linuxserver-grav
 services:
   app:
-    image: linuxserver/grav:2.2.48@sha256:d4ebe7cdac4d6a94269a797e82afaeb85d5e05ab00a1b0cb990b95b03b4cc605
+    image: linuxserver/grav:2.2.48@sha256:0904074f5717bae145e0d8eac8064e0c924822142262fea6784cedeaf93e3e3e
     restart: unless-stopped
     environment:
       PUID: $PUID

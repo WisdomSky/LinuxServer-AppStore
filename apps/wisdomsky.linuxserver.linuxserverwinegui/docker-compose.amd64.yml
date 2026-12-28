@@ -1,7 +1,7 @@
 name: linuxserver-winegui
 services:
   app:
-    image: linuxserver/winegui:4.5.2@sha256:71a394017aa73e3a8aecd5e4183286979eddcc7ff520b511df249f18603037ba
+    image: linuxserver/winegui:5.0.0@sha256:7a2731d33c3744463dcf9167bcf451fc3364121829738f30b7a605451a1ef327
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -51,4 +51,4 @@ x-casaos:
     zh_TW: Winegui（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxserverwinegui
   port_map: '3000'
-  version: 4.5.2
+  version: 5.0.0

@@ -1,7 +1,7 @@
 name: linuxserver-ombi
 services:
   app:
-    image: linuxserver/ombi:4.53.10@sha256:49f17f00bf19cb72c1b6fd82d8dd313b5295bd0690d072df759da388347f7cb5
+    image: linuxserver/ombi:4.53.10@sha256:c5845f291fc618f8b675ab0d7b4a11c014b574f3ebf702057d1160ccda7d419c
     restart: unless-stopped
     environment:
       PUID: $PUID

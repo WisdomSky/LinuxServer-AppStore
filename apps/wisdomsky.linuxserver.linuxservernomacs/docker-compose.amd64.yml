@@ -1,7 +1,7 @@
 name: linuxserver-nomacs
 services:
   app:
-    image: linuxserver/nomacs:3.22.6@sha256:53fa8962ee08352e2cba92f6b677930042cd3d38b09cd8f06baa8c80d6181b3c
+    image: linuxserver/nomacs:3.22.6@sha256:6ee0c1153064194269e9b7d241801d5bb7e7cf2f012aa9cc8b18939a8e3b12be
     restart: unless-stopped
     environment:
       PUID: $PUID

@@ -1,7 +1,7 @@
 name: linuxserver-ngircd
 services:
   app:
-    image: linuxserver/ngircd:version-27-r1@sha256:791276cd83e8eedda1184f7129fd8d179077da0a68f898555849d8beb8f7bb1f
+    image: linuxserver/ngircd:version-27-r1@sha256:d0b55c67d93288266efca12fbf8fcf1201a4525e1383b9069134b28bc26ea032
     restart: unless-stopped
     environment:
       PUID: $PUID

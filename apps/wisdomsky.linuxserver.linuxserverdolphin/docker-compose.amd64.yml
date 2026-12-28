@@ -1,7 +1,7 @@
 name: linuxserver-dolphin
 services:
   app:
-    image: linuxserver/dolphin:version-2609b@sha256:dbd384614242c81d13f994cc5bb925346c3d3429313ae05d721cfd2eaee9f2f9
+    image: linuxserver/dolphin:version-2612@sha256:2c79ca824e2977eb4687fa2530fa261148650b3a555ea246fc8e1e4db8c9d868
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -51,4 +51,4 @@ x-casaos:
     zh_TW: Dolphin（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxserverdolphin
   port_map: '3000'
-  version: version-2609b
+  version: version-2612

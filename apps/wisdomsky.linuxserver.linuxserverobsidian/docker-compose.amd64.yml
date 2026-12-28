@@ -1,7 +1,7 @@
 name: linuxserver-obsidian
 services:
   app:
-    image: linuxserver/obsidian:1.15.1@sha256:82458645e34f207e9b1041a9613b2fc9e5e19bb598a33f002fdcedb65761f7c0
+    image: linuxserver/obsidian:1.16.2@sha256:71b2c4845b6010a2ff1da7a239eda181a10a6e1f135713c7a6392638883a4eac
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -51,4 +51,4 @@ x-casaos:
     zh_TW: Obsidian（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxserverobsidian
   port_map: '3000'
-  version: 1.15.1
+  version: 1.16.2

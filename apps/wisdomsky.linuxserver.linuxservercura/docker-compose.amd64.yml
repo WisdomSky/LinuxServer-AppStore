@@ -1,7 +1,7 @@
 name: linuxserver-cura
 services:
   app:
-    image: linuxserver/cura:5.14.1@sha256:c1fa92905610949f1bf3cfbc9b30f34f5825a57d8c96da158183269e35d25b7b
+    image: linuxserver/cura:5.14.1@sha256:d50af3bb4f0e362acdcfeb6c9d10e4eed44f7eba1c5fae5d5a67e2afff81a6a1
     restart: unless-stopped
     environment:
       PUID: $PUID

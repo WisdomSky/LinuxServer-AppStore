@@ -1,7 +1,7 @@
 name: linuxserver-wikijs
 services:
   app:
-    image: linuxserver/wikijs:2.5.317@sha256:d6ef85d0a3da2026bed4159a5d13bfbb4eb69d1138f4166e600b0977ebf81293
+    image: linuxserver/wikijs:2.5.318@sha256:fafa6931c332e757581121bb8614e971f95679e6b9a149875aba5f9c17e92c44
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -57,4 +57,4 @@ x-casaos:
     zh_TW: Wikijs（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxserverwikijs
   port_map: '3000'
-  version: 2.5.317
+  version: 2.5.318

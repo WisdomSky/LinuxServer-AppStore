@@ -1,7 +1,7 @@
 name: linuxserver-piwigo
 services:
   app:
-    image: linuxserver/piwigo:16.5.0@sha256:a6351e0b962f002a24795c9959b1fca31226a805a2b65ea0ac9f05b72360a14a
+    image: linuxserver/piwigo:16.5.0@sha256:2553857087e590816d169da5d25678330592b4b9fbb2cc509d3b829e0f70d142
     restart: unless-stopped
     environment:
       PUID: $PUID
