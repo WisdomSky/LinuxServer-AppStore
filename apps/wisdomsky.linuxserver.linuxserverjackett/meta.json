@@ -12,13 +12,13 @@
   "title": "Jackett (LinuxServer.io)",
   "base_url": "https://cdn.jsdelivr.net/gh/WisdomSky/LinuxServer-AppStore@gh-pages",
   "id": "wisdomsky.linuxserver.linuxserverjackett",
-  "version": "0.25.307",
+  "version": "0.25.350",
   "categories": [
     "media"
   ],
   "min_memory": 0,
   "min_image_size": {
-    "amd64": 83120723,
-    "arm64": 81422535
+    "amd64": 83120694,
+    "arm64": 81422700
   }
 }

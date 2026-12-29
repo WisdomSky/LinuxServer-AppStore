@@ -1,7 +1,7 @@
 name: linuxserver-foldingathome
 services:
   app:
-    image: linuxserver/foldingathome:8.5.6@sha256:2048a8e9b70a8b905983587dec8264ffc3d85e939c736e0049719e6184145af1
+    image: linuxserver/foldingathome:8.5.6@sha256:8c206295ffc88df232fa320369f6843c07e01e191b0b171f5511004b1598c31f
     restart: unless-stopped
     environment:
       PUID: $PUID

@@ -1,7 +1,7 @@
 name: linuxserver-piper
 services:
   app:
-    image: linuxserver/piper:2.5.7@sha256:0fb06f169fd883f35f9de150e78266e61acbc8e62548324fee73b1ae2bb6316d
+    image: linuxserver/piper:2.5.7@sha256:03018b658f479f23b8a9ac484ba1985f0c965db580ee37355a61f0a3cddea64b
     restart: unless-stopped
     environment:
       PUID: $PUID

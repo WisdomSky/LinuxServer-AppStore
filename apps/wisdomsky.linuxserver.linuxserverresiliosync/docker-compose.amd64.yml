@@ -1,7 +1,7 @@
 name: linuxserver-resilio-sync
 services:
   app:
-    image: linuxserver/resilio-sync:3.1.2@sha256:7b1057b8a1d16107762d85ebcf6fb9c851f9f115251bf4a1fdf1bab4ea7f26f5
+    image: linuxserver/resilio-sync:3.1.2@sha256:39c35d747987d7ec68e66b15fffa57fff8f6d5850b83df801af9b139a7eac10f
     restart: unless-stopped
     environment:
       PUID: $PUID

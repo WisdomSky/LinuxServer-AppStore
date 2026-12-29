@@ -1,7 +1,7 @@
 name: linuxserver-thelounge
 services:
   app:
-    image: linuxserver/thelounge:4.5.2@sha256:413beba0ee04e294d3f812d9f11c6f076646a31d5cb3fb6063e9f56a284893ef
+    image: linuxserver/thelounge:4.5.2@sha256:1d9ad1d0a1f850cabe38f2c8e0e2bcc1dbd021a153a6a26ee7769ca96695ee15
     restart: unless-stopped
     environment:
       PUID: $PUID

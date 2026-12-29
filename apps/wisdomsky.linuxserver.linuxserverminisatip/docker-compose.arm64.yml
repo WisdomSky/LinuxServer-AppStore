@@ -1,7 +1,7 @@
 name: linuxserver-minisatip
 services:
   app:
-    image: linuxserver/minisatip:2.0.244@sha256:0eabc2e323f93fb8432facfc06553f1738c368ebc46aa4361482148227d64fac
+    image: linuxserver/minisatip:2.0.244@sha256:18ba7b8594088018937130f536baf92f577e265015f3edf0c0391c7b856e0661
     restart: unless-stopped
     environment:
       PUID: $PUID
