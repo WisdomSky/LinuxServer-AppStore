@@ -1,14 +1,22 @@
 name: linuxserver-sealskin
 services:
   app:
-    image: linuxserver/sealskin:0.5.3
+    image: linuxserver/sealskin:0.6.1
     restart: unless-stopped
     environment:
       PUID: $PUID
       PGID: $PGID
       TZ: $TZ
-      SEALSKIN_SESSION_ISOLATION: ''
       HOST_URL: ''
+      CLOUDFLARED_TOKEN: ''
+      CLOUDFLARED_QUICK_TUNNEL: ''
+      CLOUDFLARED_EXTRA_ARGS: ''
+      TAILSCALE_AUTHKEY: ''
+      TAILSCALE_HOSTNAME: ''
+      TAILSCALE_FUNNEL: ''
+      TAILSCALE_ENABLED: ''
+      TAILSCALE_USERSPACE: ''
+      TAILSCALE_EXTRA_ARGS: ''
     x-casaos:
       envs:
         - container: PUID
@@ -20,12 +28,36 @@ services:
         - container: TZ
           description:
             en_US: specify a timezone to use, see this list.
-        - container: SEALSKIN_SESSION_ISOLATION
-          description:
-            en_US: Serve sessions on the web app's own origin, true gives each session its own subdomain which needs wildcard DNS and a certificate.
         - container: HOST_URL
           description:
             en_US: On initial setup this will be used to fill in the default admin configuration file in the /config directory, if unset the string HOST_URL will need to be replaced. [OPTIONAL]
+        - container: CLOUDFLARED_TOKEN
+          description:
+            en_US: Token of a Cloudflare Tunnel to serve the web app through. [OPTIONAL]
+        - container: CLOUDFLARED_QUICK_TUNNEL
+          description:
+            en_US: Set to true for a temporary trycloudflare.com address when no token is set. [OPTIONAL]
+        - container: CLOUDFLARED_EXTRA_ARGS
+          description:
+            en_US: Extra arguments for cloudflared. [OPTIONAL]
+        - container: TAILSCALE_AUTHKEY
+          description:
+            en_US: Auth key to join a tailnet with, only needed on the first start. [OPTIONAL]
+        - container: TAILSCALE_HOSTNAME
+          description:
+            en_US: Name of this server on the tailnet. [OPTIONAL]
+        - container: TAILSCALE_FUNNEL
+          description:
+            en_US: Set to true to serve the web app to the internet instead of the tailnet alone. [OPTIONAL]
+        - container: TAILSCALE_ENABLED
+          description:
+            en_US: Set to false to keep Tailscale off after a login, or true to log in from the URL in the container log instead of with a key. [OPTIONAL]
+        - container: TAILSCALE_USERSPACE
+          description:
+            en_US: Set to false to use kernel networking, which needs --device=/dev/net/tun and --cap-add=NET_ADMIN. [OPTIONAL]
+        - container: TAILSCALE_EXTRA_ARGS
+          description:
+            en_US: Extra arguments for tailscale up. [OPTIONAL]
     ports:
       - target: 8443
         published: 8443
@@ -142,4 +174,4 @@ x-casaos:
   category: Others
   id: wisdomsky.linuxserver.linuxserversealskin
   port_map: '8000'
-  version: 0.5.3
+  version: 0.6.1
