@@ -1,7 +1,7 @@
 name: linuxserver-adguardhome-sync
 services:
   app:
-    image: linuxserver/adguardhome-sync:0.10.4@sha256:23e2d0d95d960244dd7d108931d216832ecbb9987f57a852381eeff5125aa80c
+    image: linuxserver/adguardhome-sync:0.10.4@sha256:e2d721c2ae2d2c940f615443a1ea9a08c31c1628edfe167bb8a9fb9846910077
     restart: unless-stopped
     environment:
       PUID: $PUID

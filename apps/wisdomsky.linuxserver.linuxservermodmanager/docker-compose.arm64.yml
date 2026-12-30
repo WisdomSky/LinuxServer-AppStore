@@ -1,7 +1,7 @@
 name: linuxserver-modmanager
 services:
   app:
-    image: linuxserver/modmanager:version-c895b1ad@sha256:5e0bf93d63722af0522604afbe274bf251529dad24f4186dea48ccdf5bf9fe99
+    image: linuxserver/modmanager:version-c895b1ad@sha256:34143fb0747633f60fdc40d21ff2cbcac244c00f6112af431148bad98ec4d7f7
     restart: unless-stopped
     environment:
       PUID: $PUID

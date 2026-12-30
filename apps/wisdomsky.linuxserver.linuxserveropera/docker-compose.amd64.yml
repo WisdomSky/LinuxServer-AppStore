@@ -1,7 +1,7 @@
 name: linuxserver-opera
 services:
   app:
-    image: linuxserver/opera:142.0.6098@sha256:1c4a08188e9c1b3979143dc3dbcdc58df692205c6064678ffab3a325bf3b8010
+    image: linuxserver/opera:143.0.6115@sha256:e69aba241901e7dd5a4173c0d7e83a8afdd213d8e0221ebe840444e4e41698b9
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -52,4 +52,4 @@ x-casaos:
     zh_TW: Opera（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxserveropera
   port_map: '3000'
-  version: 142.0.6098
+  version: 143.0.6115

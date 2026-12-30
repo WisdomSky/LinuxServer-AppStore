@@ -1,7 +1,7 @@
 name: linuxserver-boinc
 services:
   app:
-    image: linuxserver/boinc:8.2.8@sha256:bad1f3572d80e6a93191aa8683ad126ba651a5be51334d485ace8b1df819146f
+    image: linuxserver/boinc:8.2.8@sha256:a158e831ecb786c9f98fb320870ba5a9799aa3de95609ec8ef3af7434291d940
     restart: unless-stopped
     environment:
       PUID: $PUID

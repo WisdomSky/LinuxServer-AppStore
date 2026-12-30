@@ -1,7 +1,7 @@
 name: linuxserver-vscode
 services:
   app:
-    image: linuxserver/vscode:1.151.1@sha256:7da268f8572969331fb0c2c4aa366a34b1e7de5703cf662d2d95f7789e3aea3e
+    image: linuxserver/vscode:1.151.1@sha256:5738f950c0582641e8fc6da7f3f87249d80e755de87495ec5cf6bc252e1e47d0
     restart: unless-stopped
     environment:
       PUID: $PUID

@@ -1,7 +1,7 @@
 name: linuxserver-lychee
 services:
   app:
-    image: linuxserver/lychee:8.0.0@sha256:64fdcbea7ef5041378f6b88b0d41098ca0b10d06e53f3775beadcd7710e17e9b
+    image: linuxserver/lychee:8.0.0@sha256:1f32a3197195034e54c72abed499fffaad46931445089ca68828ddbcf38efd5a
     restart: unless-stopped
     environment:
       PUID: $PUID

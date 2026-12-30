@@ -1,14 +1,22 @@
 name: linuxserver-sealskin
 services:
   app:
-    image: linuxserver/sealskin:0.5.3@sha256:1350d980a222df916fe499ca60d45ffd20570e923d875cdd8b1e937b9477e21b
+    image: linuxserver/sealskin:0.6.1@sha256:a869ebd4efc4fa2c1b0ee2cf3ddf282e43c9fab4c703dadace8d630175819b24
     restart: unless-stopped
     environment:
       PUID: $PUID
       PGID: $PGID
       TZ: $TZ
-      SEALSKIN_SESSION_ISOLATION: ''
       HOST_URL: ''
+      CLOUDFLARED_TOKEN: ''
+      CLOUDFLARED_QUICK_TUNNEL: ''
+      CLOUDFLARED_EXTRA_ARGS: ''
+      TAILSCALE_AUTHKEY: ''
+      TAILSCALE_HOSTNAME: ''
+      TAILSCALE_FUNNEL: ''
+      TAILSCALE_ENABLED: ''
+      TAILSCALE_USERSPACE: ''
+      TAILSCALE_EXTRA_ARGS: ''
     ports:
       - target: 8443
         published: 8443
@@ -62,4 +70,4 @@ x-casaos:
     zh_TW: Sealskin（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxserversealskin
   port_map: '8000'
-  version: 0.5.3
+  version: 0.6.1

@@ -1,7 +1,7 @@
 name: linuxserver-kometa
 services:
   app:
-    image: linuxserver/kometa:2.5.5@sha256:04410001bb9c128b55fbe4b11c71ec3873b76395e82762e210274445bd12f68b
+    image: linuxserver/kometa:2.5.5@sha256:2abb1578e315d4e8ec8079a31fcd0fce5191a2ad50d28c7e070254a601ff46d2
     restart: unless-stopped
     environment:
       PUID: $PUID

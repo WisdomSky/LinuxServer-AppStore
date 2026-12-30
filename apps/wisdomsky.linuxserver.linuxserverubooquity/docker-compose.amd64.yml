@@ -1,7 +1,7 @@
 name: linuxserver-ubooquity
 services:
   app:
-    image: linuxserver/ubooquity:3.1.0@sha256:23acc81a7ee9b1c6f167a36d957012d7059adeb7c601ce69192171d7d1f8d975
+    image: linuxserver/ubooquity:3.1.0@sha256:4137384231a446d3c6f4978022b246a52bc3f09846275c8dfcbf72dcf90a19ec
     restart: unless-stopped
     environment:
       PUID: $PUID

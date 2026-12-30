@@ -1,7 +1,7 @@
 name: linuxserver-kavita
 services:
   app:
-    image: linuxserver/kavita:0.9.2@sha256:6dd90937d4a4526dfcb03969ceb57d713ec846a84e0f4d150046c030c3f65a53
+    image: linuxserver/kavita:0.9.2@sha256:3d7cc19a10fc6dd946bc2a4d73075c9450db0833440fc3c3f400d10c935b2bd6
     restart: unless-stopped
     environment:
       PUID: $PUID

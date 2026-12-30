@@ -1,7 +1,7 @@
 name: linuxserver-prowlarr
 services:
   app:
-    image: linuxserver/prowlarr:3.2.1@sha256:3026ab9e3670f2d148c4b1587f189a23f5f8ebb49184d5eeb6a065debaf74c24
+    image: linuxserver/prowlarr:3.2.1@sha256:13fdbc220a782fbb6559377b2f0083ea4238d3baad6010a0d0e3983e373a46a9
     restart: unless-stopped
     environment:
       PUID: $PUID

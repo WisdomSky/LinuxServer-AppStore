@@ -1,7 +1,7 @@
 name: linuxserver-lidarr
 services:
   app:
-    image: linuxserver/lidarr:3.1.6@sha256:78384b53528c9ae582cac3b02e12821f78a161edcaf838c17a70e35ee9856edb
+    image: linuxserver/lidarr:3.1.6@sha256:7915119fd8de7820d9f0927993aacf915c15b17c867d157afe42ee2d2a852701
     restart: unless-stopped
     environment:
       PUID: $PUID
