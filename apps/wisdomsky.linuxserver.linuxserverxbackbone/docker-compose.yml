@@ -1,7 +1,7 @@
 name: linuxserver-xbackbone
 services:
   app:
-    image: linuxserver/xbackbone:3.8.2
+    image: linuxserver/xbackbone:3.8.4
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -51,4 +51,4 @@ x-casaos:
     zh_TW: Xbackbone（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxserverxbackbone
   port_map: '80'
-  version: 3.8.2
+  version: 3.8.4

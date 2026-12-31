@@ -1,7 +1,7 @@
 name: linuxserver-remmina
 services:
   app:
-    image: linuxserver/remmina:1.4.43@sha256:ca00289ea7bf3e291010e3be33825a8a9b5d2154774d0f855cec55985292627c
+    image: linuxserver/remmina:1.4.43@sha256:bb475a70af54500f9c5922176bd6d77e30154c34e96c7925ec041d97baad98f0
     restart: unless-stopped
     environment:
       PUID: $PUID

@@ -1,7 +1,7 @@
 name: linuxserver-modrinth
 services:
   app:
-    image: linuxserver/modrinth:0.25.1@sha256:08a63f4566288cbe406a98d210c7abdf8447e8bd73efbb9d6ba3f7f37dbf5172
+    image: linuxserver/modrinth:0.25.1@sha256:b7e8a2cd4ac5f566d9d47e467eea1f68992b35355f986203a32a9d746797d8bf
     restart: unless-stopped
     environment:
       PUID: $PUID

@@ -1,7 +1,7 @@
 name: linuxserver-changedetection.io
 services:
   app:
-    image: linuxserver/changedetection.io:0.71.5@sha256:6403d30e5ffe691f31e10d6ba79ab493fc515996b00bc4c327fa5ee8293aff3b
+    image: linuxserver/changedetection.io:0.71.5@sha256:eaaea6fb3df6af5711c81408907a47c915b41dd2f7a27a860d0d08083507393a
     restart: unless-stopped
     environment:
       PUID: $PUID

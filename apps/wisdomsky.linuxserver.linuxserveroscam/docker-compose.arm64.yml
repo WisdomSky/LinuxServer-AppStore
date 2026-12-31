@@ -1,7 +1,7 @@
 name: linuxserver-oscam
 services:
   app:
-    image: linuxserver/oscam:version-12099@sha256:c30a1bbae2c39ad27e233cde2940575d0fa96f4498cd1d68a07b7946cbac951b
+    image: linuxserver/oscam:version-12100@sha256:4204ea53420921a2a8747f164498144ee84b0db5d5fc0a1c32a0a0461d666012
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -48,4 +48,4 @@ x-casaos:
     zh_TW: Oscam（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxserveroscam
   port_map: '8888'
-  version: version-12099
+  version: version-12100

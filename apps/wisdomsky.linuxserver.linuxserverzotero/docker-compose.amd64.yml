@@ -1,7 +1,7 @@
 name: linuxserver-zotero
 services:
   app:
-    image: linuxserver/zotero:11.0.20261222@sha256:fd51f017f033049eaaf1e6e470d7531d5d3aa9dccaa2a73f34d856c4fa557422
+    image: linuxserver/zotero:11.0.1@sha256:553c2d79b0846ac84e787f1c321e2b69b47c8ad0f3aa3006e9ea3c9fd64aba2f
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -51,4 +51,4 @@ x-casaos:
     zh_TW: Zotero（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxserverzotero
   port_map: '3000'
-  version: 11.0.20261222
+  version: 11.0.1

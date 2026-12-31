@@ -1,7 +1,7 @@
 name: linuxserver-speedtest-tracker
 services:
   app:
-    image: linuxserver/speedtest-tracker:1.18.0@sha256:3f8656780a3f2049c7367a6e4eb535d2473d84bb4fd2552e6a9b46673fcb0f6e
+    image: linuxserver/speedtest-tracker:1.19.0@sha256:989ca1c3a534ebbc42f7348207622bb2d169c84b6606ba2d2686ebe3796eeb20
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -60,4 +60,4 @@ x-casaos:
     zh_TW: Speedtest tracker（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxserverspeedtesttracker
   port_map: '80'
-  version: 1.18.0
+  version: 1.19.0

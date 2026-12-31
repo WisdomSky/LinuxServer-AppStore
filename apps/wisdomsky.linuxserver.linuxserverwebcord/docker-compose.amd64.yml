@@ -1,7 +1,7 @@
 name: linuxserver-webcord
 services:
   app:
-    image: linuxserver/webcord:5.0.3@sha256:d88d55e7442a754b625b0bf3bee92f7192653ff796ac271efc41dc41a94dc7ef
+    image: linuxserver/webcord:5.0.3@sha256:a76ea7eff1c5798d3c541387354132314c1b4880b7b797568b4ea82dda6f592d
     restart: unless-stopped
     environment:
       PUID: $PUID

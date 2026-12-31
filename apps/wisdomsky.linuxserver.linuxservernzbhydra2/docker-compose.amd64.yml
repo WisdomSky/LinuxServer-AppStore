@@ -1,7 +1,7 @@
 name: linuxserver-nzbhydra2
 services:
   app:
-    image: linuxserver/nzbhydra2:9.6.0@sha256:a15209d8174bbedd7fbc48392cfa8779522db5105ce492cc2f6ee5a14ad4a3f3
+    image: linuxserver/nzbhydra2:9.7.0@sha256:c36a3b770f72268755277ae0d3f3663805e57c9086f667dacda403cc9e827c47
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -51,4 +51,4 @@ x-casaos:
     zh_TW: Nzbhydra2（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxservernzbhydra2
   port_map: '5076'
-  version: 9.6.0
+  version: 9.7.0
