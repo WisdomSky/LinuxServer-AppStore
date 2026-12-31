@@ -1,7 +1,7 @@
 name: linuxserver-manyfold
 services:
   app:
-    image: linuxserver/manyfold:0.156.0
+    image: linuxserver/manyfold:0.157.0
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -137,4 +137,4 @@ x-casaos:
   category: Productivity
   id: wisdomsky.linuxserver.linuxservermanyfold
   port_map: '3214'
-  version: 0.156.0
+  version: 0.157.0

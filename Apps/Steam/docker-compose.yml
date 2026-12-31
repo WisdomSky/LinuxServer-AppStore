@@ -1,7 +1,7 @@
 name: linuxserver-steam
 services:
   app:
-    image: linuxserver/steam:version-03b0ec81
+    image: linuxserver/steam:version-d7f73f6e
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -124,4 +124,4 @@ x-casaos:
   category: Others
   id: wisdomsky.linuxserver.linuxserversteam
   port_map: '3000'
-  version: version-03b0ec81
+  version: version-d7f73f6e
