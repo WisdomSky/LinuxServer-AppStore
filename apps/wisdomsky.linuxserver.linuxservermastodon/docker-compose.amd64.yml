@@ -1,7 +1,7 @@
 name: linuxserver-mastodon
 services:
   app:
-    image: linuxserver/mastodon:5.0.4@sha256:2d9cb31447d8eba866ea5fb36aea8d66945b943c758dbf7a5b081cd8a379546a
+    image: linuxserver/mastodon:5.0.4@sha256:1608b16e5998a8c614cd32f6b336ef1ef9bd55e43105e719731677b8d87e0937
     restart: unless-stopped
     environment:
       PUID: $PUID

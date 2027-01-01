@@ -1,7 +1,7 @@
 name: linuxserver-medusa
 services:
   app:
-    image: linuxserver/medusa:1.0.29@sha256:fbc8db01ee7629f30a0831b42d3fab29b2cdf272de477ac1d2f1c4e06c391936
+    image: linuxserver/medusa:1.0.29@sha256:4190fb0ade9a2609be342b9446f7ead798d7d6b8a3350893c0984ddf3ea8a119
     restart: unless-stopped
     environment:
       PUID: $PUID

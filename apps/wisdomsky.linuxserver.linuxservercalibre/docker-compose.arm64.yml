@@ -1,7 +1,7 @@
 name: linuxserver-calibre
 services:
   app:
-    image: linuxserver/calibre:9.21.0@sha256:48a7774df15c60a704bc32694f4c021c3303b963969974c72fb09e5d6f8f94ad
+    image: linuxserver/calibre:9.22.0@sha256:f90b7aff0b4520f0797ecf1a7fda5fb6a82226b64bffc48bb7acfdb97ebba080
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -56,4 +56,4 @@ x-casaos:
     zh_TW: Calibre（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxservercalibre
   port_map: '8080'
-  version: 9.21.0
+  version: 9.22.0

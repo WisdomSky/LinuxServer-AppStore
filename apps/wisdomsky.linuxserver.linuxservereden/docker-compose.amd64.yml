@@ -1,7 +1,7 @@
 name: linuxserver-eden
 services:
   app:
-    image: linuxserver/eden:0.2.1@sha256:b826864f0c6e821578586e1e3d0e3d685c81118d9bffd7b39153e2e99e2780cc
+    image: linuxserver/eden:0.2.1@sha256:4cd88f394fe4f77cf4566f6beee6a880cca1a058d289c3187351e809bf1a9ced
     restart: unless-stopped
     environment:
       PUID: $PUID

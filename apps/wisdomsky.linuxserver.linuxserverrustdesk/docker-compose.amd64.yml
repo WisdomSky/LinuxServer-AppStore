@@ -1,7 +1,7 @@
 name: linuxserver-rustdesk
 services:
   app:
-    image: linuxserver/rustdesk:1.5.5@sha256:72cdfcc05e142948e5aac83606340be8a8c72729297d86bc0a903e199e664696
+    image: linuxserver/rustdesk:1.5.5@sha256:376b534060bd8a839f557bc14968d76242e0b7de0d4b7656d2cc3f9789dc82b6
     restart: unless-stopped
     environment:
       PUID: $PUID

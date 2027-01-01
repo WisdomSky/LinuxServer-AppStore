@@ -1,7 +1,7 @@
 name: linuxserver-piwigo
 services:
   app:
-    image: linuxserver/piwigo:16.5.0@sha256:224127db178906a304225aebb09f86313febb12aef32e8f909eeaee47f07424b
+    image: linuxserver/piwigo:17.0.0@sha256:d50ff3bfa2402d7a20dbe5e561f6a9cb495045dd2078c7b373e082884371c867
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -51,4 +51,4 @@ x-casaos:
     zh_TW: Piwigo（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxserverpiwigo
   port_map: '80'
-  version: 16.5.0
+  version: 17.0.0

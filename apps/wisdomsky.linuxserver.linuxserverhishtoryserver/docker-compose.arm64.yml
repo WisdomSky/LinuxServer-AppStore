@@ -1,7 +1,7 @@
 name: linuxserver-hishtory-server
 services:
   app:
-    image: linuxserver/hishtory-server:0.335.20261225@sha256:2451212a084bd3967668130811aedbda326420afeda5928429237037044b69f2
+    image: linuxserver/hishtory-server:0.335.20270101@sha256:593b48dfa3e2b46a89cd6a4b478018ac8ddac5799b8796b19980526f4deab804
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -50,4 +50,4 @@ x-casaos:
     zh_TW: Hishtory server（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxserverhishtoryserver
   port_map: '8080'
-  version: 0.335.20261225
+  version: 0.335.20270101

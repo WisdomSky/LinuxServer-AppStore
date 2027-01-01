@@ -1,7 +1,7 @@
 name: linuxserver-handbrake
 services:
   app:
-    image: linuxserver/handbrake:1.12.0@sha256:6b2db8cebb65a0bd686dee5582841f51b852889a86f39bdaae173c5651865f81
+    image: linuxserver/handbrake:1.12.0@sha256:beee869f942480a7d70396916015531d527d6bd777b53996691a7ab0a0d02368
     restart: unless-stopped
     environment:
       PUID: $PUID

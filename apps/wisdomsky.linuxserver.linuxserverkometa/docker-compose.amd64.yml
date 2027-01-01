@@ -1,7 +1,7 @@
 name: linuxserver-kometa
 services:
   app:
-    image: linuxserver/kometa:2.5.5@sha256:2abb1578e315d4e8ec8079a31fcd0fce5191a2ad50d28c7e070254a601ff46d2
+    image: linuxserver/kometa:3.0.0@sha256:3c4315dccc1d0c17bdc477278be4a47c2bac00f8147b1e6ac847cfd2fd5b1d8b
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -53,4 +53,4 @@ x-casaos:
     zh_TW: Kometa（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxserverkometa
   port_map: '80'
-  version: 2.5.5
+  version: 3.0.0

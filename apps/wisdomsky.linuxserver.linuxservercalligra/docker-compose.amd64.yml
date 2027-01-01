@@ -1,7 +1,7 @@
 name: linuxserver-calligra
 services:
   app:
-    image: linuxserver/calligra:3.2.1@sha256:e70b50de570d8a793a0f161acf153722f032d05604195d96b5055d2e77e295e7
+    image: linuxserver/calligra:3.2.1@sha256:c01ca6db4a8ac3e7800d1188677994eefd78c710400834c1b75c9b606b820f1c
     restart: unless-stopped
     environment:
       PUID: $PUID

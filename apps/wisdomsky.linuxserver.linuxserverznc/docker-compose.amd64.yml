@@ -1,7 +1,7 @@
 name: linuxserver-znc
 services:
   app:
-    image: linuxserver/znc:1.11.0@sha256:d0ec008976de2450386405eb408e7c0ae7a46622d2abf8ec3189b09375d1e8e2
+    image: linuxserver/znc:1.11.0@sha256:61cde07aeb60d37ec4dfd9f3bf778473d39dc72dd9f36f0a4dc6e3d819ff0f9a
     restart: unless-stopped
     environment:
       PUID: $PUID

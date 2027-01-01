@@ -1,7 +1,7 @@
 name: linuxserver-ngircd
 services:
   app:
-    image: linuxserver/ngircd:version-27-r1@sha256:36585bede5efbc4bdc65fa479acd0aa56f91fb2ed15aab3a7257f629c9b51b2a
+    image: linuxserver/ngircd:version-28-r0@sha256:00fca63179886fbb9625a30107daf9f32edc4d1145c393caf9f49edd79dba7f1
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -48,4 +48,4 @@ x-casaos:
     zh_TW: Ngircd（LinuxServer.io）
   id: wisdomsky.linuxserver.linuxserverngircd
   port_map: '6667'
-  version: version-27-r1
+  version: version-28-r0

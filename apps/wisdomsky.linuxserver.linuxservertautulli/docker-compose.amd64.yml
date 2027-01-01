@@ -1,7 +1,7 @@
 name: linuxserver-tautulli
 services:
   app:
-    image: linuxserver/tautulli:2.19.2@sha256:861e8e1f6d6ca4f1f0acbedb5a53b36e49a5abfe61b8bf7c35a5d792c1702f48
+    image: linuxserver/tautulli:2.19.2@sha256:a52d2155a6a9eabac13e71f1b7c234aed9756b17a54eed2efbf680b732a35176
     restart: unless-stopped
     environment:
       PUID: $PUID
